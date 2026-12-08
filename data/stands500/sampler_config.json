@@ -1,0 +1,162 @@
+{
+  "seed": 20260729,
+  "sample_count": 500,
+  "sampling_strategy": "agb_stratified_500",
+  "format_profiles": {
+    "forest.canopy_density": {
+      "width": 6,
+      "notation": "decimal",
+      "decimal_places": 4
+    },
+    "forest.crown_height_m": {
+      "width": 5,
+      "notation": "decimal",
+      "decimal_places": 3
+    },
+    "trunk.diameter_cm": {
+      "width": 5,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "trunk.height_m": {
+      "width": 5,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "trunk.dry_density": {
+      "width": 6,
+      "notation": "decimal",
+      "decimal_places": 4
+    },
+    "trunk.size_pdf_mode": {
+      "width": 1,
+      "notation": "integer",
+      "decimal_places": 0
+    },
+    "leaf.enabled": {
+      "width": 1,
+      "notation": "integer",
+      "decimal_places": 0
+    },
+    "leaf.density_m3": {
+      "width": 5,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "leaf.diameter_cm": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "leaf.thickness_cm": {
+      "width": 6,
+      "notation": "decimal",
+      "decimal_places": 4
+    },
+    "leaf.dry_density": {
+      "width": 6,
+      "notation": "decimal",
+      "decimal_places": 4
+    },
+    "trunk.dielectric_mode": {
+      "width": 1,
+      "notation": "integer",
+      "decimal_places": 0
+    },
+    "ground.dielectric_mode": {
+      "width": 1,
+      "notation": "integer",
+      "decimal_places": 0
+    },
+    "branch1.density_m3": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "branch2.density_m3": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "branch3.density_m3": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "branch4.density_m3": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "branch1.length_m": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "branch2.length_m": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "branch3.length_m": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "branch4.length_m": {
+      "width": 4,
+      "notation": "decimal",
+      "decimal_places": 2
+    },
+    "branch1.diameter_cm": {
+      "width": 5,
+      "notation": "decimal",
+      "decimal_places": 3
+    },
+    "branch2.diameter_cm": {
+      "width": 5,
+      "notation": "decimal",
+      "decimal_places": 3
+    },
+    "branch3.diameter_cm": {
+      "width": 5,
+      "notation": "decimal",
+      "decimal_places": 3
+    },
+    "branch4.diameter_cm": {
+      "width": 5,
+      "notation": "decimal",
+      "decimal_places": 3
+    },
+    "branch1.dry_density": {
+      "width": 6,
+      "notation": "decimal",
+      "decimal_places": 4
+    },
+    "branch2.dry_density": {
+      "width": 6,
+      "notation": "decimal",
+      "decimal_places": 4
+    },
+    "branch3.dry_density": {
+      "width": 6,
+      "notation": "decimal",
+      "decimal_places": 4
+    },
+    "branch4.dry_density": {
+      "width": 6,
+      "notation": "decimal",
+      "decimal_places": 4
+    }
+  },
+  "source_card_hashes": {
+    "trunk_and_gross_canopy.input": "5ccc7b597bb11b2ae99c2d04ee80dc8a94235e96c5be67f18428f2dc2d3c3bb1",
+    "configuration.input": "d8f5420bab269e4d5c098d87a0cf3bd0f5f27a4458bde3648da16399c0e6b818",
+    "leaf.input": "da4fdf99b7b104ff62e3cf273ea2b114e0dd1a429b47cc960ac1d21878847d4f",
+    "branch_primary.input": "e2690b8158d94275e5dcdb3b58d06d5aa5e1c5a20c9cb00f5668fe3e19bdb029",
+    "branch_secondary.input": "d36d29b76e21f5b30f2ea64e184bd0e20871da0f34cf511a8a17d2c13271ac0e",
+    "branch_3rd.input": "0929b4b5de276cd822ed3b36c1cc08006b79c8e4138b48202dd75ad712410f78",
+    "branch_4th.input": "60400b9a9e82d4cf08a696b420835bbcf024474142d46a8b4460b9e6a1783f05"
+  },
+  "scope": "Numeric width/precision metadata only; no original field literals or complete cards."
+}

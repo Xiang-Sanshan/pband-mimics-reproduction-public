@@ -1,0 +1,348 @@
+{
+  "source_renderer": "paper/figures/fig07_derivative_validation_representative_20261123_v3/render_fig07.py",
+  "source_renderer_sha256": "ace540519eedaf9986b126e587c188010aa6ce550ddd66a6ba6cb92033b3284f",
+  "reference_png_sha256": "5f7247b51a0e9fc3aec2d01076b5466059b5f3368566cde5d615bc77c22aeb59",
+  "reference_svg_sha256": "1d9f1ac8155ac4d3834e151c753e29a6209babd4cc0098e1edd72aa2a2b4137c",
+  "tables": {
+    "structure_pairs_84.csv": {
+      "sha256": "e848e33da3f90a94c4d6d8051ad0a57e79cff1579802d46534931fce208f3fb6",
+      "source": "paper/figures/fig07_derivative_validation_representative_20261121_v2/structure_pairs_84.csv",
+      "tier": "native_archived_fd",
+      "columns": [
+        "stand",
+        "parameter",
+        "pol",
+        "native_fd",
+        "ad",
+        "scale",
+        "normalized_abs_error",
+        "source_view",
+        "original_evidence",
+        "source",
+        "source_row",
+        "source_sha256"
+      ],
+      "source_labels": {
+        "original_evidence": [
+          "HISTORICAL_NATIVE",
+          "HISTORICAL_NATIVE_NEW_CACHED_PAIR",
+          "REVIEWED_SAVED_ACTUAL_PAIR",
+          "SAVED_NATIVE_AD_MINIMUM_STEP_PAIR"
+        ],
+        "source_view": [
+          "FROZEN_WINDOW_R_ONLY_SOURCE_VIEW",
+          "MAIN_STEP_R_ONLY_SOURCE_VIEW",
+          "NOT_RATED",
+          "NOT_RATED_NO_NEW_NATIVE_AD_CRITERION",
+          "REVIEWED_SAVED_DENSITY_CONTINUOUS_REFERENCE_NOT_FORMAL_M_OR_NATIVE_CERTIFIED"
+        ],
+        "source": [
+          "outputs/sq2_param/validation_matrix_fill_lai_needle_20261115_v1/structural19_actual_pairs_20261115_v8/actual_Native_AD_pairs.csv",
+          "external_author_review/density56_independent_review_20261115/additional_actual_trunk_Native_AD_pairs.csv",
+          "outputs/sq2_param/20261118_dc4_AD_full500_v1/recovery_live_v1/results/stand_025/result/AD.csv",
+          "outputs/sq2_param/20261118_dc4_AD_full500_v1/recovery_live_v1/results/stand_147/result/AD.csv",
+          "outputs/sq2_param/20261118_dc4_AD_full500_v1/recovery_live_v1/results/stand_251/result/AD.csv",
+          "outputs/sq2_param/20261118_dc4_AD_full500_v1/recovery_live_v1/results/stand_464/result/AD.csv",
+          "outputs/sq2_param/derivative_validation_overview_20261114_v5/all_available_pairs.csv"
+        ]
+      },
+      "upstream_sha256": "ba5f8f829882cf5dfe974c1c0284ba0441c3a25a0b968af026e9e188f0cfa9ae",
+      "adaptation": "Replace six workstation-specific source labels with an external author-review logical path; all numeric values unchanged."
+    },
+    "water_pairs_36.csv": {
+      "sha256": "96052b0a8f48ba07788d80d394241acc9acda4311a44f1e6f17da834e44fe43c",
+      "source": "paper/figures/fig07_derivative_validation_representative_20261121_v2/water_pairs_36.csv",
+      "tier": "shared_local_operator_mp",
+      "columns": [
+        "stand",
+        "AGB",
+        "parameter",
+        "pol",
+        "raw_ad",
+        "mp140",
+        "abs_error",
+        "tolerance",
+        "normalized_abs_error",
+        "source",
+        "seven_step_source"
+      ],
+      "source_labels": {
+        "source": [
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_025_independent.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_251_independent.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_464_independent.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_stand147_v1\\calculation\\stand_147_independent.csv"
+        ],
+        "seven_step_source": [
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_025_FD.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_251_FD.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_464_FD.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_stand147_v1\\calculation\\stand_147_FD.csv"
+        ]
+      }
+    },
+    "mixed_pairs_12.csv": {
+      "sha256": "ec64b5d88b4de61ed0029a89797672d311c32e21e931afddb26c68fd9f87e5ed",
+      "source": "paper/figures/fig07_derivative_validation_representative_20261121_v2/mixed_pairs_12.csv",
+      "tier": "shared_local_operator_mp",
+      "columns": [
+        "state",
+        "target_agb",
+        "pol",
+        "ad_eta",
+        "independent_eta",
+        "absolute_error",
+        "normalized_abs_error",
+        "source",
+        "review"
+      ],
+      "source_labels": {
+        "source": [
+          "outputs\\sq2_param\\20261117_figure_midpoint100_fine_fd_v1\\raw.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint200_same_graph_py313_parallel_v1\\raw.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint300_same_graph_py313_parallel_v1\\raw.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint400_same_graph_py313_parallel_v1\\raw.json"
+        ],
+        "review": [
+          "outputs\\sq2_param\\20261117_figure_midpoint100_fine_fd_validation_v1\\review.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint200_validation_v1\\review.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint300_validation_v1\\review.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint400_validation_v1\\review.json"
+        ]
+      }
+    },
+    "mixed_step_grid_48.csv": {
+      "sha256": "a32bd5a4f48dd4a12140054001a6f1e013c4781a0e6c3520c82516c941ce0fff",
+      "source": "paper/figures/fig07_derivative_validation_representative_20261121_v2/mixed_step_grid_48.csv",
+      "tier": "saved_full_nonlinear_jax_step_grid",
+      "columns": [
+        "state",
+        "target_agb",
+        "pol",
+        "eta_step",
+        "four_corner_FD",
+        "independent_eta",
+        "abs_error",
+        "error_over_tolerance",
+        "source",
+        "review"
+      ],
+      "source_labels": {
+        "source": [
+          "outputs\\sq2_param\\20261117_figure_midpoint100_fine_fd_v1\\raw.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint200_same_graph_py313_parallel_v1\\raw.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint300_same_graph_py313_parallel_v1\\raw.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint400_same_graph_py313_parallel_v1\\raw.json"
+        ],
+        "review": [
+          "outputs\\sq2_param\\20261117_figure_midpoint100_fine_fd_validation_v1\\review.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint200_validation_v1\\review.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint300_validation_v1\\review.json",
+          "outputs\\sq2_param\\20261117_figure_midpoint400_validation_v1\\review.json"
+        ]
+      }
+    },
+    "crown_pathway_pairs_36.csv": {
+      "sha256": "f0b11ccb854f796a8344242fbe8b2f25eaa4e62dfa67d1b804f29760ba3c3182",
+      "source": "paper/figures/fig07_derivative_validation_representative_20261121_v2/crown_pathway_pairs_36.csv",
+      "tier": "native_archived_fd",
+      "columns": [
+        "stand",
+        "parameter",
+        "pathway",
+        "original_path_idx",
+        "pol",
+        "baseline",
+        "crown_m",
+        "nominal_relative_h",
+        "native_x_minus_m",
+        "native_x_plus_m",
+        "native_realized_relative_span",
+        "native_FD_eta",
+        "prod_AD_eta",
+        "abs_err_native",
+        "native_resolution",
+        "native_total_power_budget",
+        "mp140_eta",
+        "mp80_eta",
+        "mp100_eta",
+        "jvp_limit",
+        "binary64_FD_limit",
+        "abs_err_mp",
+        "mp_abs_error_over_jvp_limit",
+        "hp_status",
+        "binary64_fd_status",
+        "mp_Richardson",
+        "binary64_Richardson",
+        "richardson_resolution",
+        "native_status",
+        "near_resolution",
+        "sign_agreement",
+        "native_source",
+        "native_source_sha",
+        "same_graph_source",
+        "prod_source",
+        "prod_AD_sha",
+        "context_id",
+        "per_path_scale",
+        "normalized_abs_err_native"
+      ],
+      "source_labels": {
+        "native_status": [
+          "WINDOW_ELIGIBLE_NATIVE_FINITE_STEP_NOT_MODERN_GATE"
+        ]
+      }
+    },
+    "moisture_pathway_pairs_72.csv": {
+      "sha256": "46a80f03e9cb7355813269241c0bca331f8d6a56254ebe29e66d878426b4276e",
+      "source": "paper/figures/fig07_derivative_validation_representative_20261121_v2/moisture_pathway_pairs_72.csv",
+      "tier": "shared_local_operator_mp",
+      "columns": [
+        "stand",
+        "parameter",
+        "pathway",
+        "original_path_idx",
+        "pol",
+        "AGB",
+        "q0",
+        "unit",
+        "p0_linear",
+        "prod_AD_q",
+        "mp140_q",
+        "jvp_tolerance",
+        "abs_error",
+        "error_over_tolerance",
+        "zero_dependency",
+        "near_reference_tolerance",
+        "sign_agreement",
+        "source",
+        "step_source"
+      ],
+      "source_labels": {
+        "source": [
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_025_independent.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_251_independent.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_464_independent.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_stand147_v1\\calculation\\stand_147_independent.csv"
+        ],
+        "step_source": [
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_025_FD.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_251_FD.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_pilot_v2\\calculation\\stand_464_FD.csv",
+          "outputs\\fig06_water_oat_20261120\\v1\\local_archive_stand147_v1\\calculation\\stand_147_FD.csv"
+        ]
+      }
+    }
+  },
+  "caption_sha256_utf8": "ff0e7404faf018b47e86f21f188d473c5b918984bd512a1a1f3ea9ad1dec0bde",
+  "reference_svg_summary": {
+    "viewbox": "0 0 900 925.2",
+    "panels": {
+      "axes_1": {
+        "frame": "M 89.1 261.501826  L 430.009091 261.501826  L 430.009091 66.6144  L 89.1 66.6144  z ",
+        "markers": 84,
+        "marker_sha256": "64b94600eef04bf265fedd33b543ef28911045b740041f8d566837cae47f18b5",
+        "line_paths": 0,
+        "line_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "labels_sha256": "c2f6bd8f75903d4ef08c870b89291c817a758a78c2f2cfcdb3adb53ad308c7d7"
+      },
+      "axes_2": {
+        "frame": "M 535.690909 261.501826  L 876.6 261.501826  L 876.6 66.6144  L 535.690909 66.6144  z ",
+        "markers": 36,
+        "marker_sha256": "bad1ca897e00596865cf38c36ca120e1a7acf6002a6400cc740540410caa745b",
+        "line_paths": 0,
+        "line_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "labels_sha256": "8cb9e5ed0388dd21f6e6a591deb8f4a94f8f926dbd34e31d41b6a22aaabfe09c"
+      },
+      "axes_3": {
+        "frame": "M 89.1 557.730713  L 430.009091 557.730713  L 430.009091 362.843287  L 89.1 362.843287  z ",
+        "markers": 12,
+        "marker_sha256": "30dcb3c34b9a2cb9a728a5c2ee52d11c9951d204296f6726e036cacfc5bff638",
+        "line_paths": 0,
+        "line_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "labels_sha256": "d69671834c25bf21fb8489f8bec232a719e921be3fda80ba88ad426388ffa058"
+      },
+      "axes_4": {
+        "frame": "M 535.690909 557.730713  L 876.6 557.730713  L 876.6 362.843287  L 535.690909 362.843287  z ",
+        "markers": 0,
+        "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "line_paths": 7,
+        "line_sha256": "437deb5365ba94a7ba73eef6b5dd692573dc82dd89456e16ee6d1377141bb342",
+        "labels_sha256": "0e209a98b468c9dfc2a7a29ae0c56ea69d0b09cf679d12aed46ffbd3e4a1fa37"
+      },
+      "axes_5": {
+        "frame": "M 89.1 853.9596  L 430.009091 853.9596  L 430.009091 659.072174  L 89.1 659.072174  z ",
+        "markers": 36,
+        "marker_sha256": "db2009c92694f3b94a6dc2b7e8c915b9f3f03da44803898665d55b91c1836ba4",
+        "line_paths": 0,
+        "line_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "labels_sha256": "0272b6a12054bbaf5903fa51da1a490158132b8de5687ffe18d740e99d60fc69"
+      },
+      "axes_6": {
+        "frame": "M 535.690909 853.9596  L 876.6 853.9596  L 876.6 659.072174  L 535.690909 659.072174  z ",
+        "markers": 60,
+        "marker_sha256": "3e021d1cddf49ff62ed4d4c4d9d333030e94d4c9a69b9870e8da93ce289654c6",
+        "line_paths": 1,
+        "line_sha256": "b0fdc65d45d9332941ada9bcd5165c4873f0b0dc55e8055dfdac1fec72bf16c3",
+        "labels_sha256": "d014c9e5ac1a15f04ab61d12bff604e624307fd9b9a1a1bdeae82e0edb859d07"
+      }
+    }
+  },
+  "historical_final13_reference_png_sha256": "11195f72932e3f3dc3958e1a434de011422b181579d0ed879e110646ac1b4215",
+  "historical_final13_reference_svg_sha256": "04d9d2445f73331492b2153ff7ebf1d139217a51d504f2ca1e54aa819d6866d7",
+  "historical_final13_svg_summary": {
+    "viewbox": "0 0 900 925.2",
+    "panels": {
+      "axes_1": {
+        "frame": "M 89.1 261.501826  L 430.009091 261.501826  L 430.009091 66.6144  L 89.1 66.6144  z ",
+        "markers": 84,
+        "marker_sha256": "64b94600eef04bf265fedd33b543ef28911045b740041f8d566837cae47f18b5",
+        "line_paths": 0,
+        "line_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "labels_sha256": "c2f6bd8f75903d4ef08c870b89291c817a758a78c2f2cfcdb3adb53ad308c7d7"
+      },
+      "axes_2": {
+        "frame": "M 535.690909 261.501826  L 876.6 261.501826  L 876.6 66.6144  L 535.690909 66.6144  z ",
+        "markers": 36,
+        "marker_sha256": "bad1ca897e00596865cf38c36ca120e1a7acf6002a6400cc740540410caa745b",
+        "line_paths": 0,
+        "line_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "labels_sha256": "8cb9e5ed0388dd21f6e6a591deb8f4a94f8f926dbd34e31d41b6a22aaabfe09c"
+      },
+      "axes_3": {
+        "frame": "M 89.1 557.730713  L 430.009091 557.730713  L 430.009091 362.843287  L 89.1 362.843287  z ",
+        "markers": 12,
+        "marker_sha256": "30dcb3c34b9a2cb9a728a5c2ee52d11c9951d204296f6726e036cacfc5bff638",
+        "line_paths": 0,
+        "line_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "labels_sha256": "93fe81082b060128e466bcc28d7e78e80f1caa7f8663c7ced5e299832176f20f"
+      },
+      "axes_4": {
+        "frame": "M 535.690909 557.730713  L 876.6 557.730713  L 876.6 362.843287  L 535.690909 362.843287  z ",
+        "markers": 0,
+        "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "line_paths": 7,
+        "line_sha256": "437deb5365ba94a7ba73eef6b5dd692573dc82dd89456e16ee6d1377141bb342",
+        "labels_sha256": "0e209a98b468c9dfc2a7a29ae0c56ea69d0b09cf679d12aed46ffbd3e4a1fa37"
+      },
+      "axes_5": {
+        "frame": "M 89.1 853.9596  L 430.009091 853.9596  L 430.009091 659.072174  L 89.1 659.072174  z ",
+        "markers": 36,
+        "marker_sha256": "db2009c92694f3b94a6dc2b7e8c915b9f3f03da44803898665d55b91c1836ba4",
+        "line_paths": 0,
+        "line_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "labels_sha256": "0272b6a12054bbaf5903fa51da1a490158132b8de5687ffe18d740e99d60fc69"
+      },
+      "axes_6": {
+        "frame": "M 535.690909 853.9596  L 876.6 853.9596  L 876.6 659.072174  L 535.690909 659.072174  z ",
+        "markers": 60,
+        "marker_sha256": "3e021d1cddf49ff62ed4d4c4d9d333030e94d4c9a69b9870e8da93ce289654c6",
+        "line_paths": 1,
+        "line_sha256": "b0fdc65d45d9332941ada9bcd5165c4873f0b0dc55e8055dfdac1fec72bf16c3",
+        "labels_sha256": "d014c9e5ac1a15f04ab61d12bff604e624307fd9b9a1a1bdeae82e0edb859d07"
+      }
+    }
+  },
+  "version": "final_2.1",
+  "adaptation": "Target AGB label only; source tables and all scientific geometry unchanged."
+}

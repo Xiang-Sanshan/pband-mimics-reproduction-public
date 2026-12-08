@@ -1,0 +1,33 @@
+{
+  "schema": "fig06-external-v1",
+  "configurations": {
+    "partial": {
+      "points": {
+        "path": "inputs/partial/points.csv",
+        "sha256": "5912c15537e2c4dcc194d2e1243eb7822d18cabff28182e02da0597b5084cffa"
+      },
+      "curves": {
+        "path": "inputs/partial/curves.csv",
+        "sha256": "509d09b5f65b18ea2af9451dc3e87b7ae3630d7a9e8f09652d44142f4b0b211e"
+      },
+      "summaries": {
+        "path": "inputs/partial/summaries.csv",
+        "sha256": "729dcbcce35906d8d07c9ecf2335ecb6508efaf021ceadbb6a82ab512e958a64"
+      }
+    },
+    "structure_mass": {
+      "points": {
+        "path": "inputs/structure_mass/points.csv",
+        "sha256": "8da587d09af5381fae3a6338a0ab0baa1b8a2c801253fbfffd527e6c02380cc3"
+      },
+      "curves": {
+        "path": "inputs/structure_mass/curves.csv",
+        "sha256": "05084bddd77cd0d6edd59704ff1c0e66b38c8bdbdaf0ce0815bd23f67c2dcca4"
+      },
+      "summaries": {
+        "path": "inputs/structure_mass/summaries.csv",
+        "sha256": "48e5ed9358685f314e1f185ec4373db26bfdf6ff37315fead0e8b5081f1fa4f9"
+      }
+    }
+  }
+}

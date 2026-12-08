@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 612" role="img" aria-labelledby="title desc">
+<title id="title">Figure 6 numerical summary from the archived refit receipt</title>
+<desc id="desc">Within-model changes from 300 to 430 Mg per hectare with percentile intervals, and RMSE of relative curves between models for the two matches.</desc>
+<rect width="1110" height="612" fill="white"/>
+<g font-family="Georgia, Times New Roman, serif" fill="#172a31">
+<text x="36" y="44" font-size="30" >Figure 6  |  Archived numerical comparison</text>
+<text x="36" y="74" font-size="17" >Reference AGB, 500 paired stands per configuration. Plotted values come from the verified refit receipt.</text>
+<text x="36" y="119" font-size="21" >Within-model change, 430 minus 300 Mg ha⁻¹</text>
+<text x="813" y="119" font-size="21" >Curve RMSE (dB)</text>
+<text x="813" y="148" font-size="16" >Pol.</text>
+<text x="918" y="148" font-size="16" text-anchor="middle">Partial</text>
+<text x="1030" y="148" font-size="16" text-anchor="middle">Struct. + mass</text>
+<line x1="358.000" y1="153.000" x2="358.000" y2="489.000" stroke="#d6dfe0" stroke-width="1" />
+<text x="358.000" y="510" font-size="15" text-anchor="middle">-1</text>
+<line x1="440.000" y1="153.000" x2="440.000" y2="489.000" stroke="#d6dfe0" stroke-width="1" />
+<text x="440.000" y="510" font-size="15" text-anchor="middle">-0.5</text>
+<line x1="522.000" y1="153.000" x2="522.000" y2="489.000" stroke="#788d91" stroke-width="1.4" />
+<text x="522.000" y="510" font-size="15" text-anchor="middle">0</text>
+<line x1="604.000" y1="153.000" x2="604.000" y2="489.000" stroke="#d6dfe0" stroke-width="1" />
+<text x="604.000" y="510" font-size="15" text-anchor="middle">0.5</text>
+<line x1="686.000" y1="153.000" x2="686.000" y2="489.000" stroke="#d6dfe0" stroke-width="1" />
+<text x="686.000" y="510" font-size="15" text-anchor="middle">1</text>
+<line x1="768.000" y1="153.000" x2="768.000" y2="489.000" stroke="#d6dfe0" stroke-width="1" />
+<text x="768.000" y="510" font-size="15" text-anchor="middle">1.5</text>
+<text x="558" y="536" font-size="17" text-anchor="middle">Change in fitted power (dB)</text>
+<text x="36" y="186" font-size="19" font-weight="bold">HH</text>
+<text x="813" y="186" font-size="18" >HH</text>
+<text x="918" y="186" font-size="18" text-anchor="middle">1.339</text>
+<text x="1030" y="186" font-size="18" text-anchor="middle">0.443</text>
+<text x="85" y="186" font-size="16" >MIMICS-I</text>
+<line x1="380.092" y1="181.000" x2="486.448" y2="181.000" stroke="#303e50" stroke-width="2.5" />
+<line x1="380.092" y1="176.000" x2="380.092" y2="186.000" stroke="#303e50" stroke-width="1.7" />
+<line x1="486.448" y1="176.000" x2="486.448" y2="186.000" stroke="#303e50" stroke-width="1.7" />
+<circle cx="422.843" cy="181" r="4.5" fill="#303e50"><title>MIMICS-I HH: -0.604616 [-0.865294, -0.216780] dB</title></circle>
+<text x="85" y="213" font-size="16" >PolSARproSim+ partial</text>
+<line x1="473.988" y1="208.000" x2="633.803" y2="208.000" stroke="#a45b19" stroke-width="2.5" />
+<line x1="473.988" y1="203.000" x2="473.988" y2="213.000" stroke="#a45b19" stroke-width="1.7" />
+<line x1="633.803" y1="203.000" x2="633.803" y2="213.000" stroke="#a45b19" stroke-width="1.7" />
+<circle cx="541.124" cy="208" r="4.5" fill="#a45b19"><title>PolSARproSim+ partial HH: 0.116609 [-0.292759, 0.681724] dB</title></circle>
+<text x="85" y="240" font-size="16" >PolSARproSim+ structure and mass</text>
+<line x1="416.755" y1="235.000" x2="580.516" y2="235.000" stroke="#146b63" stroke-width="2.5" />
+<line x1="416.755" y1="230.000" x2="416.755" y2="240.000" stroke="#146b63" stroke-width="1.7" />
+<line x1="580.516" y1="230.000" x2="580.516" y2="240.000" stroke="#146b63" stroke-width="1.7" />
+<circle cx="485.319" cy="235" r="4.5" fill="#146b63"><title>PolSARproSim+ structure and mass HH: -0.223664 [-0.641741, 0.356806] dB</title></circle>
+<text x="36" y="299" font-size="19" font-weight="bold">HV</text>
+<text x="813" y="299" font-size="18" >HV</text>
+<text x="918" y="299" font-size="18" text-anchor="middle">1.019</text>
+<text x="1030" y="299" font-size="18" text-anchor="middle">0.592</text>
+<text x="85" y="299" font-size="16" >MIMICS-I</text>
+<line x1="565.016" y1="294.000" x2="651.615" y2="294.000" stroke="#303e50" stroke-width="2.5" />
+<line x1="565.016" y1="289.000" x2="565.016" y2="299.000" stroke="#303e50" stroke-width="1.7" />
+<line x1="651.615" y1="289.000" x2="651.615" y2="299.000" stroke="#303e50" stroke-width="1.7" />
+<circle cx="614.800" cy="294" r="4.5" fill="#303e50"><title>MIMICS-I HV: 0.565851 [0.262291, 0.790338] dB</title></circle>
+<text x="85" y="326" font-size="16" >PolSARproSim+ partial</text>
+<line x1="608.436" y1="321.000" x2="741.637" y2="321.000" stroke="#a45b19" stroke-width="2.5" />
+<line x1="608.436" y1="316.000" x2="608.436" y2="326.000" stroke="#a45b19" stroke-width="1.7" />
+<line x1="741.637" y1="316.000" x2="741.637" y2="326.000" stroke="#a45b19" stroke-width="1.7" />
+<circle cx="670.376" cy="321" r="4.5" fill="#a45b19"><title>PolSARproSim+ partial HV: 0.904729 [0.527047, 1.339252] dB</title></circle>
+<text x="85" y="353" font-size="16" >PolSARproSim+ structure and mass</text>
+<line x1="573.700" y1="348.000" x2="689.967" y2="348.000" stroke="#146b63" stroke-width="2.5" />
+<line x1="573.700" y1="343.000" x2="573.700" y2="353.000" stroke="#146b63" stroke-width="1.7" />
+<line x1="689.967" y1="343.000" x2="689.967" y2="353.000" stroke="#146b63" stroke-width="1.7" />
+<circle cx="634.320" cy="348" r="4.5" fill="#146b63"><title>PolSARproSim+ structure and mass HV: 0.684880 [0.315241, 1.024190] dB</title></circle>
+<text x="36" y="412" font-size="19" font-weight="bold">VV</text>
+<text x="813" y="412" font-size="18" >VV</text>
+<text x="918" y="412" font-size="18" text-anchor="middle">3.918</text>
+<text x="1030" y="412" font-size="18" text-anchor="middle">1.172</text>
+<text x="85" y="412" font-size="16" >MIMICS-I</text>
+<line x1="573.073" y1="407.000" x2="640.821" y2="407.000" stroke="#303e50" stroke-width="2.5" />
+<line x1="573.073" y1="402.000" x2="573.073" y2="412.000" stroke="#303e50" stroke-width="1.7" />
+<line x1="640.821" y1="402.000" x2="640.821" y2="412.000" stroke="#303e50" stroke-width="1.7" />
+<circle cx="607.679" cy="407" r="4.5" fill="#303e50"><title>MIMICS-I VV: 0.522433 [0.311423, 0.724520] dB</title></circle>
+<text x="85" y="439" font-size="16" >PolSARproSim+ partial</text>
+<line x1="432.835" y1="434.000" x2="616.978" y2="434.000" stroke="#a45b19" stroke-width="2.5" />
+<line x1="432.835" y1="429.000" x2="432.835" y2="439.000" stroke="#a45b19" stroke-width="1.7" />
+<line x1="616.978" y1="429.000" x2="616.978" y2="439.000" stroke="#a45b19" stroke-width="1.7" />
+<circle cx="518.372" cy="434" r="4.5" fill="#a45b19"><title>PolSARproSim+ partial VV: -0.022120 [-0.543687, 0.579137] dB</title></circle>
+<text x="85" y="466" font-size="16" >PolSARproSim+ structure and mass</text>
+<line x1="556.633" y1="461.000" x2="615.908" y2="461.000" stroke="#146b63" stroke-width="2.5" />
+<line x1="556.633" y1="456.000" x2="556.633" y2="466.000" stroke="#146b63" stroke-width="1.7" />
+<line x1="615.908" y1="456.000" x2="615.908" y2="466.000" stroke="#146b63" stroke-width="1.7" />
+<circle cx="586.586" cy="461" r="4.5" fill="#146b63"><title>PolSARproSim+ structure and mass VV: 0.393817 [0.211175, 0.572607] dB</title></circle>
+<text x="36" y="573" font-size="16" >Whiskers show the 2.5th and 97.5th percentiles of the within-model bootstrap contrast (300 draws).</text>
+<text x="36" y="596" font-size="16" >RMSE compares the complete relative curves. The submission contains the six original panels.</text>
+</g>
+</svg>

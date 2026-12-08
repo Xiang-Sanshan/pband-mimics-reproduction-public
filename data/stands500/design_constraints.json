@@ -1,0 +1,149 @@
+{
+  "source": "outputs/tables/realistic_stands/temperate_clp_20260729_500_stratified/real_stand_design_summary.json",
+  "source_sha256": "7a2eb5dc240bddd945c98cffdf1da4a198878b49e305c3aa2ffc0c927e908216",
+  "stand_sample_count": 500,
+  "sampling_strategy": "agb_stratified_500",
+  "stand_sampling_config": {
+    "basal_area_m2_ha_bounds": [
+      10.0,
+      45.0
+    ],
+    "diameter_classes": [
+      {
+        "name": "pole_young",
+        "diameter_cm_range": [
+          12.0,
+          20.0
+        ],
+        "trees_per_ha_range": [
+          700.0,
+          1400.0
+        ],
+        "clear_bole_height_m_range": [
+          6.0,
+          12.0
+        ],
+        "live_crown_ratio_range": [
+          0.35,
+          0.6
+        ],
+        "total_height_m_bounds": [
+          8.0,
+          22.0
+        ],
+        "lai_range": [
+          2.0,
+          5.0
+        ],
+        "leaf_thickness_cm_range": [
+          0.02,
+          0.045
+        ],
+        "leaf_lma_kg_m2_range": [
+          0.04,
+          0.095
+        ],
+        "weight": 0.25
+      },
+      {
+        "name": "mature_medium",
+        "diameter_cm_range": [
+          20.0,
+          32.0
+        ],
+        "trees_per_ha_range": [
+          350.0,
+          900.0
+        ],
+        "clear_bole_height_m_range": [
+          8.0,
+          16.0
+        ],
+        "live_crown_ratio_range": [
+          0.3,
+          0.55
+        ],
+        "total_height_m_bounds": [
+          14.0,
+          30.0
+        ],
+        "lai_range": [
+          3.5,
+          6.8
+        ],
+        "leaf_thickness_cm_range": [
+          0.025,
+          0.055
+        ],
+        "leaf_lma_kg_m2_range": [
+          0.045,
+          0.12
+        ],
+        "weight": 0.55
+      },
+      {
+        "name": "large_tree",
+        "diameter_cm_range": [
+          32.0,
+          45.0
+        ],
+        "trees_per_ha_range": [
+          150.0,
+          500.0
+        ],
+        "clear_bole_height_m_range": [
+          10.0,
+          20.0
+        ],
+        "live_crown_ratio_range": [
+          0.25,
+          0.5
+        ],
+        "total_height_m_bounds": [
+          18.0,
+          35.0
+        ],
+        "lai_range": [
+          3.0,
+          6.5
+        ],
+        "leaf_thickness_cm_range": [
+          0.03,
+          0.06
+        ],
+        "leaf_lma_kg_m2_range": [
+          0.05,
+          0.12
+        ],
+        "weight": 0.2
+      }
+    ],
+    "trunk_dry_density_g_cm3_range": [
+      0.42,
+      0.64
+    ],
+    "leaf_diameter_cm_range": [
+      4.0,
+      9.0
+    ],
+    "leaf_dry_density_g_cm3_bounds": [
+      0.08,
+      0.4
+    ],
+    "branch_woody_fraction_range": [
+      0.08,
+      0.2
+    ],
+    "agb_total_Mg_ha_bounds": [
+      55.0,
+      470.0
+    ]
+  },
+  "active_input_overrides": {
+    "leaf.enabled": 1.0,
+    "trunk.dielectric_mode": 1.0,
+    "ground.dielectric_mode": 0.0,
+    "trunk.size_pdf_mode": 0.0
+  },
+  "scope": "Original author design constraints; no sampler or physical executable included. Historical sampling AGB differs from final needle-inclusive dry AGB."
+}

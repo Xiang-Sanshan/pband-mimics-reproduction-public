@@ -1,0 +1,75 @@
+{
+  "scope": "Author-generated synthetic-study numerical projections only; no third-party code, scene data, model assets or field observations.",
+  "files": {
+    "fig02_pband_responses.csv": {
+      "source": "paper/figures/fig02_common_reference_20261121_v1/data/full_responses.csv",
+      "source_sha256": "ba4c63bba7088567ab6c08af4adc0da764fe23f4e57af925a684825da3f563c8",
+      "sha256": "307e951e639989433b91f5331e8b3a983438c11c5eab6fe2c659efcd3924b0f5",
+      "rows": 500,
+      "columns": [
+        "stand_id",
+        "band",
+        "theta_deg",
+        "agb_Mg_ha",
+        "hh_total_db",
+        "hh_direct_crown_db",
+        "hh_direct_ground_db",
+        "hh_ground_crown_db",
+        "hh_crown_ground_db",
+        "hh_ground_crown_ground_db",
+        "hh_trunk_ground_db",
+        "hh_ground_trunk_db",
+        "hv_total_db",
+        "hv_direct_crown_db",
+        "hv_direct_ground_db",
+        "hv_ground_crown_db",
+        "hv_crown_ground_db",
+        "hv_ground_crown_ground_db",
+        "hv_trunk_ground_db",
+        "hv_ground_trunk_db",
+        "vv_total_db",
+        "vv_direct_crown_db",
+        "vv_direct_ground_db",
+        "vv_ground_crown_db",
+        "vv_crown_ground_db",
+        "vv_ground_crown_ground_db",
+        "vv_trunk_ground_db",
+        "vv_ground_trunk_db"
+      ],
+      "adaptation": "Lossless field/row projection of own archived simulation results; original numeric strings preserved."
+    },
+    "fig03_stand_elasticities.csv.gz": {
+      "source": "outputs/sq2_param/20261120_structure_heatmap_full_ad_v1/figure_recovery_20261121_v1/AD_stand_results.csv",
+      "source_sha256": "fc1fc880eb898eb97bc10229903201a1233976bd69827bc44d48bb65bd0351a5",
+      "sha256": "919a28d7999f93799aeedfd5a0c61a43d6f8bd25308e9d8499705e248b7d8bec",
+      "rows": 54000,
+      "columns": [
+        "stand_id",
+        "parameter",
+        "path",
+        "polarization",
+        "elasticity"
+      ],
+      "adaptation": "Lossless field/row projection of own archived simulation results; original numeric strings preserved."
+    },
+    "fig05_total_elasticities.csv.gz": {
+      "source": "paper/figures/fig05_moisture_relative_20261123_v1/total_elasticities.csv",
+      "source_sha256": "6604001ab81b06cac67d9cee312a1ac4183c592abd43a210832b024053df81a3",
+      "sha256": "a7a57a49156c45caf3acd7a8f551542cb38dfde3e2866a466ca4415a64425589",
+      "rows": 4500,
+      "columns": [
+        "stand",
+        "dry_agb",
+        "polarization",
+        "factor",
+        "nominal_q",
+        "nominal_total_linear",
+        "span",
+        "raw_total_d_sigma_dq",
+        "elasticity",
+        "total_first_order_percent"
+      ],
+      "adaptation": "Lossless newline-normalized gzip of own archived per-stand moisture elasticities; no fitted curves or intervals."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+field,value,unit,source
+param.radar.frequency_ghz,0.43,GHz,primary
+param.radar.look_angle_deg,35.0,degree,primary
+param.trunk.moisture,0.551,kg/kg wet vegetation mass,primary
+param.leaf.moisture,0.5796,kg/kg wet vegetation mass,primary
+param.ground.soil_moisture,0.2,m3/m3,primary
+param.ground.rms_height_cm,1.0,cm,primary
+param.branch1.moisture,0.551,kg/kg wet vegetation mass,primary
+param.branch2.moisture,0.551,kg/kg wet vegetation mass,primary
+param.branch3.moisture,0.551,kg/kg wet vegetation mass,primary
+param.branch4.moisture,0.551,kg/kg wet vegetation mass,primary
+material_leaf_FORM,1.0,code/index,primary
+material_branch1_4_FORM,1.0,code/index,primary
+needle.density_m3,482.0,1/m3,needle
+needle.diameter_cm,0.1,cm,needle
+needle.length_cm,13.0014,cm,needle
+needle.dry_density,0.3766,g/cm3,needle
+needle_moisture,0.6055,kg/kg wet vegetation mass,baseline
+surface_correlation_length,15.0,cm,baseline
+param.trunk.size_pdf_mode,0.0,code/index,design
+param.leaf.enabled,1.0,code/index,design
+param.trunk.dielectric_mode,1.0,code/index,design
+param.ground.dielectric_mode,0.0,code/index,design
+env.veg_temp_c,20,degree_C,material_inputs
+env.soil_temp_c,20,degree_C,material_inputs
+ground.sand_mass_fraction,0.20,kg/kg soil texture,material_inputs
+ground.clay_mass_fraction,0.20,kg/kg soil texture,material_inputs
+ground.silt_mass_fraction,0.60,kg/kg soil texture,material_residual

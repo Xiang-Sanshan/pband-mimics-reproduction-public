@@ -1,0 +1,73 @@
+table,field,unit,role,source
+stand_inputs.csv,stand_sample_id,code/index,case key,design
+stand_inputs.csv,param.forest.canopy_density,trees/m2,model parameter,design
+stand_inputs.csv,param.forest.crown_height_m,m,model parameter,design
+stand_inputs.csv,param.trunk.diameter_cm,cm,model parameter,design
+stand_inputs.csv,param.trunk.height_m,m,model parameter,design
+stand_inputs.csv,param.trunk.dry_density,g/cm3,model parameter,design
+stand_inputs.csv,param.trunk.size_pdf_mode,code/index,model parameter,design
+stand_inputs.csv,param.leaf.enabled,code/index,model parameter,design
+stand_inputs.csv,param.leaf.density_m3,1/m3,model parameter,design
+stand_inputs.csv,param.leaf.diameter_cm,cm,model parameter,design
+stand_inputs.csv,param.leaf.thickness_cm,cm,model parameter,design
+stand_inputs.csv,param.leaf.dry_density,g/cm3,model parameter,design
+stand_inputs.csv,param.trunk.dielectric_mode,code/index,model parameter,design
+stand_inputs.csv,param.ground.dielectric_mode,code/index,model parameter,design
+stand_inputs.csv,param.branch1.density_m3,1/m3,model parameter,design
+stand_inputs.csv,param.branch2.density_m3,1/m3,model parameter,design
+stand_inputs.csv,param.branch3.density_m3,1/m3,model parameter,design
+stand_inputs.csv,param.branch4.density_m3,1/m3,model parameter,design
+stand_inputs.csv,param.branch1.length_m,m,model parameter,design
+stand_inputs.csv,param.branch2.length_m,m,model parameter,design
+stand_inputs.csv,param.branch3.length_m,m,model parameter,design
+stand_inputs.csv,param.branch4.length_m,m,model parameter,design
+stand_inputs.csv,param.branch1.diameter_cm,cm,model parameter,design
+stand_inputs.csv,param.branch2.diameter_cm,cm,model parameter,design
+stand_inputs.csv,param.branch3.diameter_cm,cm,model parameter,design
+stand_inputs.csv,param.branch4.diameter_cm,cm,model parameter,design
+stand_inputs.csv,param.branch1.dry_density,g/cm3,model parameter,design
+stand_inputs.csv,param.branch2.dry_density,g/cm3,model parameter,design
+stand_inputs.csv,param.branch3.dry_density,g/cm3,model parameter,design
+stand_inputs.csv,param.branch4.dry_density,g/cm3,model parameter,design
+design_coordinates.csv,stand_sample_id,code/index,case key,design
+design_coordinates.csv,seed,code/index,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,sample_index,code/index,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,sampling_strategy,code/index,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.agb_stratum,code/index,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.lhs_batch,code/index,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.diameter_class,code/index,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.trunk_diameter_cm,cm,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.basal_area_m2_ha,m2/ha,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.mimics_basal_area_m2_ha,m2/ha,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.trees_per_ha,trees/ha,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.clear_bole_height_m,m,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.live_crown_ratio,1,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.crown_to_bole_ratio,1,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.total_height_m,m,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.crown_height_m,m,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.crown_ratio,1,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.LAI,m2/m2,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.leaf_area_m2,m2,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.leaf_LMA_kg_m2,kg/m2,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.derived_leaf_density_m3,1/m3,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.leaf_density_quantization_error_m3,1/m3,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.target_branch_woody_fraction,1,"sampling coordinate, label or diagnostic",design
+design_coordinates.csv,stand.branch_woody_fraction,1,"sampling coordinate, label or diagnostic",design
+derived_agb.csv,stand_sample_id,code/index,case key,primary
+derived_agb.csv,agb.trunk_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.branch_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.leaf_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.total_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.total_Mg_ha,Mg/ha,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.trunk_fraction,1,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.branch_fraction,1,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.leaf_fraction,1,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.branch1_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.branch2_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.branch3_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.branch4_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.old_no_needle_Mg_ha,Mg/ha,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.needle_Mg_ha,Mg/ha,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.needle_kg_m2,kg/m2,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.needle_fraction,1,"derived biomass, fraction or corrected interval",primary
+derived_agb.csv,agb.corrected_interval,code/index,"derived biomass, fraction or corrected interval",primary

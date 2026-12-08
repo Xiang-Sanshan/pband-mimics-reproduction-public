@@ -1,0 +1,324 @@
+{
+  "schema": "fig06-validation-v1",
+  "mode": "refit",
+  "external_input_sha256": {
+    "partial": {
+      "points": "5912c15537e2c4dcc194d2e1243eb7822d18cabff28182e02da0597b5084cffa",
+      "curves": "509d09b5f65b18ea2af9451dc3e87b7ae3630d7a9e8f09652d44142f4b0b211e",
+      "summaries": "729dcbcce35906d8d07c9ecf2335ecb6508efaf021ceadbb6a82ab512e958a64"
+    },
+    "structure_mass": {
+      "points": "8da587d09af5381fae3a6338a0ab0baa1b8a2c801253fbfffd527e6c02380cc3",
+      "curves": "05084bddd77cd0d6edd59704ff1c0e66b38c8bdbdaf0ce0815bd23f67c2dcca4",
+      "summaries": "48e5ed9358685f314e1f185ec4373db26bfdf6ff37315fead0e8b5081f1fa4f9"
+    }
+  },
+  "pairing": {
+    "partial": {
+      "stand_count": 500,
+      "rows": 3000
+    },
+    "structure_mass": {
+      "stand_count": 500,
+      "rows": 3000
+    }
+  },
+  "physical_solver_run": false,
+  "bootstrap_refit_run": true,
+  "identity": {
+    "partial": {
+      "stand_count": 500,
+      "rows": 3000,
+      "identity_sha256": "5d764fe12c0f03cefab8b3719d098fa5178d151cdf8155132755b3c9f03d715e",
+      "packaged_agb_max_abs_Mg_ha": 5.684341886080802e-14,
+      "packaged_mimics_power_max_abs": 0.0,
+      "reference_AGB_300_430_count": 112,
+      "reference_AGB_gt430_count": 9,
+      "packaged_agb_atol_Mg_ha": 1e-10,
+      "actual_over_reference": {
+        "minimum": 0.46430124314213916,
+        "median": 0.614427077245314,
+        "maximum": 0.8999495925617742
+      }
+    },
+    "structure_mass": {
+      "stand_count": 500,
+      "rows": 3000,
+      "identity_sha256": "5d764fe12c0f03cefab8b3719d098fa5178d151cdf8155132755b3c9f03d715e",
+      "packaged_agb_max_abs_Mg_ha": 5.684341886080802e-14,
+      "packaged_mimics_power_max_abs": 0.0,
+      "reference_AGB_300_430_count": 112,
+      "reference_AGB_gt430_count": 9,
+      "packaged_agb_atol_Mg_ha": 1e-10,
+      "actual_over_reference": {
+        "minimum": 0.9998129834454011,
+        "median": 0.9999998008159339,
+        "maximum": 1.0002232881387882
+      }
+    }
+  },
+  "refit_errors": {
+    "partial": {
+      "MIMICS-I HH": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 5.551115123125783e-16,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "MIMICS-I HV": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 1.1102230246251565e-15,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "MIMICS-I VV": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 1.1102230246251565e-16,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "PolSARproSim+ HH": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 8.326672684688674e-17,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "PolSARproSim+ HV": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 1.2212453270876722e-15,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "PolSARproSim+ VV": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 4.163336342344337e-17,
+        "pointwise_ci_max_abs_db": 0.0
+      }
+    },
+    "structure_mass": {
+      "MIMICS-I HH": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 5.551115123125783e-16,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "MIMICS-I HV": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 1.1102230246251565e-15,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "MIMICS-I VV": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 1.1102230246251565e-16,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "PolSARproSim+ HH": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 2.220446049250313e-16,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "PolSARproSim+ HV": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 4.440892098500626e-16,
+        "pointwise_ci_max_abs_db": 0.0
+      },
+      "PolSARproSim+ VV": {
+        "curve_max_abs_db": 0.0,
+        "summary_max_abs_db": 1.1102230246251565e-16,
+        "pointwise_ci_max_abs_db": 0.0
+      }
+    }
+  },
+  "bootstrap_support": {
+    "partial": {
+      "MIMICS-I HH": {
+        "counts_sha256": "286c9eb95f863b8e8f39cb69467337cfdb93a2fcb55f3a6f7599dcac68b638fa",
+        "finite_mask_sha256": "7a4d2fe2b11fb87382de1574d2964a4378da12d6183f2894a004246e07224035",
+        "minimum": 188,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "MIMICS-I HV": {
+        "counts_sha256": "def428d2dd1fee5137c1a1838477d7500c7f9d8834b1d1faf639107d34c26145",
+        "finite_mask_sha256": "7a4d2fe2b11fb87382de1574d2964a4378da12d6183f2894a004246e07224035",
+        "minimum": 186,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "MIMICS-I VV": {
+        "counts_sha256": "3ba3e67d97ccf1ed9301d61b7567cee37c1291327884cfc3d7ee4662df9507bc",
+        "finite_mask_sha256": "7a4d2fe2b11fb87382de1574d2964a4378da12d6183f2894a004246e07224035",
+        "minimum": 191,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "PolSARproSim+ HH": {
+        "counts_sha256": "54407e36a183a229b8fe646024a81e0e80cfc43c45b70c8d9ffa835c8083a247",
+        "finite_mask_sha256": "7a4d2fe2b11fb87382de1574d2964a4378da12d6183f2894a004246e07224035",
+        "minimum": 190,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "PolSARproSim+ HV": {
+        "counts_sha256": "33c99056ec24972214082aa34d0c9529404a9322f74841dd5e9370fbbfe34364",
+        "finite_mask_sha256": "421ed1cebb4ea0f97e2313af4ef92806f6fbc9378396cc3bf907c9ebef78ad8a",
+        "minimum": 187,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "PolSARproSim+ VV": {
+        "counts_sha256": "af57daf9d20f0cfb7ca21b292af711cff8ae559522f256deff8a692398b30b40",
+        "finite_mask_sha256": "421ed1cebb4ea0f97e2313af4ef92806f6fbc9378396cc3bf907c9ebef78ad8a",
+        "minimum": 178,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      }
+    },
+    "structure_mass": {
+      "MIMICS-I HH": {
+        "counts_sha256": "286c9eb95f863b8e8f39cb69467337cfdb93a2fcb55f3a6f7599dcac68b638fa",
+        "finite_mask_sha256": "7a4d2fe2b11fb87382de1574d2964a4378da12d6183f2894a004246e07224035",
+        "minimum": 188,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "MIMICS-I HV": {
+        "counts_sha256": "def428d2dd1fee5137c1a1838477d7500c7f9d8834b1d1faf639107d34c26145",
+        "finite_mask_sha256": "7a4d2fe2b11fb87382de1574d2964a4378da12d6183f2894a004246e07224035",
+        "minimum": 186,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "MIMICS-I VV": {
+        "counts_sha256": "3ba3e67d97ccf1ed9301d61b7567cee37c1291327884cfc3d7ee4662df9507bc",
+        "finite_mask_sha256": "7a4d2fe2b11fb87382de1574d2964a4378da12d6183f2894a004246e07224035",
+        "minimum": 191,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "PolSARproSim+ HH": {
+        "counts_sha256": "54407e36a183a229b8fe646024a81e0e80cfc43c45b70c8d9ffa835c8083a247",
+        "finite_mask_sha256": "7a4d2fe2b11fb87382de1574d2964a4378da12d6183f2894a004246e07224035",
+        "minimum": 190,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "PolSARproSim+ HV": {
+        "counts_sha256": "33c99056ec24972214082aa34d0c9529404a9322f74841dd5e9370fbbfe34364",
+        "finite_mask_sha256": "421ed1cebb4ea0f97e2313af4ef92806f6fbc9378396cc3bf907c9ebef78ad8a",
+        "minimum": 187,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      },
+      "PolSARproSim+ VV": {
+        "counts_sha256": "af57daf9d20f0cfb7ca21b292af711cff8ae559522f256deff8a692398b30b40",
+        "finite_mask_sha256": "421ed1cebb4ea0f97e2313af4ef92806f6fbc9378396cc3bf907c9ebef78ad8a",
+        "minimum": 178,
+        "maximum": 300,
+        "contrast_valid_replicates": 300
+      }
+    }
+  },
+  "exact_support_and_finite_masks": true,
+  "tolerance_db": 1e-07,
+  "bootstrap_replicates_per_group": 300,
+  "minimum_supported_replicates": 285,
+  "model_order": [
+    "MIMICS-I",
+    "PolSARproSim+"
+  ],
+  "polarization_order": [
+    "HH",
+    "HV",
+    "VV"
+  ],
+  "bootstrap_seed": "20260930 + 10*model_index + polarization_index",
+  "software": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.1"
+  },
+  "contrasts_430_minus300_db": {
+    "partial": {
+      "MIMICS-I HH": {
+        "delta_430_minus300_db": -0.6046158379705369,
+        "ci025_db": -0.8652935928407316,
+        "ci975_db": -0.21678046785912958
+      },
+      "MIMICS-I HV": {
+        "delta_430_minus300_db": 0.5658512611648185,
+        "ci025_db": 0.2622912836467754,
+        "ci975_db": 0.7903375569863705
+      },
+      "MIMICS-I VV": {
+        "delta_430_minus300_db": 0.5224333897496827,
+        "ci025_db": 0.3114227566393431,
+        "ci975_db": 0.7245199742690078
+      },
+      "PolSARproSim+ HH": {
+        "delta_430_minus300_db": 0.1166091224544008,
+        "ci025_db": -0.29275898543035533,
+        "ci975_db": 0.6817244859832904
+      },
+      "PolSARproSim+ HV": {
+        "delta_430_minus300_db": 0.9047286833972068,
+        "ci025_db": 0.5270466641805022,
+        "ci975_db": 1.3392517678919131
+      },
+      "PolSARproSim+ VV": {
+        "delta_430_minus300_db": -0.022120163669403947,
+        "ci025_db": -0.5436869632544626,
+        "ci975_db": 0.579137075015453
+      }
+    },
+    "structure_mass": {
+      "MIMICS-I HH": {
+        "delta_430_minus300_db": -0.6046158379705369,
+        "ci025_db": -0.8652935928407316,
+        "ci975_db": -0.21678046785912958
+      },
+      "MIMICS-I HV": {
+        "delta_430_minus300_db": 0.5658512611648185,
+        "ci025_db": 0.2622912836467754,
+        "ci975_db": 0.7903375569863705
+      },
+      "MIMICS-I VV": {
+        "delta_430_minus300_db": 0.5224333897496827,
+        "ci025_db": 0.3114227566393431,
+        "ci975_db": 0.7245199742690078
+      },
+      "PolSARproSim+ HH": {
+        "delta_430_minus300_db": -0.22366430389794756,
+        "ci025_db": -0.641740518001287,
+        "ci975_db": 0.3568058162455458
+      },
+      "PolSARproSim+ HV": {
+        "delta_430_minus300_db": 0.6848798402204288,
+        "ci025_db": 0.3152410834473324,
+        "ci975_db": 1.0241897931847865
+      },
+      "PolSARproSim+ VV": {
+        "delta_430_minus300_db": 0.3938166014695619,
+        "ci025_db": 0.2111751575367549,
+        "ci975_db": 0.5726071263026964
+      }
+    }
+  },
+  "render": {
+    "panel_count": 6,
+    "curve_count": 9,
+    "grid_count": 405,
+    "rmse_db": {
+      "HH": [
+        1.3393564299776204,
+        0.4426769640085482
+      ],
+      "HV": [
+        1.0189769636643646,
+        0.592333857132523
+      ],
+      "VV": [
+        3.918201963168881,
+        1.1721798443586267
+      ]
+    },
+    "layout": "same six-panel semantics; portable layout, not pixel-identical"
+  },
+  "source_inputs_unchanged_after_run": true,
+  "paper_version": "final_3.2"
+}

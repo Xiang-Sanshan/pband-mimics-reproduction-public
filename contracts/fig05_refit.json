@@ -1,0 +1,40 @@
+{
+  "schema": "fig05-refit-v1",
+  "paper_version": "final_2.1",
+  "settings": {
+    "seed": 26021121,
+    "bootstrap_replicates": 1000,
+    "lowess_frac": 0.3,
+    "robust_iterations": 3,
+    "support_threshold": 950,
+    "grid_points": 182,
+    "max_gap_Mg_ha": 20,
+    "min_block_stands": 10
+  },
+  "generation_inputs": {
+    "data/analysis/fig05_total_elasticities.csv.gz": "a7a57a49156c45caf3acd7a8f551542cb38dfde3e2866a466ca4415a64425589",
+    "paper/figures/fig05/paired_endpoints.csv": "a955cd671f232bc71e5ca650304dbbc9c56948aa6d6fd8b090eb902ab7619bf6",
+    "data/stands500/design_coordinates.csv": "b594148a4f61f7d65c1bb51cbb554d17d0ec3afc3ed74e0fc9181ccca3c70454"
+  },
+  "verification_references": {
+    "strict_joint3_lowess_bootstrap_95.csv": "c91cd8354a3d575cb6df6e31673f793ebd1965c2729d0847b1999f02dccaf7cf",
+    "elasticity_lowess_95.csv": "af3db0a78ca73a52302330df66d28ed5ebbeb4fc1cc97ae5a5adc468a1db38de"
+  },
+  "acceptance": {
+    "upper_absolute_tolerance": 0.0,
+    "middle_absolute_tolerance": 1e-12,
+    "relative_tolerance": 0.0,
+    "support_counts": "exact",
+    "finite_masks": "exact",
+    "rationale": "Upper values match exactly in the pinned environment. Middle tolerance is declared before this implementation: dimensionless elasticity values permit float64 library roundoff (~1e-15 in prior audit), without allowing a changed seed, grouping, method or support."
+  },
+  "expected_draws_sha256_i64le": "51780771646cdb159b64d3deab6158fb7889144591f9e54e9e495efc678a8238",
+  "original_algorithm_sources": {
+    "paper/figures/fig06_water_oat_AD_20261121_v2/render_fig06_v2.py": "f276d47dd7fe0b02617b26fa5c3a6872268e27017635c994a6fca506e6a11e10",
+    "paper/figures/fig06_water_oat_AD_20261121_v3/render_fig06_v3.py": "700250ee5bc01b5c2d144786ef95d9ff5bb19644a92dc1b9c18dd4d21b3aa7da",
+    "paper/figures/fig06_water_oat_AD_20261121_v4/render_fig06_v4.py": "84409b6746a6b9e315a1619394fa74f4702a2661546f92256961613a74f84e4b",
+    "paper/figures/fig05_moisture_relative_20261123_v1/render_fig05.py": "147b3b8979a534b38f90a200d676426de2efd9f25e04a975dba4e37508d961e1",
+    "paper/figures/fig05_moisture_relative_20261123_v1/total_elasticities.csv": "6604001ab81b06cac67d9cee312a1ac4183c592abd43a210832b024053df81a3",
+    "paper/figures/fig05_moisture_relative_20261123_v1/fit_inputs.npz": "35338e883cd9329bdca8caa442326cd19e09c40a996c4b71e510e639d1dec35b"
+  }
+}

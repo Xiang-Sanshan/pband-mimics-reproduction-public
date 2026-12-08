@@ -1,0 +1,116 @@
+{
+  "version": "final_1.3",
+  "source_directory": "paper/figures/fig04_fixed_agb_elasticity_20261123_v1",
+  "source_renderer_sha256": "1a0a138d772d64b827e269ec559fe71973cafd6aeba2e970636b2bb2c0f69170",
+  "upstream_derivatives_sha256": "9e44af1d7bcaad50b5c29c44ed9a41233105b9ed515fa577d545c2045e06f8e6",
+  "files": {
+    "elasticities.csv": "68678284b94d8be6062f328c319a60b35767a93a44377dc09cb33e56db849ee1",
+    "reference_summary.csv": "b239c82e3198e0bc25f50d82f2b512b709358d9095cdc661666a72963ea4f6a6"
+  },
+  "references": {
+    "png": "4e7f35154ecf3afe322ea8a8358aca65f1760f914670f857646a5e86e52a5693",
+    "svg": "2ecbf4be1f3def361593bd7ef522f3cba42c626549cfc7b4e6f4083bba7bc816",
+    "pdf": "6fc741967d5afd855a2d694efbe8b593b543bbda32577c009be4b83c1c968989"
+  },
+  "reference_svg_summary": {
+    "viewbox": "0 0 756 864",
+    "panels": {
+      "axes_1": {
+        "frame": "M 120.96 213.880015  L 291.989508 213.880015  L 291.989508 76.032  L 120.96 76.032  z ",
+        "markers": 0,
+        "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "line_paths": 8,
+        "line_sha256": "f731e08ef282fb6faaadcc6991e16324f11e69442c43b883ffd6c52a628c1c5e",
+        "labels_sha256": "9d435848ba655aaec65c7d004caaa4381a3a650dcac91c9312407204cad59a33"
+      },
+      "axes_2": {
+        "frame": "M 348.429246 213.880015  L 519.458754 213.880015  L 519.458754 76.032  L 348.429246 76.032  z ",
+        "markers": 0,
+        "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "line_paths": 4,
+        "line_sha256": "1f9723fdc0890b647d731e38d39f58247f39ee2d8ca5ba2bf93940dbcc7e4206",
+        "labels_sha256": "934d302eaca4aad305adeeeb70d3482069acd183aee9180e6ceb3d88c9aeaab5"
+      },
+      "axes_3": {
+        "frame": "M 575.898492 213.880015  L 746.928 213.880015  L 746.928 76.032  L 575.898492 76.032  z ",
+        "markers": 0,
+        "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "line_paths": 4,
+        "line_sha256": "1bcfc5b94a75aa7d600100255db4bd5f799a042308af0ce3febae35636d33e57",
+        "labels_sha256": "28010cb46b1d5a671d173135c67676e1d2cda7205b4332d4843fe09c565c5c8f"
+      },
+      "axes_4": {
+        "frame": "M 120.96 411.002677  L 291.989508 411.002677  L 291.989508 273.154662  L 120.96 273.154662  z ",
+        "markers": 100,
+        "marker_sha256": "244a84c2cebf2e9cfa3f0df9ee26e7b4b4842fdcba2202563758ad0fe65e8ccb",
+        "line_paths": 1,
+        "line_sha256": "b0782489d98397a3cb5e631bcd550ee2b21e98b3439e3b6485f290f7b40636b2",
+        "labels_sha256": "b3c6be8d897518552264a9f95835f589e347f173cb7c8d5389ee8b3fb3f42ca2"
+      },
+      "axes_5": {
+        "frame": "M 348.429246 411.002677  L 519.458754 411.002677  L 519.458754 273.154662  L 348.429246 273.154662  z ",
+        "markers": 100,
+        "marker_sha256": "ab1dd0b6c18344fa667ae76489eb488e4dff5da9eaa63f2946b4f5affe2b9f76",
+        "line_paths": 1,
+        "line_sha256": "8e22d87064a3897a3a02303fe7219a6ee22d49fec3138b472e346b48c7c08f0d",
+        "labels_sha256": "42b0de90765569a460d29d0c208b3bfa85197b180d07d5aa8233dede86124a82"
+      },
+      "axes_6": {
+        "frame": "M 575.898492 411.002677  L 746.928 411.002677  L 746.928 273.154662  L 575.898492 273.154662  z ",
+        "markers": 100,
+        "marker_sha256": "e86610f64dfe1dc694b9202132149ca16f1cc053da60783ecf696ddf977c8448",
+        "line_paths": 1,
+        "line_sha256": "24e22fd804d53fbbbf34d358d56822a9af949868bd31f5913758d27642eee013",
+        "labels_sha256": "bea78e76059a2e2b3cb36f39156b1c17c3e962e84e82e5f9a616cc3bd39cfea5"
+      },
+      "axes_7": {
+        "frame": "M 120.96 608.125338  L 291.989508 608.125338  L 291.989508 470.277323  L 120.96 470.277323  z ",
+        "markers": 100,
+        "marker_sha256": "6c86246ffdd949aec4178b0474c54a745d936210b7e5fa717db783d51e25ee05",
+        "line_paths": 1,
+        "line_sha256": "f5b51b6fcda81c660e2b36c4f887323b7cd350800c1328c895990444c58033f9",
+        "labels_sha256": "8ffb5e16848d4a792d2429ccbf8b04a0def38f36725f27b22baa8c1cc22920a1"
+      },
+      "axes_8": {
+        "frame": "M 348.429246 608.125338  L 519.458754 608.125338  L 519.458754 470.277323  L 348.429246 470.277323  z ",
+        "markers": 100,
+        "marker_sha256": "aaf4ef57c5b097e2038f47f660c3cc0351d096e52f0a0024be5e51f5aa427b85",
+        "line_paths": 1,
+        "line_sha256": "7ee4c130f4689ce2873a6f095dd58e80c24c845bbd2ccf50c25b86c3dd53bea6",
+        "labels_sha256": "264446863a5bd66d662e24596aefaa3e5540993906598365864de9ccb2db0d36"
+      },
+      "axes_9": {
+        "frame": "M 575.898492 608.125338  L 746.928 608.125338  L 746.928 470.277323  L 575.898492 470.277323  z ",
+        "markers": 100,
+        "marker_sha256": "ccf054cba971af609aab40ea50e41b4a72fabc36cbb14082e4ed7357b87cf303",
+        "line_paths": 1,
+        "line_sha256": "5cb396c860ad2752d73a89603d36267b48bfe6db83e4a8c7b02105f19062e98a",
+        "labels_sha256": "5fa9bab3476f36461c72530919799e15a743440a836240f29eef8a23bde83fb5"
+      },
+      "axes_10": {
+        "frame": "M 120.96 805.248  L 291.989508 805.248  L 291.989508 667.399985  L 120.96 667.399985  z ",
+        "markers": 100,
+        "marker_sha256": "774d64d086fbab360d700f7d59fe66168269fc3ba8c26f329cdb6c6aafe81e6c",
+        "line_paths": 1,
+        "line_sha256": "ef39c8604648c4d6fd2772a7921daba7b04a6e4ae3827df0a5f4b501a1c56166",
+        "labels_sha256": "f9413c31c7ffc927e6244c06a1a1a854d3f5034f83c65bd83d51b5d1d3f994bc"
+      },
+      "axes_11": {
+        "frame": "M 348.429246 805.248  L 519.458754 805.248  L 519.458754 667.399985  L 348.429246 667.399985  z ",
+        "markers": 100,
+        "marker_sha256": "da5b5e4b207ec114462d0a30a3e1d808adab111850f43cecc2d77f143591bb5e",
+        "line_paths": 1,
+        "line_sha256": "aa6b0888623debb173449950ba86cc1c1568945a47b6dace569de89126ea1a9e",
+        "labels_sha256": "6a759d5020648bbebca571b0163e0006e6c04fde8f89d5a698d11eefd5c6d3c0"
+      },
+      "axes_12": {
+        "frame": "M 575.898492 805.248  L 746.928 805.248  L 746.928 667.399985  L 575.898492 667.399985  z ",
+        "markers": 100,
+        "marker_sha256": "3133c10b5baed2c01148f20da8347b4b838309593a8f7c067f9dd2c7f4534039",
+        "line_paths": 1,
+        "line_sha256": "4a706cbe5b62b545cfb1d91acdaa4e7e4ce41ea9dc482fa4190e9f9512e8fdeb",
+        "labels_sha256": "aa67615e57a1007092374e57743cabb5a13bdfd5b035de32fe5cefe6c1be4db5"
+      }
+    }
+  }
+}

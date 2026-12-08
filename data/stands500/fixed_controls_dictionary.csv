@@ -1,0 +1,28 @@
+field,unit,basis,source,input_file,source_parameter,interpretation
+param.radar.frequency_ghz,GHz,model control,primary,,,existing final-primary fixed control
+param.radar.look_angle_deg,degree,model control,primary,,,existing final-primary fixed control
+param.trunk.moisture,kg/kg wet vegetation mass,water mass / wet vegetation mass,primary,,,existing final-primary fixed control
+param.leaf.moisture,kg/kg wet vegetation mass,water mass / wet vegetation mass,primary,,,existing final-primary fixed control
+param.ground.soil_moisture,m3/m3,water volume / bulk soil volume,primary,,,existing final-primary fixed control
+param.ground.rms_height_cm,cm,model control,primary,,,existing final-primary fixed control
+param.branch1.moisture,kg/kg wet vegetation mass,water mass / wet vegetation mass,primary,,,existing final-primary fixed control
+param.branch2.moisture,kg/kg wet vegetation mass,water mass / wet vegetation mass,primary,,,existing final-primary fixed control
+param.branch3.moisture,kg/kg wet vegetation mass,water mass / wet vegetation mass,primary,,,existing final-primary fixed control
+param.branch4.moisture,kg/kg wet vegetation mass,water mass / wet vegetation mass,primary,,,existing final-primary fixed control
+material_leaf_FORM,code/index,model control,primary,,,existing final-primary fixed control
+material_branch1_4_FORM,code/index,model control,primary,,,existing final-primary fixed control
+needle.density_m3,1/m3,model control,needle,,,existing final-primary fixed control
+needle.diameter_cm,cm,model control,needle,,,existing final-primary fixed control
+needle.length_cm,cm,model control,needle,,,existing final-primary fixed control
+needle.dry_density,g/cm3,model control,needle,,,existing final-primary fixed control
+needle_moisture,kg/kg wet vegetation mass,water mass / wet vegetation mass,baseline,,,existing final-primary fixed control
+surface_correlation_length,cm,model control,baseline,,,existing final-primary fixed control
+param.trunk.size_pdf_mode,code/index,model control,design,,,existing final-primary fixed control
+param.leaf.enabled,code/index,model control,design,,,existing final-primary fixed control
+param.trunk.dielectric_mode,code/index,model control,design,,,existing final-primary fixed control
+param.ground.dielectric_mode,code/index,model control,design,,,existing final-primary fixed control
+env.veg_temp_c,degree_C,Celsius temperature,material_inputs,environment.input,Tstrt,vegetation temperature
+env.soil_temp_c,degree_C,Celsius temperature,material_inputs,environment.input,Tstrt,soil temperature
+ground.sand_mass_fraction,kg/kg soil texture,soil texture by weight,material_inputs,ground.input,Sstrt,sand percentage divided by 100
+ground.clay_mass_fraction,kg/kg soil texture,soil texture by weight,material_inputs,ground.input,Cstrt,clay percentage divided by 100
+ground.silt_mass_fraction,kg/kg soil texture,soil texture by weight; silt is residual,material_residual,ground.input,residual,1 - sand fraction - clay fraction

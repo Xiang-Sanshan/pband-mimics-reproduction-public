@@ -1,0 +1,666 @@
+{
+  "edition": "Manuscript 3.2 reproduction snapshot",
+  "scope": "Inventory of the included reproduction files. Excludes this inventory itself.",
+  "files": [
+    {
+      "path": "FIGURE6.md",
+      "bytes": 1972,
+      "sha256": "0747488ea1b0ebb5e53bdfb434a0151f5a363e41b224482126e8345ff95c52c6",
+      "category": "Documentation"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2871,
+      "sha256": "3df5fdec520163dd076faa6560e14f591faefeac695858e3734694caf08ca4a1",
+      "category": "Documentation"
+    },
+    {
+      "path": "SCOPE.md",
+      "bytes": 1740,
+      "sha256": "a8dd36cce7d926de7b75b3047ea6c32768f6d4d94f641160f16df480275dd6ff",
+      "category": "Distribution scope"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 10,
+      "sha256": "747bbf864abb36c555efa94730a1436ad276713d08bc96f064a3ff0000862170",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "analysis/archived_fig04_table03.py",
+      "bytes": 8809,
+      "sha256": "6df8ac2e38786b7be0ed5f272ea50b6e1a05e1429487ba47929630592a80681d",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/fig05_refit.py",
+      "bytes": 10403,
+      "sha256": "5b55cfe22f8bc6847b86fc821293305527e1d81d0eec368154f230cb84b71131",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/figure6_external.py",
+      "bytes": 18135,
+      "sha256": "5f63fedc413c0c18f4344492c1319a0e68c092d2dfd3b1c4823857f39bb28419",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/figure_statistics.py",
+      "bytes": 11839,
+      "sha256": "0dccebd3c42584cd19a6800a645a1d295747c1f4857bc386b10dc5786e6f5b19",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/stand_sampling/__init__.py",
+      "bytes": 72,
+      "sha256": "269a5b7dde98f42c21b36abae7fbbaa186c7c95ff6b5f4a5fcc17f5ec5c08aa0",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/stand_sampling/mass.py",
+      "bytes": 7677,
+      "sha256": "767065a0239a545c8e31c4909d2f0a589550d772fde1f2e031fa705fd7208e6b",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/stand_sampling/quantization.py",
+      "bytes": 1616,
+      "sha256": "3e756448b200ebc6ca8497b084fb8d1cf57046f35419078db1a943e8a341910d",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/stand_sampling/sampler.py",
+      "bytes": 19744,
+      "sha256": "6cf61e5d125666a803558152ec7cdee5bd9da6613c93d68e992d458bf9fa6249",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/supplement.py",
+      "bytes": 5378,
+      "sha256": "2b609a9aa9944b6d3542837d043a1b0acc6900fe2019a9cc634aa7d60b8ea602",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "archive/Fig6_receipt_summary.svg",
+      "bytes": 7648,
+      "sha256": "2b8f16c5ec143b0c099c7b75d467372ffbf416f2ce411ff3b6d5d474b19938ad",
+      "category": "Graphic drawn only from the accepted aggregate receipt"
+    },
+    {
+      "path": "contracts/fig05_refit.json",
+      "bytes": 2384,
+      "sha256": "55a627c49326c4baad957973ce293a802cb50e6bcc2dd8afed868a95a6192266",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "data/analysis/fig02_pband_responses.csv",
+      "bytes": 100280,
+      "sha256": "307e951e639989433b91f5331e8b3a983438c11c5eab6fe2c659efcd3924b0f5",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "data/analysis/fig03_stand_elasticities.csv.gz",
+      "bytes": 575953,
+      "sha256": "919a28d7999f93799aeedfd5a0c61a43d6f8bd25308e9d8499705e248b7d8bec",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "data/analysis/fig05_total_elasticities.csv.gz",
+      "bytes": 182059,
+      "sha256": "a7a57a49156c45caf3acd7a8f551542cb38dfde3e2866a466ca4415a64425589",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "data/analysis/provenance.json",
+      "bytes": 2801,
+      "sha256": "a67ef30325d05a356e451c04ec5dcb7b0fbc999c79d1e7ad80dda84f87e8de96",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "data/stands500/case_mapping.csv",
+      "bytes": 73866,
+      "sha256": "9dd0a6120d3ef6aa1db8c00e6dc6743b7d432e77f05b74f5023d7093dd4c2fe0",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/derived_agb.csv",
+      "bytes": 160794,
+      "sha256": "f208948dccb7c67808b1b2297f2332981b0816cd49295ba6b0fb6ed5ba21ce17",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/design_constraints.json",
+      "bytes": 3078,
+      "sha256": "3674d00b9c8b9c46dfdb6681e8fd018e40fea3ad50d8d8d5d7b6560e36f54990",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/design_coordinates.csv",
+      "bytes": 197494,
+      "sha256": "b594148a4f61f7d65c1bb51cbb554d17d0ec3afc3ed74e0fc9181ccca3c70454",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/fields.csv",
+      "bytes": 6216,
+      "sha256": "7596a1359da8d2b814364001b89a16357f24b243a0e1bc9f4192bc1805b955d3",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/fixed_controls.csv",
+      "bytes": 1386,
+      "sha256": "8b4377e04d5dda24d6fb5213dc5d19006da5b9dd064dbfbb54a73baa38ed0228",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/fixed_controls_dictionary.csv",
+      "bytes": 2980,
+      "sha256": "02aa0e508fbc7b73c5a8b7074024a54192905999aa4123ecb417cba4c80bb62f",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/material_controls_provenance.json",
+      "bytes": 3806,
+      "sha256": "2c68ef20e8e8a935f8ca852c4184ad2e910a15d9fc690eeb2b9205eb67ec09d7",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/provenance.json",
+      "bytes": 2712,
+      "sha256": "3cf7e3ab2fad83dc77ee709cf7c070eadc6e690e324b14af82bbd73475a4cc85",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/range_sources.csv",
+      "bytes": 4981,
+      "sha256": "67c628c69edc1480f135efe93be15c811ab6db2eaac2a1ef0450e01d7f518ead",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/sampler_config.json",
+      "bytes": 4036,
+      "sha256": "e02a4e33f2b524c91af03c0526f55d02d09efa459eb5aff3085ad7a3319109d5",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/sampler_provenance.json",
+      "bytes": 2158,
+      "sha256": "92a300c2a8713fc689849540168f29205fb8ac8a87524514c40f3f277b16c6bb",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/sampling_agb_reference.csv",
+      "bytes": 14241,
+      "sha256": "0500342ff2797bcd42a37f2cab4bf0cfa7155d660f385fa3b029cc031ce88561",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "data/stands500/stand_inputs.csv",
+      "bytes": 86866,
+      "sha256": "2703228ad1c77eb20c82afde90ef6f52782cf9aac90acb137e404e3e6f58c7cd",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "docs/figures/manifest_final30.json",
+      "bytes": 10427,
+      "sha256": "1ce751dc7f8c8d4bf3ed0d1ec32d9fefd684f931da0bcbd5d327bdde7a9fd6ee",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "docs/validation/fig06_final32.json",
+      "bytes": 10903,
+      "sha256": "8b8e8a952146b0bfdefe141687056e3cc54f6304a82bde6357d4205e671105bd",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "docs/validation/fig06_recheck.json",
+      "bytes": 13130,
+      "sha256": "99cfbe22e905b077be1e6cb422e35ef1093723dff89b4b8fe056e5ec5ad5f71d",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "docs/validation/final32_contract.json",
+      "bytes": 14071,
+      "sha256": "8e53f2359daa554302db6b3130f66a7ae5d3b39ec1b0090c2aff565902944e9f",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "environment/fig06.lock",
+      "bytes": 202,
+      "sha256": "e9443360ad4c7a5c079e5b96c590a397c63dc45a86bd1753f6ae6ebf04a5235e",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "environment/figure1.lock",
+      "bytes": 35,
+      "sha256": "b94aa30ac210276d7c457147f8fbbc502556870e40e7335d8e983bc127e40c26",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "environment/render.lock",
+      "bytes": 189,
+      "sha256": "420569275025000153555409a0bf5a78b00b6f736c19a312555a916d83e6e0ec",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "forward/cross_model.json",
+      "bytes": 2943,
+      "sha256": "1999d05e1da1bad6d19c8a1d256f6cbcc6e3dd79fce43c6d22570eec62b81989",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "forward/mimics1_case.template.json",
+      "bytes": 480,
+      "sha256": "d90d46ad43146cb5d2b0a6fba44f72cabea27c110677c4dc5c1dbfdc8f9e4d7b",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "forward/parameter_mapping.csv",
+      "bytes": 1696,
+      "sha256": "b0ff583d187ed19213a4c1594988a10e02a7e4e2d2d6ab791a652e139fffb291",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "forward/reference_stand.template.json",
+      "bytes": 2540,
+      "sha256": "e55957cb3ada8147668c1b00589a0e87d1a034e6399e12aeb793852eaf0396a7",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "paper/figures/appendix/E07_fitted_curves.csv",
+      "bytes": 339796,
+      "sha256": "2adeeac43119134093a575277035aee01e2e1c499ba0e2e52099edb27ce94463",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/appendix/E07_paired_points.csv",
+      "bytes": 744243,
+      "sha256": "0408330670a7f7be2600eaa788965be4271f36ac8b340fb46128ec4a393765a5",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/appendix/E07_summary.csv",
+      "bytes": 1952,
+      "sha256": "83140193add0a22a862bc505a02a6d15f0db4f04d0c5f29d5ffd855106dc992d",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/appendix/render_a1.py",
+      "bytes": 3835,
+      "sha256": "0824b788bafa892c1813e0718056d3b3a69f9f48e6bd32f67441fbd3eab146f0",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/appendix/render_b1.py",
+      "bytes": 7499,
+      "sha256": "9c9aee3dfda2b0106f457cfda45b0dba919ed676467d512daea7564d7ea0dd42",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/fig01/base_v4.png",
+      "bytes": 933714,
+      "sha256": "a8fcaab9de1f292a81b849e199bfe52745d847629ab53838f63805f03923f933",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig01/render_final30.py",
+      "bytes": 10150,
+      "sha256": "a010de3b6e4c5c9adb7985d86e35bc2f51d2288d72673f929494693058d41cb7",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/fig02/data/lhs_15bin_medians.csv",
+      "bytes": 15714,
+      "sha256": "de4279a6274d23822a8fc413a3f94d088f60c90e4b3e43ff78b72abcbc07b381",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig02/figure02_total_native_points_lowess.csv",
+      "bytes": 53599,
+      "sha256": "1adb15ffc20c8fede2f4110af71b375612faec69c57db3b976ad7013dce1f350",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig02/fitted_pathway_changes_300_to_430.csv",
+      "bytes": 4183,
+      "sha256": "828e3270816613c79efe31e73b37f571c79a5b64aa7559a1c78e1ce6004ea8dd",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig02/render.py",
+      "bytes": 6100,
+      "sha256": "f602293d536512044d9e639fffc3a5247d969d5d2a0a44730753b271385d78f8",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/fig03/AD_bin_plot_data.csv",
+      "bytes": 2084096,
+      "sha256": "c1d69cbdfe5ab51d816c628ce27aa6430faf6b3f54287548c9036124e73a4e44",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig03/render_final30.py",
+      "bytes": 8897,
+      "sha256": "18fd49fede2859b4bbff581c574609eb096d079f6fef9f3dbe28384840095d68",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/fig03/table_hashes.json",
+      "bytes": 100,
+      "sha256": "c19f7ec074d4f2160ee891b830c1d074242151952a487672305699ebeb3508ed",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/figures/fig04/elasticities.csv",
+      "bytes": 69975,
+      "sha256": "68678284b94d8be6062f328c319a60b35767a93a44377dc09cb33e56db849ee1",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig04/provenance.json",
+      "bytes": 6569,
+      "sha256": "0129aeb774e50ed5b51238a512cb254de242c23046f7ab38f525af6a8d35b895",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/figures/fig04/reference_summary.csv",
+      "bytes": 6072,
+      "sha256": "b239c82e3198e0bc25f50d82f2b512b709358d9095cdc661666a72963ea4f6a6",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig04/render.py",
+      "bytes": 3915,
+      "sha256": "c6be1e69959b5c6e6892e777fa37699c1d2afdfb965873b3d4be9b2c2e664d8f",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/fig05/elasticity_lowess_95.csv",
+      "bytes": 144512,
+      "sha256": "af3db0a78ca73a52302330df66d28ed5ebbeb4fc1cc97ae5a5adc468a1db38de",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig05/paired_endpoints.csv",
+      "bytes": 334644,
+      "sha256": "a955cd671f232bc71e5ca650304dbbc9c56948aa6d6fd8b090eb902ab7619bf6",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig05/pathway_first_order_percent.csv",
+      "bytes": 2253143,
+      "sha256": "a76ca19481f3e2eb1c183e8f31b403605efc22c961e1f328f0bffcb7f6b619da",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig05/render.py",
+      "bytes": 8329,
+      "sha256": "d71ee0f69a7e780d9f634595dfc63fa4bc28c8b94e143740ca90ee683e37bbf0",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/fig05/strict_joint3_lowess_bootstrap_95.csv",
+      "bytes": 46156,
+      "sha256": "c91cd8354a3d575cb6df6e31673f793ebd1965c2729d0847b1999f02dccaf7cf",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig06/external_config.example.json",
+      "bytes": 1030,
+      "sha256": "9e4f4947e38f6c5be43979a9efff207666085073054a6a91109233a6ad879820",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/figures/fig07/contract.py",
+      "bytes": 6758,
+      "sha256": "5f71ccc1028059f7d8a33e4f83b86a5471919b2e0d735c7e596c2d562a977d1e",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/fig07/crown_pathway_pairs_36.csv",
+      "bytes": 60837,
+      "sha256": "f0b11ccb854f796a8344242fbe8b2f25eaa4e62dfa67d1b804f29760ba3c3182",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig07/mixed_pairs_12.csv",
+      "bytes": 4905,
+      "sha256": "ec64b5d88b4de61ed0029a89797672d311c32e21e931afddb26c68fd9f87e5ed",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig07/mixed_step_grid_48.csv",
+      "bytes": 22734,
+      "sha256": "a32bd5a4f48dd4a12140054001a6f1e013c4781a0e6c3520c82516c941ce0fff",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig07/moisture_pathway_pairs_72.csv",
+      "bytes": 37034,
+      "sha256": "46a80f03e9cb7355813269241c0bca331f8d6a56254ebe29e66d878426b4276e",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig07/provenance.json",
+      "bytes": 16045,
+      "sha256": "54c9dd313971f9e526651c457beeddbcc915355ababe9a41c28060e2607bd780",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/figures/fig07/render.py",
+      "bytes": 7871,
+      "sha256": "34cd8e1bcb443d95bf9b3e82fddd4cfda0dd1da06cff316caaf65bae8cefd499",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "paper/figures/fig07/structure_pairs_84.csv",
+      "bytes": 29717,
+      "sha256": "e848e33da3f90a94c4d6d8051ad0a57e79cff1579802d46534931fce208f3fb6",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/fig07/water_pairs_36.csv",
+      "bytes": 17076,
+      "sha256": "96052b0a8f48ba07788d80d394241acc9acda4311a44f1e6f17da834e44fe43c",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "paper/figures/supplement_provenance.json",
+      "bytes": 5887,
+      "sha256": "71a9912bbaafbbe2eb37e7f81d3514a4df53d9c3888ab9e6d3860672e71ffa29",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/figures/supplement_provenance_final30.json",
+      "bytes": 6456,
+      "sha256": "83d504d8a5ceb73f4df0f2499deecb71fd8740ba2ff86234524c32c75c1165b2",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/tables/table03/provenance.json",
+      "bytes": 796,
+      "sha256": "dc751a31ccd0698908f811d8f49d486803e16627756d1ebc7331370136b896f3",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/tables/table03/reference_water.json",
+      "bytes": 7387,
+      "sha256": "7ed366a3d81edb691a0a6ff74b2256357a5a48318d37dac8c25a93f3c43debcb",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "review.py",
+      "bytes": 5988,
+      "sha256": "f7f1032cdeca560bd8ddaa0825647d024be34ecc4394b9f39034427ca40f15c1",
+      "category": "Reproduction interface"
+    },
+    {
+      "path": "tools/check_analysis.py",
+      "bytes": 2067,
+      "sha256": "1d5754731f322fd563520f27537bf98033faf755ac5fb35670aa1ccdfc6067ee",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/fig6_access.py",
+      "bytes": 937,
+      "sha256": "569a393a6d3f4b2be2e40b112eb3e84dad78794cf6b03e115e9bae51e4d05613",
+      "category": "Reproduction interface"
+    },
+    {
+      "path": "tools/figure6_external.py",
+      "bytes": 780,
+      "sha256": "8dee2f62ccd62130861ee36fc1c8b2ff8b3dd9fee820f67b105e03d5cb0b54e5",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/forward_inputs.py",
+      "bytes": 2110,
+      "sha256": "63de981fc9beae1a35e7b6d3d2e6e3a8fdc3f1086f860e6c830192b9fda2657e",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/receipt_plot.py",
+      "bytes": 4463,
+      "sha256": "1af842805e4cae8804894c72d2df76dbe282ccf3f1f24c28cabcd8ddf493bcd7",
+      "category": "Receipt plot code"
+    },
+    {
+      "path": "tools/refit_fig05.py",
+      "bytes": 4378,
+      "sha256": "9bdec6c544a14d98faf24487353b2cbc342998352b692d310bcb716f798caa38",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/release_contract.py",
+      "bytes": 1203,
+      "sha256": "d08b032f90561ca967a0c8478fa05708c5c9827238fae95ef62e9d494bd9e047",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/render_fig07.py",
+      "bytes": 1817,
+      "sha256": "bfc12919ddf08987a7a8b11c2287b69aa2b43baa8366e544c4227a09cdc07867",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/render_figures.py",
+      "bytes": 7215,
+      "sha256": "121a3d56384d5424c3d5ade583b2b92133cce81737c880e6e9a98dc5c702334c",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/reproduce.py",
+      "bytes": 13358,
+      "sha256": "edc3c9a4767cd9e115d2becd63297f2d96f4b5faf23a6dd1fd68fc3e675ef7f5",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/reproduce_supplement.py",
+      "bytes": 8375,
+      "sha256": "441d48b095100639d54c383b73ff77c0bbd77f5eaecfd27ee951356265e2cd6f",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/resample_stands500.py",
+      "bytes": 7241,
+      "sha256": "f135f1e7f9e700c6e2bc74711569278e7f67fd62da627845e1a35bd9c089c411",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/submission_fig6.py",
+      "bytes": 2057,
+      "sha256": "829759fdad50a19ff9b834cfb6421e06b69fd6353d4b57d56c69ffcde628757a",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/submission_tables.py",
+      "bytes": 4531,
+      "sha256": "235396bc5893f0e2736f8a45b1f2e531af52706cba63d98cdbd5a665f8e6b749",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/verify_fig06_receipt.py",
+      "bytes": 4730,
+      "sha256": "327b1792e360952220108a8b97ddb86931ef6c678ce11af4875caf3dde6aee9d",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/verify_fig07.py",
+      "bytes": 6059,
+      "sha256": "d36a90205bfe136b8cf0d2d0625f35c1e68ac24b8024276370ebf3fd8899ff48",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/verify_figures.py",
+      "bytes": 6998,
+      "sha256": "79e03abcb16c425e5c78e89aea027ad40a14be52296dfbca76c69d071b11893e",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "tools/verify_stands500.py",
+      "bytes": 6068,
+      "sha256": "820c39bd46be7c6cb415da9cc278ef94faaa129e1f8355b41bc060fd7692848f",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 50,
+      "sha256": "78e61dc410ba95c5798f7b4003e815cdf15886716df77d246c396e022c3165a2",
+      "category": "Repository configuration"
+    },
+    {
+      "path": "LICENSE",
+      "category": "Code license",
+      "bytes": 1250,
+      "sha256": "b6654d5d5ddf0d3ce83c8ff245893b8ce49d3157113c1d96a8ced0ac1e4af591"
+    },
+    {
+      "path": "paper/figures/fig06/inputs/partial/points.csv",
+      "category": "Figure 6 study inputs and release configuration",
+      "bytes": 245318,
+      "sha256": "5912c15537e2c4dcc194d2e1243eb7822d18cabff28182e02da0597b5084cffa"
+    },
+    {
+      "path": "paper/figures/fig06/inputs/partial/curves.csv",
+      "category": "Figure 6 study inputs and release configuration",
+      "bytes": 526170,
+      "sha256": "509d09b5f65b18ea2af9451dc3e87b7ae3630d7a9e8f09652d44142f4b0b211e"
+    },
+    {
+      "path": "paper/figures/fig06/inputs/partial/summaries.csv",
+      "category": "Figure 6 study inputs and release configuration",
+      "bytes": 1737,
+      "sha256": "729dcbcce35906d8d07c9ecf2335ecb6508efaf021ceadbb6a82ab512e958a64"
+    },
+    {
+      "path": "paper/figures/fig06/inputs/structure_mass/points.csv",
+      "category": "Figure 6 study inputs and release configuration",
+      "bytes": 245470,
+      "sha256": "8da587d09af5381fae3a6338a0ab0baa1b8a2c801253fbfffd527e6c02380cc3"
+    },
+    {
+      "path": "paper/figures/fig06/inputs/structure_mass/curves.csv",
+      "category": "Figure 6 study inputs and release configuration",
+      "bytes": 293767,
+      "sha256": "05084bddd77cd0d6edd59704ff1c0e66b38c8bdbdaf0ce0815bd23f67c2dcca4"
+    },
+    {
+      "path": "paper/figures/fig06/inputs/structure_mass/summaries.csv",
+      "category": "Figure 6 study inputs and release configuration",
+      "bytes": 1025,
+      "sha256": "48e5ed9358685f314e1f185ec4373db26bfdf6ff37315fead0e8b5081f1fa4f9"
+    },
+    {
+      "path": "paper/figures/fig06/refit_config.json",
+      "category": "Figure 6 study inputs and release configuration",
+      "bytes": 1090,
+      "sha256": "93eed9d042f341c9ead714168a3b20aaed087b5f0086bdcd10a51e96b1e01fd2"
+    },
+    {
+      "path": ".gitattributes",
+      "category": "Figure 6 study inputs and release configuration",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    }
+  ]
+}

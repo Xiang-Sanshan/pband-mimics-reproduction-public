@@ -1,0 +1,53 @@
+{
+  "sources": {
+    "design": {
+      "path": "outputs/tables/realistic_stands/temperate_clp_20260729_500_stratified/real_stand_samples.csv",
+      "sha256": "32c01dce9b7d818e6867df02321688af73b9b82d0d4c38d9bbdb204b10c90db8"
+    },
+    "ranges": {
+      "path": "outputs/tables/realistic_stands/temperate_clp_20260729_500_stratified/real_stand_parameter_range_sources.csv",
+      "sha256": "67c628c69edc1480f135efe93be15c811ab6db2eaac2a1ef0450e01d7f518ead"
+    },
+    "design_summary": {
+      "path": "outputs/tables/realistic_stands/temperate_clp_20260729_500_stratified/real_stand_design_summary.json",
+      "sha256": "7a2eb5dc240bddd945c98cffdf1da4a198878b49e305c3aa2ffc0c927e908216"
+    },
+    "primary": {
+      "path": "outputs/reports/unified_primary_20261007/response_results.csv",
+      "sha256": "2e35ff0d93de0292ad3af0840fced6d7a3109d2f42ddaff85f342bea8910341f"
+    },
+    "manifest": {
+      "path": "outputs/reports/unified_primary_20261007/manifest.json",
+      "sha256": "584ddd2dbf97b7f4992a82dbfa214ef83fcd5b0159bfb78d92d710d5b37ef83b"
+    },
+    "old": {
+      "path": "outputs/revision_agb_with_needle_20260923/response_results_corrected_agb.csv",
+      "sha256": "9f55e8b719a71ceda335f20a1ebe332fa15fd74efc8a1bcba895f1dd52ef8b82"
+    },
+    "needle": {
+      "path": "outputs/revision_agb_with_needle_20260923/provenance_manifest.json",
+      "sha256": "5e5f11d9818ec117752e7d8fa69726b5be3784ec56c4ef8263797ad8796dabb5"
+    },
+    "qc": {
+      "path": "outputs/environment_revision_20260924/phase1_tables/e4_run_qc.csv",
+      "sha256": "ef4ebda7bc1857fcbf8350a99c8d30f6abe2d14694829dd5de042394903d85c0"
+    },
+    "baseline": {
+      "path": "experiments/40_environment_revision/unified_form1.py",
+      "sha256": "12733aa300c4e848600f944d6569925beabe0af91e3a5814043f9080381ba575"
+    },
+    "prepare": {
+      "path": "experiments/61_polsarprosimplus_comparison/prepare_unified_primary_20261007.py",
+      "sha256": "6125ab48e0728962accea38642bd1949e4b4ba6b082cf7161fdcc85c81bc720b"
+    }
+  },
+  "release_csv_sha256_lf": {
+    "case_mapping.csv": "9dd0a6120d3ef6aa1db8c00e6dc6743b7d432e77f05b74f5023d7093dd4c2fe0",
+    "derived_agb.csv": "f208948dccb7c67808b1b2297f2332981b0816cd49295ba6b0fb6ed5ba21ce17",
+    "design_coordinates.csv": "b594148a4f61f7d65c1bb51cbb554d17d0ec3afc3ed74e0fc9181ccca3c70454",
+    "fields.csv": "7596a1359da8d2b814364001b89a16357f24b243a0e1bc9f4192bc1805b955d3",
+    "fixed_controls.csv": "8b4377e04d5dda24d6fb5213dc5d19006da5b9dd064dbfbb54a73baa38ed0228",
+    "stand_inputs.csv": "2703228ad1c77eb20c82afde90ef6f52782cf9aac90acb137e404e3e6f58c7cd",
+    "fixed_controls_dictionary.csv": "02aa0e508fbc7b73c5a8b7074024a54192905999aa4123ecb417cba4c80bb62f"
+  }
+}

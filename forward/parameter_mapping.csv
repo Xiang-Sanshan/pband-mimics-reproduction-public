@@ -1,0 +1,30 @@
+stand_column,input_file,one_based_line,one_based_numeric_fields,unit
+param.forest.canopy_density,trunk_and_gross_canopy.input,29,1 2,trees/m2
+param.forest.crown_height_m,trunk_and_gross_canopy.input,36,1 2,m
+param.trunk.diameter_cm,trunk_and_gross_canopy.input,43,1 2,cm
+param.trunk.height_m,trunk_and_gross_canopy.input,50,1 2,m
+param.trunk.dry_density,trunk_and_gross_canopy.input,22,1 2,g/cm3
+param.trunk.size_pdf_mode,trunk_and_gross_canopy.input,83,1,mode
+param.leaf.enabled,configuration.input,32,1,flag
+param.leaf.density_m3,leaf.input,42,1 2,1/m3
+param.leaf.diameter_cm,leaf.input,35,1 2,cm
+param.leaf.thickness_cm,leaf.input,28,1 2,cm
+param.leaf.dry_density,leaf.input,21,1 2,g/cm3
+param.trunk.dielectric_mode,configuration.input,45,1,mode
+param.ground.dielectric_mode,configuration.input,49,3,mode
+param.branch1.density_m3,branch_primary.input,43,1 2,1/m3
+param.branch2.density_m3,branch_secondary.input,43,1 2,1/m3
+param.branch3.density_m3,branch_3rd.input,43,1 2,1/m3
+param.branch4.density_m3,branch_4th.input,43,1 2,1/m3
+param.branch1.length_m,branch_primary.input,29,1 2,m
+param.branch2.length_m,branch_secondary.input,29,1 2,m
+param.branch3.length_m,branch_3rd.input,29,1 2,m
+param.branch4.length_m,branch_4th.input,29,1 2,m
+param.branch1.diameter_cm,branch_primary.input,36,1 2,cm
+param.branch2.diameter_cm,branch_secondary.input,36,1 2,cm
+param.branch3.diameter_cm,branch_3rd.input,36,1 2,cm
+param.branch4.diameter_cm,branch_4th.input,36,1 2,cm
+param.branch1.dry_density,branch_primary.input,22,1 2,g/cm3
+param.branch2.dry_density,branch_secondary.input,22,1 2,g/cm3
+param.branch3.dry_density,branch_3rd.input,22,1 2,g/cm3
+param.branch4.dry_density,branch_4th.input,22,1 2,g/cm3

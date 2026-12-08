@@ -1,0 +1,15 @@
+{
+  "run": {
+    "name": "rse32_reference_{stand_id}",
+    "output_dir": "outputs/rse32_forward/{stand_id}"
+  },
+  "fortran": {
+    "executable": "build/bin/mimics_cli.exe",
+    "input_template_dir": "mimics1_5a_user_friendly/data",
+    "input_overrides_dir": "outputs/environment_revision_20260924/phase1_runs/e4_unified_form1/nominal/{stand_id}/input_overrides",
+    "timeout_seconds": 300
+  },
+  "parameters": {
+    "mapping_status": "E4_UNIFIED_FORM1_SEPARATE_BASELINE"
+  }
+}

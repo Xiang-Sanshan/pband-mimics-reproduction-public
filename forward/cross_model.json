@@ -1,0 +1,43 @@
+{
+  "schema": "rse32-study-scene-settings-v1",
+  "frequency_GHz": 0.43,
+  "incidence_deg": 35,
+  "study_configurations": {
+    "partial": {
+      "protocol_source": "outputs/reports/polsar_matched500_review_20261028/protocol.json",
+      "protocol_sha256": "eb95156b425f52e09b500290b6494b880326c5435102f1592e9fbbc3f58da55c",
+      "matched_reference": "MIMICS-I reference AGB including needles",
+      "accepted_stands": 500,
+      "study_archive_sha256": "5b2f82f7072db8ccb9216f51e187b4dbbfd8e26cdef9e46e11588550f753fe79",
+      "trunk_axis": "preserve_native_vertical_with_curvature",
+      "branch_target": "reference realized branch1-4 mass/(reference trunk+branch1-4 mass)",
+      "study_executable_sha256": "304726928890aa459c8eb85f29992418bea5dc51526fda838dd5e24d118d6503",
+      "tolerance_woody_fraction_absolute": 0.0005,
+      "tolerance_order_mass_relative": 0.005,
+      "tolerance_LAI_relative": 0.001,
+      "source_reference_sha256": "d06ce0cb53e67eba7cb2564c44f48afedeb837ccabb67cea81b8f54cf2db346b",
+      "study_worker_sha256": "0279a2553b0ed18897130f33af81c637121947107f5e1680bc51e13bb4b3d5e1"
+    },
+    "structure_mass": {
+      "protocol_source": "outputs/reports/polsar_structure_matched500_review_20261101/protocol.json",
+      "protocol_sha256": "732fc67430a847df35df132fa6fd7bf57b1ad454ca15d0d57075c7a150f3672a",
+      "matched_reference": "MIMICS-I reference AGB including needles",
+      "accepted_stands": 500,
+      "study_archive_sha256": "84d78b4ee74a54d770e7672508128f01c592f7cfd3bdf29f9c135dfd89ec81a1",
+      "trunk_axis": "mimics_cos8_straight_equal_radius_clear_bole_cylinder",
+      "branch_target": "absolute source branch1-4 masses per area;not a ratio rescaled to native taper mass",
+      "study_executable_sha256": "33d656182a27e4ca2bd53be48de26fd187cb70a76ddc5c0eba387d4249e32e27",
+      "canopy_axis": "vertical crown slab independent of trunk tilt;native crown positions retained",
+      "trunk_root": "ground anchored;axial cylinder length is source TRUNK_HGHT,not total tree height",
+      "branch_count": "balanced rounding across tree identities;total count error less than1per order",
+      "foliage": "same equivalent area,thickness,volume,LAI,physical count and isotropic orientation;native rectangular thin-sheet scattering representation retained",
+      "material": "existing verified4000Fortran-derived complex permittivities unchanged;no new dielectric selections",
+      "tolerance_mass_relative": 0.001,
+      "tolerance_density_relative": 0.001,
+      "tolerance_LAI_relative": 1e-06,
+      "source_reference_sha256": "539c631807b63dde7a3605b7e60a581f40d234e90fbaf83c2a0aaa0bd44f2cf1",
+      "study_worker_sha256": "11881a9eb907e98a86fc71af4d4a3308a0e27bfede52f3771ef0f9104dac75f9"
+    }
+  },
+  "scope": "Author settings and archive identifiers. Native solver source, finite scene realizations, seeds/files and complete decks must be obtained separately for physical execution."
+}

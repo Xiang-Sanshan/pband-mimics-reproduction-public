@@ -1,0 +1,99 @@
+{
+  "version": "final_2.1",
+  "figure1": {
+    "source_renderer": "paper/figures/fig01_mimics_scattering_research_questions_20261124_v5/render_fig01.py",
+    "source_sha256": "39279130ae74328dd5276d207e8eab95376971e4b5b8ebef621b1e485fbbb25e",
+    "reference_svg_sha256": "d53440edd7175e100a5a30dbe993f26f658f9123f5b01d041ba724fa39d49840",
+    "reference_png_sha256": "611a77ac99c3d7033c703ec0587f46fc6fe77dafe8165ca08a8e3f959d1eb506",
+    "base_sha256": "a8fcaab9de1f292a81b849e199bfe52745d847629ab53838f63805f03923f933",
+    "base_source": "paper/figures/fig01_mimics_scattering_research_questions_20261124_v4/fig01_mimics_scattering_research_questions_20261124_v4.png",
+    "pixel_composition": "Preserve own author v4 bitmap outside revised SQ1 rows; replace box proportional to (674,199,1092,299) in 1120-unit SVG"
+  },
+  "appendix": {
+    "tables": {
+      "E07_paired_points.csv": "0408330670a7f7be2600eaa788965be4271f36ac8b340fb46128ec4a393765a5",
+      "E07_summary.csv": "83140193add0a22a862bc505a02a6d15f0db4f04d0c5f29d5ffd855106dc992d",
+      "E07_fitted_curves.csv": "2adeeac43119134093a575277035aee01e2e1c499ba0e2e52099edb27ce94463"
+    },
+    "preparation": "experiments/manuscript_restructure_20261026/analyze_scientific_reruns.py",
+    "preparation_sha256": "8eee504b27b26f6a603167623b63ed01130ac3b733f9b29f9f4a6cbb2c22312c",
+    "A1_source": "paper/figures/appendix_ad_operators_20261124_v4/render_figure_a1.py",
+    "A1_source_sha256": "fce59aefa42cedae86b77abb34a13ec6ab37f78d12bf20ba79aa37285e5a7c22",
+    "B1_source": "paper/figures/appendix_ad_constituent_removal_20261123_v3/render_appendix_figures.py",
+    "B1_source_sha256": "000ada57a0a31f327875737fa627bf088119b6b9ad3991d775a0bd896c8cf4cc",
+    "reference_png_sha256": {
+      "A1": "b4d36de309c6520b80f326344b7179a2c9a9b6e386234bbd920233152f5956e2",
+      "B1": "504229a62160d564e24a99768bc8c71ee109b5c7d36d6ccc428aaf0522a5f8fc"
+    },
+    "reference_svg_summary": {
+      "A1": {
+        "viewbox": "0 0 446.4 104.4",
+        "panels": {
+          "axes_1": {
+            "frame": "M 9.8208 45.414  L 117.8496 45.414  Q 124.992 45.414 124.992 43.7436  L 124.992 7.2036  Q 124.992 5.5332 117.8496 5.5332  L 9.8208 5.5332  Q 2.6784 5.5332 2.6784 7.2036  L 2.6784 43.7436  Q 2.6784 45.414 9.8208 45.414  z ",
+            "markers": 0,
+            "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "line_paths": 1,
+            "line_sha256": "f32860808bd9eb0beeca267804108aea773a29e758fa6e657c949cad66455677",
+            "labels_sha256": "4f497e7320d4615896a88a263b74b619969f5f63489f27766bb956cc03128157"
+          }
+        }
+      },
+      "B1": {
+        "viewbox": "0 0 446.4 250.56",
+        "panels": {
+          "axes_1": {
+            "frame": "M 43.7472 130.79232  L 147.828884 130.79232  L 147.828884 41.84352  L 43.7472 41.84352  z ",
+            "markers": 0,
+            "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "line_paths": 4,
+            "line_sha256": "f2202e5a9c60ca1fbbabbf3a9ea555c83d6aaee543ab75b57e8c0f82621dfd07",
+            "labels_sha256": "108935f9161a14a954200b865e8415ded3561317c878c2bb649c986fa3258009"
+          },
+          "axes_2": {
+            "frame": "M 189.461558 130.79232  L 293.543242 130.79232  L 293.543242 41.84352  L 189.461558 41.84352  z ",
+            "markers": 0,
+            "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "line_paths": 4,
+            "line_sha256": "9bcec45fbf3f36da478d67acbb224ba5d867caaf0e4f33f6263593d030f27e9d",
+            "labels_sha256": "2de6670dc27e0670879a9054db72c0c64da96c2362a6fd9cb32142d0ce8b0485"
+          },
+          "axes_3": {
+            "frame": "M 335.175916 130.79232  L 439.2576 130.79232  L 439.2576 41.84352  L 335.175916 41.84352  z ",
+            "markers": 0,
+            "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "line_paths": 4,
+            "line_sha256": "9f67e2bbff5699e64e7411db2fc16c2afa4e8f854ca21860a162294d9aaf2aed",
+            "labels_sha256": "30a8dcddbe9706d08257add48ac23e997580069d88bf3fbb93dd7e345a6c005b"
+          },
+          "axes_4": {
+            "frame": "M 29.016 223.24896  L 135.38475 223.24896  L 135.38475 182.15712  L 29.016 182.15712  z ",
+            "markers": 0,
+            "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "line_paths": 4,
+            "line_sha256": "8a8b9ad230d9a1d3af7e865edc2ae45792d6dd782cc72dc90e6163fa42af7686",
+            "labels_sha256": "e439aca04a05084a20b40df87d9e27e889cd03511b1b09a7d2bea479d8e79ca3"
+          },
+          "axes_5": {
+            "frame": "M 180.059625 223.24896  L 286.428375 223.24896  L 286.428375 182.15712  L 180.059625 182.15712  z ",
+            "markers": 0,
+            "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "line_paths": 4,
+            "line_sha256": "522711b9944c87c5432c985645fab69183289fd04b7310212822009abe3ee1cc",
+            "labels_sha256": "062ac39dc1ef8c0d595bdf901ea6673349795f486fceb68de9511fe78a419cbf"
+          },
+          "axes_6": {
+            "frame": "M 331.10325 223.24896  L 437.472 223.24896  L 437.472 182.15712  L 331.10325 182.15712  z ",
+            "markers": 0,
+            "marker_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "line_paths": 4,
+            "line_sha256": "9d6869764fdfd368e9e0755810dd2df1e5c6e77fd7a493a98350010c62b1ac31",
+            "labels_sha256": "aa31f17a36d2a5f14186b2475eae6a3d3fb470e7ac58eea6b6c35cb5f0b2cd50"
+          }
+        }
+      }
+    },
+    "historical_final13_B1_png_sha256": "8d9ea3540dec43415ef5603c9da0a90363315dc3d870b5da8d37f555a6290d3c"
+  },
+  "historical_final13_version": "final_1.3"
+}

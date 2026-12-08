@@ -1,0 +1,29 @@
+{
+  "source_files": {
+    "src/mimics_pipeline/realistic_stands.py": "5a458d81cb23a8d59ce2b6b7bd4193f82f45940b1f5955624ca227adfee16ab2",
+    "src/mimics_pipeline/biomass.py": "fdb061d8585d3a28ad695f3200049107e4019bbaf52192c4ad7ea76cbe39711e",
+    "src/mimics_pipeline/parameters.py": "17cadde0a82aab423da95a3e51c62e0adbe57d11a20155759fe7813c9140e329",
+    "experiments/03_realistic_stands/run_temperate_clp.py": "be8bd2946a36e871a4383c5b5e37fa107400553290b90f3e2374ac96c91f8e0b"
+  },
+  "adaptations": [
+    "AST-selected author sampler/config/helpers only; no physical modules or cards.",
+    "Replace default card loader with empty base plus four explicit mode constants: all29 sampled outputs overwritten.",
+    "Quantization consumes width/notation/precision metadata rather than template text.",
+    "Mass calculation restricted to specified single-trunk PDF_S=0; histogram/trunk-height Fortran semantics omitted."
+  ],
+  "dependency_scope": "CPython standard library only: random.Random (MT19937), math, dataclasses, json, pathlib, csv, hashlib.",
+  "screening_agb_projection": {
+    "source": "outputs/tables/realistic_stands/temperate_clp_20260729_500_stratified/real_stand_samples.csv",
+    "source_sha256": "32c01dce9b7d818e6867df02321688af73b9b82d0d4c38d9bbdb204b10c90db8",
+    "file": "sampling_agb_reference.csv",
+    "sha256": "0500342ff2797bcd42a37f2cab4bf0cfa7155d660f385fa3b029cc031ce88561",
+    "role": "Verification reference only; never a generation input. Original sampling biomass numeric strings, distinct from later recomputed legacy-biomass annotations."
+  },
+  "sampler_config_sha256": "e02a4e33f2b524c91af03c0526f55d02d09efa459eb5aff3085ad7a3319109d5",
+  "distributed_code_sha256": {
+    "analysis/stand_sampling/mass.py": "767065a0239a545c8e31c4909d2f0a589550d772fde1f2e031fa705fd7208e6b",
+    "analysis/stand_sampling/quantization.py": "3e756448b200ebc6ca8497b084fb8d1cf57046f35419078db1a943e8a341910d",
+    "analysis/stand_sampling/sampler.py": "6cf61e5d125666a803558152ec7cdee5bd9da6613c93d68e992d458bf9fa6249",
+    "analysis/stand_sampling/__init__.py": "269a5b7dde98f42c21b36abae7fbbaa186c7c95ff6b5f4a5fcc17f5ec5c08aa0"
+  }
+}

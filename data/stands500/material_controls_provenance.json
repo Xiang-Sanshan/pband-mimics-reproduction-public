@@ -1,0 +1,96 @@
+{
+  "schema": "final13-material-controls-v1",
+  "controls": {
+    "env.veg_temp_c": {
+      "value": 20.0,
+      "unit": "degree_C",
+      "source": "material_inputs",
+      "file": "environment.input",
+      "zero_based_record": 27,
+      "parameter": "Tstrt",
+      "meaning": "vegetation temperature"
+    },
+    "env.soil_temp_c": {
+      "value": 20.0,
+      "unit": "degree_C",
+      "source": "material_inputs",
+      "file": "environment.input",
+      "zero_based_record": 13,
+      "parameter": "Tstrt",
+      "meaning": "soil temperature"
+    },
+    "ground.sand_mass_fraction": {
+      "value": 0.2,
+      "unit": "kg/kg soil texture",
+      "source": "material_inputs",
+      "file": "ground.input",
+      "zero_based_record": 45,
+      "parameter": "Sstrt",
+      "meaning": "sand percentage divided by 100"
+    },
+    "ground.clay_mass_fraction": {
+      "value": 0.2,
+      "unit": "kg/kg soil texture",
+      "source": "material_inputs",
+      "file": "ground.input",
+      "zero_based_record": 50,
+      "parameter": "Cstrt",
+      "meaning": "clay percentage divided by 100"
+    },
+    "ground.silt_mass_fraction": {
+      "value": 0.6,
+      "unit": "kg/kg soil texture",
+      "source": "material_residual",
+      "file": "ground.input",
+      "zero_based_record": null,
+      "parameter": "residual",
+      "meaning": "1 - sand fraction - clay fraction"
+    }
+  },
+  "audit": {
+    "case_count": 500,
+    "unique": {
+      "environment": [
+        "ceab67a283d5b83b8197e1de914d2487d4918cfffe13800baba007125046062d"
+      ],
+      "ground": [
+        "633a05f14e1239fc24b8655b5c2a21ac4e5acbd6083cc1536b3e330aef93df85"
+      ],
+      "configuration": [
+        "7a0099d4c18b5cf315dc2c3dc92e67bfe6afb2f2d17c18198e1bbbf63f897b3b"
+      ],
+      "veg_temp_c": [
+        20.0
+      ],
+      "soil_temp_c": [
+        20.0
+      ],
+      "sand_pct": [
+        20.0
+      ],
+      "clay_pct": [
+        20.0
+      ]
+    },
+    "case_audit_sha256": "5e024d3c3358374c20a15656cd0d70fdfa48731d138ceb462fdad0c645536caf",
+    "source_pattern": "outputs/environment_revision_20260924/phase1_runs/e4_unified_form1/nominal/{stand_id}",
+    "reference_binding": "input_resolved SHA from final October primary case_mapping.csv, not historical response case_dir",
+    "source_definitions": {
+      "experiments/40_environment_revision/unified_form1.py": "12733aa300c4e848600f944d6569925beabe0af91e3a5814043f9080381ba575",
+      "experiments/61_polsarprosimplus_comparison/prepare_unified_primary_20261007.py": "6125ab48e0728962accea38642bd1949e4b4ba6b082cf7161fdcc85c81bc720b",
+      "src/mimics_pipeline/parameters.py": "17cadde0a82aab423da95a3e51c62e0adbe57d11a20155759fe7813c9140e329",
+      "mimics1_5a_user_friendly/code/src/read_input.f": "58da982c6233b48bfa81668ca10bfe3f8698b1805e2117afcc3b7b70ffb1fc3a",
+      "mimics1_5a_user_friendly/code/src/dielectric.f": "b46ee78045d09e28f2473b349977a40e05a970797a5ddac8a2120877087b2e74"
+    },
+    "final13_table2_both_versions_match": true
+  },
+  "soil_texture_basis": "by-weight fractions of sand/silt/clay; not volumetric soil water or vegetation gravimetric water",
+  "silt_is_independently_supplied": false,
+  "silt_relation": "1 - sand_mass_fraction - clay_mass_fraction",
+  "permittivity_included_as_input": false,
+  "source_notes": {
+    "ground_echo_unit_warning": "The legacy echo labels percent sand/clay with cm; ground.input and READ_SOIL_INPUT define percent by weight. The echo label is not adopted as the unit.",
+    "vegetation_basis": "Mg = (wet_mass - dry_mass) / wet_mass; distinct from MV_SOIL = water_volume / bulk_soil_volume.",
+    "active_materials": "E4 active vegetation supplied dry density FORM1 and ground FORM0; environmental temperatures and soil texture remain literal input values, not lookup-derived permittivities."
+  }
+}

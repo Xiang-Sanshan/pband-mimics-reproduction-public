@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "scope": "final_3.0 frozen numerical replot; Figure3 layout update with unchanged tables",
+  "rights_status": "Current author plot code and simulated numeric plot data only; fonts external.",
+  "figures": {
+    "fig02": {
+      "renderer": {
+        "source": "paper/figures/fig02_common_reference_20261123_v2/render.py",
+        "source_sha256": "e43730141bfb9a235c4ca3eac870630442b0d5328a731a113544a289bb840db5",
+        "file": "paper/figures/fig02/render.py",
+        "sha256": "f602293d536512044d9e639fffc3a5247d969d5d2a0a44730753b271385d78f8",
+        "adaptation": "Redirect frozen input directory to adapted script directory. final2.1 AGB-axis label update only."
+      },
+      "tables": [
+        {
+          "source": "paper/figures/fig02_common_reference_20261121_v1/figure02_total_native_points_lowess.csv",
+          "source_sha256": "1adb15ffc20c8fede2f4110af71b375612faec69c57db3b976ad7013dce1f350",
+          "file": "paper/figures/fig02/figure02_total_native_points_lowess.csv",
+          "sha256": "1adb15ffc20c8fede2f4110af71b375612faec69c57db3b976ad7013dce1f350",
+          "keys": [
+            "stand_id"
+          ],
+          "units": {
+            "AGB_Mg_ha": "Mg/ha",
+            "*_db": "dB"
+          }
+        },
+        {
+          "source": "paper/figures/fig02_common_reference_20261121_v1/data/lhs_15bin_medians.csv",
+          "source_sha256": "de4279a6274d23822a8fc413a3f94d088f60c90e4b3e43ff78b72abcbc07b381",
+          "file": "paper/figures/fig02/data/lhs_15bin_medians.csv",
+          "sha256": "de4279a6274d23822a8fc413a3f94d088f60c90e4b3e43ff78b72abcbc07b381",
+          "keys": [
+            "polarization",
+            "pathway",
+            "bin"
+          ],
+          "units": {
+            "AGB_Mg_ha": "Mg/ha",
+            "fraction_pct": "percent"
+          }
+        },
+        {
+          "source": "paper/figures/fig02_common_reference_20261121_v1/fitted_pathway_changes_300_to_430.csv",
+          "source_sha256": "828e3270816613c79efe31e73b37f571c79a5b64aa7559a1c78e1ce6004ea8dd",
+          "file": "paper/figures/fig02/fitted_pathway_changes_300_to_430.csv",
+          "sha256": "828e3270816613c79efe31e73b37f571c79a5b64aa7559a1c78e1ce6004ea8dd",
+          "keys": [
+            "polarization",
+            "pathway"
+          ],
+          "units": {
+            "delta_linear": "linear backscatter"
+          }
+        }
+      ],
+      "references": {
+        "png": {
+          "source": "paper/figures/fig02_common_reference_20261123_v2/fig02_common_reference_20261123_v2.png",
+          "source_sha256": "39f3cdee9e188fc6367b1b1c3a63cda8ec5909ef79ebf2d08059e14cc721b901"
+        },
+        "svg": {
+          "source": "paper/figures/fig02_common_reference_20261123_v2/fig02_common_reference_20261123_v2.svg",
+          "source_sha256": "c24274b5fb916cc98b89e1d8e155d707b393264f6ba44e058ceeb13f63ab99bd"
+        },
+        "pdf": {
+          "source": "paper/figures/fig02_common_reference_20261123_v2/fig02_common_reference_20261123_v2.pdf",
+          "source_sha256": "8ad40fedfb9943e480f751e113aff76f663b4d840ba4695eb851e23d3e651d06"
+        }
+      },
+      "stem": "fig02_common_reference_20261123_v2"
+    },
+    "fig03": {
+      "renderer": {
+        "source": "paper/figures/structure_sensitivity_AD_full_20261128_v7/render.py",
+        "source_sha256": "18fd49fede2859b4bbff581c574609eb096d079f6fef9f3dbe28384840095d68",
+        "file": "paper/figures/fig03/render_final30.py",
+        "sha256": "18fd49fede2859b4bbff581c574609eb096d079f6fef9f3dbe28384840095d68",
+        "adaptation": "Author final3.0 renderer, unchanged; CLI uses packaged frozen tables."
+      },
+      "tables": [
+        {
+          "source": "paper/tables/structure_sensitivity_AD_full_20261121_v1/AD_bin_plot_data.csv",
+          "source_sha256": "c1d69cbdfe5ab51d816c628ce27aa6430faf6b3f54287548c9036124e73a4e44",
+          "file": "paper/figures/fig03/AD_bin_plot_data.csv",
+          "sha256": "c1d69cbdfe5ab51d816c628ce27aa6430faf6b3f54287548c9036124e73a4e44",
+          "keys": [
+            "path",
+            "polarization",
+            "parameter",
+            "bin_id"
+          ],
+          "units": {
+            "plot_left_AGB": "Mg/ha",
+            "plot_right_AGB": "Mg/ha",
+            "mean_elasticity": "dimensionless"
+          }
+        },
+        {
+          "source": "paper/tables/structure_sensitivity_AD_full_20261121_v1/table_hashes.json",
+          "source_sha256": "c19f7ec074d4f2160ee891b830c1d074242151952a487672305699ebeb3508ed",
+          "file": "paper/figures/fig03/table_hashes.json",
+          "sha256": "c19f7ec074d4f2160ee891b830c1d074242151952a487672305699ebeb3508ed",
+          "keys": [],
+          "units": {}
+        }
+      ],
+      "references": {
+        "png": {
+          "source": "paper/figures/structure_sensitivity_AD_full_20261128_v7/Figure_3_parameter_key.png",
+          "source_sha256": "0ae8efafae1f08021f76a3db1140a5cbcd3b0941e824ab739aeeca3f94cbb110"
+        },
+        "svg": {
+          "source": "paper/figures/structure_sensitivity_AD_full_20261128_v7/Figure_3_parameter_key.svg",
+          "source_sha256": "c4874549f28db3234b324e2217e8e323a237e2ba88e70fba2803f6a0b64dbc7f"
+        },
+        "pdf": {
+          "source": "paper/figures/structure_sensitivity_AD_full_20261128_v7/Figure_3_parameter_key.pdf",
+          "source_sha256": "7ff2af7509f6923d2c43e012084ff737db172e120764fc92d72072b8ee302d90"
+        }
+      },
+      "stem": "Figure_3_parameter_key"
+    },
+    "fig05": {
+      "renderer": {
+        "source": "paper/figures/fig05_moisture_relative_20261123_v1/render_fig05.py",
+        "source_sha256": "147b3b8979a534b38f90a200d676426de2efd9f25e04a975dba4e37508d961e1",
+        "file": "paper/figures/fig05/render.py",
+        "sha256": "d71ee0f69a7e780d9f634595dfc63fa4bc28c8b94e143740ca90ee683e37bbf0",
+        "adaptation": "Preserve plotting layout, load only frozen tables in place of model/fit workflow, use licensed installed Cambria Math, compare selected artist values directly. final2.1 AGB-axis label update only."
+      },
+      "tables": [
+        {
+          "source": "study_moisture_archive/20261121_fig06_strict_joint3_v1/fig06_strict_joint3_wet_minus_dry_linear.csv",
+          "source_sha256": "a955cd671f232bc71e5ca650304dbbc9c56948aa6d6fd8b090eb902ab7619bf6",
+          "file": "paper/figures/fig05/paired_endpoints.csv",
+          "sha256": "a955cd671f232bc71e5ca650304dbbc9c56948aa6d6fd8b090eb902ab7619bf6",
+          "keys": [
+            "stand",
+            "polarization"
+          ],
+          "units": {
+            "dry_AGB_Mg_ha": "Mg/ha",
+            "P_*_linear": "linear backscatter",
+            "wet_minus_dry_linear": "linear backscatter"
+          }
+        },
+        {
+          "source": "paper/figures/fig06_water_oat_AD_20261121_v4/strict_joint3_lowess_bootstrap_95.csv",
+          "source_sha256": "c91cd8354a3d575cb6df6e31673f793ebd1965c2729d0847b1999f02dccaf7cf",
+          "file": "paper/figures/fig05/strict_joint3_lowess_bootstrap_95.csv",
+          "sha256": "c91cd8354a3d575cb6df6e31673f793ebd1965c2729d0847b1999f02dccaf7cf",
+          "keys": [
+            "polarization",
+            "agb_grid"
+          ],
+          "units": {
+            "agb_grid": "Mg/ha",
+            "robust_lowess": "linear backscatter",
+            "lower95": "linear backscatter",
+            "upper95": "linear backscatter"
+          }
+        },
+        {
+          "source": "paper/figures/fig05_moisture_relative_20261123_v1/elasticity_lowess_95.csv",
+          "source_sha256": "af3db0a78ca73a52302330df66d28ed5ebbeb4fc1cc97ae5a5adc468a1db38de",
+          "file": "paper/figures/fig05/elasticity_lowess_95.csv",
+          "sha256": "af3db0a78ca73a52302330df66d28ed5ebbeb4fc1cc97ae5a5adc468a1db38de",
+          "keys": [
+            "polarization",
+            "factor",
+            "agb_grid"
+          ],
+          "units": {
+            "agb_grid": "Mg/ha",
+            "robust_lowess": "dimensionless",
+            "lower95": "dimensionless",
+            "upper95": "dimensionless"
+          }
+        },
+        {
+          "source": "paper/figures/fig05_moisture_relative_20261123_v1/pathway_first_order_percent.csv",
+          "source_sha256": "7fd9a453a3a50d248e5f73f37d01b48aaff925b61d4713ac98d85923dbb71246",
+          "file": "paper/figures/fig05/pathway_first_order_percent.csv",
+          "sha256": "a76ca19481f3e2eb1c183e8f31b403605efc22c961e1f328f0bffcb7f6b619da",
+          "keys": [
+            "stand",
+            "polarization",
+            "factor",
+            "pathway"
+          ],
+          "units": {
+            "dry_agb": "Mg/ha",
+            "agb_left": "Mg/ha",
+            "agb_right": "Mg/ha",
+            "first_order_change_percent": "percent of nominal total"
+          },
+          "transformation": "Preserve source header, order and values for plotted=True rows only"
+        }
+      ],
+      "references": {
+        "png": {
+          "source": "paper/figures/fig05_moisture_relative_20261123_v1/Figure_5.png",
+          "source_sha256": "4cf69518f424dd57c5f4172a6bd614a3145df2a46c7740d4cb2be5326ecf4e3a"
+        },
+        "svg": {
+          "source": "paper/figures/fig05_moisture_relative_20261123_v1/Figure_5.svg",
+          "source_sha256": "8389f7fd239622d3f43ccd6f4e2160832d060246a72706b58d9ef07d72e53a48"
+        },
+        "pdf": {
+          "source": "paper/figures/fig05_moisture_relative_20261123_v1/Figure_5.pdf",
+          "source_sha256": "94dc57dace33b2822742d2558e41bf23e2438f6a49715f39ee759802b0ac12e8"
+        }
+      },
+      "stem": "Figure_5",
+      "qa_source": {
+        "source": "paper/figures/fig05_moisture_relative_20261123_v1/verification.json",
+        "source_sha256": "f296b074cdee625008a52f10c244093596decf4b94619f743d495a8fabb1b17f",
+        "wetting_array_hashes": {
+          "points": "aa8bcab35e50a57aa7936dacf909be2c3334ce0b3f93a1a61706062d09869779",
+          "grid": "992c864b5592cf75f0685b4fb499f46f4fe4ccb368fefdffca63a331617b6880",
+          "fit": "22fa1773447af1792fd7c5c331ad1c8cda902ba2779258919384b4adb2283a53",
+          "lo": "b2ed355e83bc31a22885f179c0ef5382156ea00d62cb3667eb8bbd189d17c273",
+          "hi": "4d50c3cf78d4693cc811d236d9a141fdfd35c5c3f21ba9227565e9080437a8a8"
+        },
+        "elasticity_band_grid_points": 163,
+        "color_limits_percent": [
+          -146.51401340115777,
+          146.51401340115777
+        ]
+      }
+    }
+  }
+}

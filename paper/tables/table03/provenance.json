@@ -1,0 +1,29 @@
+{
+  "version": "final_1.3",
+  "source_analysis": "paper/manuscript/handoff_20261121/fig04_fig05_quantitative_20261121_v1/paired_analysis.py",
+  "source_analysis_sha256": "f037af0eec12499157e3b209ae0e0b6ea5b9cf341bf08a1106f0427ceb9a9257",
+  "source_metrics_sha256": "05dd4e4a786051ecc181e8cb22f40e9012232470964592aace31767776c0f95c",
+  "reference_sha256": "7ed366a3d81edb691a0a6ff74b2256357a5a48318d37dac8c25a93f3c43debcb",
+  "input": "paper/figures/fig05/paired_endpoints.csv",
+  "input_sha256": "a955cd671f232bc71e5ca650304dbbc9c56948aa6d6fd8b090eb902ab7619bf6",
+  "seed": 20261121,
+  "bootstrap_draws": 10000,
+  "windows": [
+    [
+      85,
+      115
+    ],
+    [
+      135,
+      165
+    ],
+    [
+      335,
+      365
+    ],
+    [
+      385,
+      415
+    ]
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "version": "final_3.2",
+  "historical_baseline": {
+    "version": "final_3.0",
+    "github_commit": "9ed82b4dd185dda96f232e62e27787fd702140d9",
+    "tree": "6277da0eadfcd0ff03cb45742c0928bda0ebb759",
+    "local_tree_equivalent_commit": "563627ea9998435626568503899eae14ebbec8f4"
+  },
+  "scope": "RSE submission with funding. Nine embedded images verified against final_3.0. Current numbered tables: 1, 2 and B1.",
+  "figures": {
+    "Figure1": {
+      "size": [
+        3461,
+        1804
+      ],
+      "expected_label": null,
+      "stem": "supplement/fig01/Figure_1",
+      "data_geometry": {
+        "viewBox": "0 0 1120 584",
+        "axes": {}
+      },
+      "reference_svg_sha256": "a41c43d0f9ffb1484968fc595fb2100bbede4b92604410e0053c48bb96312be2",
+      "svg_sha256_required": "a41c43d0f9ffb1484968fc595fb2100bbede4b92604410e0053c48bb96312be2",
+      "manuscript_png_sha256": "7ad1e83383b7a5432bfa5c3afd33be19a4e8d458fb37a4b83d5c972f2ae2ca97",
+      "study_png": "paper/figures/fig01_mimics_scattering_research_questions_20261128_v6/fig01_mimics_scattering_research_questions_20261128_v6.png"
+    },
+    "Figure2": {
+      "size": [
+        4251,
+        3637
+      ],
+      "expected_label": "AGB",
+      "stem": "figures/fig02/fig02_common_reference_20261123_v2",
+      "data_geometry": {
+        "viewBox": "0 0 510.23622 436.535433",
+        "axes": {
+          "axes_1": "1915f6867928ecd6f4be300dc2be3ee03c5fd525141553eb668ff1610c0194d0",
+          "axes_2": "66050d09ec6c50f8fc320383065468697d87be36294411f680fed3515d9bafb9",
+          "axes_3": "b3f9cbc60f6b2aa140c43ec2da42ab10cb1e38b1e491be624d04caa7204d310b",
+          "axes_4": "72f93645dcbd5c8daafc6e699c354eb0646772b9a8e127a11b97574eddb3d419",
+          "axes_5": "2a2cd79fb06385ed25d8beb91d90e50acbc2fa7bf008de181d7ed81e717c05da",
+          "axes_6": "e168c55c87829fb9f1e79c4c683e8d8d635bcc49e1ce907d6a3ace5775cc60db",
+          "axes_7": "6e511ab11f4fd07b42c065c0e9f3725469d8f69c46f00962a5cf37fcf3013472",
+          "axes_8": "1a075519ae0dbc8b3fd13acdeaa0ba0aad9960d698b8ee253b73b81a9bb7efb0",
+          "axes_9": "b281b8b7cdc0bbeb64889c6a31d4e1d1163db27b49b65a8c3ae7295a9ed37ddb"
+        }
+      },
+      "manuscript_png_sha256": "28cfd8f1ac0b19347dd24dc45190afd1bdd5563bb4cd8c3ba588bbe1ecbb9c45",
+      "study_png": "paper/figures/fig02_common_reference_20261125_v3/fig02_common_reference_20261125_v3.png"
+    },
+    "Figure3": {
+      "size": [
+        4251,
+        2976
+      ],
+      "expected_label": "AGB",
+      "stem": "figures/fig03/Figure_3_parameter_key",
+      "data_geometry": {
+        "viewBox": "0 0 510.23622 357.165354",
+        "axes": {
+          "axes_1": "0544c6da4e69c3edd0676d8d0ca79ef55c86f145241a14cce486a6ab0f537a2c",
+          "axes_2": "502bb382cd90b26f455b27e2b730623d463ea31564bf9a519e3e57a6cfb83d59",
+          "axes_3": "bd67b629a6d8e4e2dd45eefe7c7e8b4f628f0c1543f97ecf7924a28b2e337e08",
+          "axes_4": "2bd36558e4710e08f1bdcd2e61fc14efe67152cbca6a574ad7b80410321c166c",
+          "axes_5": "c59ab4e9ce691c0e3a2319345c0a0092261690c56ab6544c64f673539911f33e",
+          "axes_6": "41cd253be6ddc9fa301732918939a528d662c23d7b2e6a1e2a83b2458400c818",
+          "axes_7": "f7b947e31418801fa12283ac89a616ed287fe9a194fe23c83725121ab13cd69d",
+          "axes_8": "097e03dc029284d54d018ae5f41fd9b5500fc79eebea8b02cbff0f427e554dd8",
+          "axes_9": "db77c059965c942fc4b3bf1ba8876e5569caeeac8eb5c90720f5046035a97c0b",
+          "axes_10": "a1d9698a443d0e36cd5004e5d415dd0c295352b768de5c28e483378817909675",
+          "axes_11": "316bb8a5691cf7cb54754ecde225e8af55b551c31b695de14e6de9b2e06319fa",
+          "axes_12": "bc48934d828540561b2c71f30e0dc589a5c4aa54541a9e57cfde6e9af951be80",
+          "axes_13": "3e9789afc19d0497e74ea9e837c2d5bb4e4d57c31e38c1d4bd21e5685315d551"
+        }
+      },
+      "reference_svg_sha256": "c4874549f28db3234b324e2217e8e323a237e2ba88e70fba2803f6a0b64dbc7f",
+      "required_text": [
+        "(1) trunk diameter",
+        "(2) stem density",
+        "(3) trunk height",
+        "(4) crown thickness",
+        "(5) leaf area index",
+        "(6) leaf diameter",
+        "(7) leaf thickness",
+        "(8) branch diameters",
+        "(9) branch lengths"
+      ],
+      "row_label_panels": [
+        "axes_1",
+        "axes_5",
+        "axes_9"
+      ],
+      "manuscript_png_sha256": "0ae8efafae1f08021f76a3db1140a5cbcd3b0941e824ab739aeeca3f94cbb110",
+      "study_png": "paper/figures/structure_sensitivity_AD_full_20261128_v7/Figure_3_parameter_key.png"
+    },
+    "Figure4": {
+      "size": [
+        6300,
+        7200
+      ],
+      "expected_label": null,
+      "stem": "fig04/Figure_4",
+      "data_geometry": {
+        "viewBox": "0 0 756 864",
+        "axes": {
+          "axes_1": "73bc6bf2d19223ddb8ff45d16aecb229efdef88df0472eca651de4188199ffdc",
+          "axes_2": "80ebfdf6a18797cc9515a14e343b2e3087a438e06f821b3a6b404045bcfdbfda",
+          "axes_3": "cfafeaa1d9f4ac6b7b28d9f9e8e3dbb004d04f3b26afca2795cf46c14aa5f843",
+          "axes_4": "c61f52682ea671dcfd827c5e7e6644bd40a6510f57b701651d0c70b63703fe26",
+          "axes_5": "1b7be0250d5ac7d191d36bd9a1b9526440ceede26a9a20b89e23cb218d548f17",
+          "axes_6": "0c967523d08e4151d7ea802d38b7550105fd8a507209a8dadf26c9b3bd79a898",
+          "axes_7": "2678f738e9bc990d30b15b8cfe52bf23d82211450a9c706b7c8765c5b8579fe4",
+          "axes_8": "459d5f649b10ba3e794768a417d51295ed3871b86b22dfc977a99c276cac5200",
+          "axes_9": "8bcd6ddc9383089eda36990a378f95fe1f819fee7dbbc854866767fcd0bdf00f",
+          "axes_10": "c86744420d4a531b9bd46fa8a00b0fa04a713ea7e4792d68929861f69c071670",
+          "axes_11": "0d5015ee72552c41e64e93d82ebe25f673934805330d6f3d61811eae3ead40d1",
+          "axes_12": "ee4bae1800e35f0bfe3f0b0250c106986da6f0bb81bad6d7e03a50ace48debcc"
+        }
+      },
+      "manuscript_png_sha256": "4e7f35154ecf3afe322ea8a8358aca65f1760f914670f857646a5e86e52a5693",
+      "study_png": "paper/figures/fig04_fixed_agb_elasticity_20261123_v1/Figure_4.png"
+    },
+    "Figure5": {
+      "size": [
+        8280,
+        6600
+      ],
+      "expected_label": "AGB",
+      "stem": "figures/fig05/Figure_5",
+      "data_geometry": {
+        "viewBox": "0 0 993.6 792",
+        "axes": {
+          "axes_1": "28c2955a53c12753f0fb1048a149f949708c76b701fdb26b40e31ba68d8deffd",
+          "axes_2": "9d92dcb69cc405ba96ffc86965b152a4de79fb86d64783ca9e10ea718980d5d5",
+          "axes_3": "139f8cf975adb0e7859ea950c9b6c26e5aaaee216af8a22556d043b59064ff1b",
+          "axes_4": "6467d2bc48f47e6f9cdeb6f64053c7cf23d6fed9d572e167f24dfbe30fa23548",
+          "axes_5": "99ad9fefdb06f70aa9064d464d2fa28067de5b53244bebbb597ad4008eb676d5",
+          "axes_6": "4d3d3d066ea7d0ec6c54e622b0b92314e58519684737d011eda74a8d8e72c7ce",
+          "axes_7": "2956eea38d2eeb9386976a8f0dc6039451f03e8108f6f349bf04f984f603bbe2",
+          "axes_8": "187a745415a01eff601c756d015c08a36b138ab8c20a211c8752460708c6ca08",
+          "axes_9": "5888eb559381c294c0e6653700f39ce7a872127f6153974d7fc35b1bd87ad039",
+          "axes_10": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "axes_11": "5c3052dbd0130b286306413319fa018836fcb77a626f266d27309ecc614cddaf"
+        }
+      },
+      "manuscript_png_sha256": "39f2fccb135bdf4f59930ba281cec68b6d1a174cbfbcdc9ce9079d3d40294c0d",
+      "study_png": "paper/figures/fig05_moisture_relative_20261125_v2/Figure_5.png"
+    },
+    "Figure6": {
+      "size": [
+        5730,
+        3270
+      ],
+      "expected_label": "Reference AGB",
+      "manuscript_png_sha256": "335c1be2424fe951d9a30b5497469db0b012501e5bc7255b6605dc9faca8ce0f",
+      "study_png": "paper/figures/fig06_cross_model_alignment_20261125_v4/fig06_cross_model_alignment_20261125_v4.png"
+    },
+    "Figure7": {
+      "size": [
+        7500,
+        7710
+      ],
+      "expected_label": "Target AGB",
+      "stem": "fig07/Figure_7",
+      "data_geometry": {
+        "viewBox": "0 0 900 925.2",
+        "axes": {
+          "axes_1": "4f214e25ce69ae0131345754953480d5a93be18bf96f8e55d1cd05390273d5f6",
+          "axes_2": "09470a74334d4062fa148a97381c03f55c823ab0c5dec7a6d07ed4eb44cf0b59",
+          "axes_3": "33b86872efcc1d20b695bdb30899e639ecea73c541058051bb5dd067952d2525",
+          "axes_4": "206eb19126ce9060ecb710a6468dd9298dce6d3a01f68a732140003e3818e45f",
+          "axes_5": "a9863573e8eced4c923b059a618a572d0104e004d16bb68a9a923536cc06ee4d",
+          "axes_6": "ffcfcd4016b471ddda3ad5891a14cdd4d5d06f76374b9e742827ddcbdd8f9700"
+        }
+      },
+      "manuscript_png_sha256": "5f7247b51a0e9fc3aec2d01076b5466059b5f3368566cde5d615bc77c22aeb59",
+      "study_png": "paper/figures/fig07_derivative_validation_representative_20261125_v4/Figure_7.png"
+    },
+    "FigureA1": {
+      "size": [
+        3720,
+        870
+      ],
+      "expected_label": null,
+      "stem": "supplement/appendix/Figure_A1",
+      "data_geometry": {
+        "viewBox": "0 0 446.4 104.4",
+        "axes": {
+          "axes_1": "e16aa6c8a8e439c851df45ba4207aa8ec78cb52093f69812f7d6a4d43addd623"
+        }
+      },
+      "manuscript_png_sha256": "b4d36de309c6520b80f326344b7179a2c9a9b6e386234bbd920233152f5956e2",
+      "study_png": "paper/figures/appendix_ad_operators_20261124_v4/Figure_A1.png"
+    },
+    "FigureB1": {
+      "size": [
+        3720,
+        2088
+      ],
+      "expected_label": "Intact-stand AGB",
+      "stem": "supplement/appendix/Figure_B1",
+      "data_geometry": {
+        "viewBox": "0 0 446.4 250.56",
+        "axes": {
+          "axes_1": "b4599d3aa145fa4f96295d93b9eea8e2e521ad890c3193ac47e1ba0138096758",
+          "axes_2": "2f9934d97175ddf634db28237f9c61e704b985ed30a9ac0f3ab21e3ee377b002",
+          "axes_3": "a3a8054558d6c1f083f164ed2fd054d066526032f5bd28f4e37bf09535414346",
+          "axes_4": "91e4704302efb562577a3e9e85208b82e5494056b866202a4fdd19584e325337",
+          "axes_5": "59353f43269ced5886e6ef1c6b942042ca69a2c4a5bf7dfc0280a593fc392062",
+          "axes_6": "77af28fdb82430e335c14c864277bcdcad779e5cce62c509b85281429b01e99b"
+        }
+      },
+      "manuscript_png_sha256": "504229a62160d564e24a99768bc8c71ee109b5c7d36d6ccc428aaf0522a5f8fc",
+      "study_png": "paper/figures/appendix_constituent_removal_20261125_v4/Figure_B1.png"
+    }
+  },
+  "figure1_contract": {
+    "source_renderer": "paper/figures/fig01_mimics_scattering_research_questions_20261128_v6/render_fig01.py",
+    "source_sha256": "7699851160ce5e5b7a0d749a6d001ad07a1663e130c42fde0634d575381663ca",
+    "reference_svg_sha256": "a41c43d0f9ffb1484968fc595fb2100bbede4b92604410e0053c48bb96312be2",
+    "reference_png_sha256": "7ad1e83383b7a5432bfa5c3afd33be19a4e8d458fb37a4b83d5c972f2ae2ca97",
+    "base_sha256": "a8fcaab9de1f292a81b849e199bfe52745d847629ab53838f63805f03923f933",
+    "base_source": "paper/figures/fig01_mimics_scattering_research_questions_20261124_v4/fig01_mimics_scattering_research_questions_20261124_v4.png",
+    "pixel_composition": "Preserve own bundled v4 base outside the two revised question cards; box650,53,1112,573 at1120SVG units. Outside this box v4/v5 source pixels are identical.",
+    "renderer": "paper/figures/fig01/render_final30.py",
+    "renderer_sha256": "a010de3b6e4c5c9adb7985d86e35bc2f51d2288d72673f929494693058d41cb7",
+    "source_exporter": "paper/figures/fig01_mimics_scattering_research_questions_20261128_v6/export_vector.py",
+    "source_exporter_sha256": "333956efac4ae32e3ecf05156d738f7e2489d1c8f73d0a1b1175a9c00654b609",
+    "ray_geometry_sha256": "cef24fc563d8998f16d8267477d2a3aa4fa8177c24e627cb38c8a26f3d39f7a1",
+    "composition_box_svg": [
+      650,
+      53,
+      1112,
+      573
+    ]
+  },
+  "active_manifests": {
+    "figures": "docs/figures/manifest_final30.json",
+    "supplement": "paper/figures/supplement_provenance_final30.json"
+  },
+  "manuscript": {
+    "basename": "manuscript_pband_final_3.2_RSE_SUBMISSION_FUNDING.docx",
+    "sha256": "45f71282144a5883c5df950481fddaaab5f2573a83366296b5b702b1eba851b6"
+  },
+  "tables": {
+    "Table1": {
+      "path": "tables/Table_1.csv",
+      "csv_sha256": "025ab7e657da7e7881674adf930556168206546ccb4dcb2276bd0d4bcdaf84e5",
+      "data_rows": 17
+    },
+    "Table2": {
+      "path": "tables/Table_2.csv",
+      "csv_sha256": "2477c193d2d5aba0004dd577622b48dc8143e4a534e8cc439a13c3fd54dccc64",
+      "data_rows": 8
+    },
+    "TableB1": {
+      "path": "supplement/appendix/Table_B1.csv",
+      "display_by_arm": {
+        "without_branches": {
+          "HH": "-99.48",
+          "HV": "-99.91",
+          "VV": "-99.80"
+        },
+        "without_leaves": {
+          "HH": "+6.91",
+          "HV": "+7.15",
+          "VV": "+7.15"
+        },
+        "without_needles": {
+          "HH": "+0.46",
+          "HV": "+0.46",
+          "VV": "+0.46"
+        }
+      }
+    }
+  },
+  "release_inventory": "REVIEW_MANIFEST.json",
+  "fig6_submission_values": {
+    "rmse_db": {
+      "HH": [
+        "1.339",
+        "0.443"
+      ],
+      "HV": [
+        "1.019",
+        "0.592"
+      ],
+      "VV": [
+        "3.918",
+        "1.172"
+      ]
+    },
+    "partial_median_agb_percent": "61.44",
+    "matched_max_agb_error_percent": "0.02233",
+    "contrasts_db": {
+      "partial": {
+        "MIMICS-I HH": {
+          "delta_430_minus300_db": "-0.605",
+          "ci025_db": "-0.865",
+          "ci975_db": "-0.217"
+        },
+        "PolSARproSim+ HH": {
+          "delta_430_minus300_db": "0.117",
+          "ci025_db": "-0.293",
+          "ci975_db": "0.682"
+        },
+        "MIMICS-I VV": {
+          "delta_430_minus300_db": "0.522"
+        },
+        "PolSARproSim+ VV": {
+          "delta_430_minus300_db": "-0.022"
+        }
+      },
+      "structure_mass": {
+        "MIMICS-I HH": {
+          "delta_430_minus300_db": "-0.605",
+          "ci025_db": "-0.865",
+          "ci975_db": "-0.217"
+        },
+        "PolSARproSim+ HH": {
+          "delta_430_minus300_db": "-0.224",
+          "ci025_db": "-0.642",
+          "ci975_db": "0.357"
+        },
+        "MIMICS-I VV": {
+          "delta_430_minus300_db": "0.522"
+        },
+        "PolSARproSim+ VV": {
+          "delta_430_minus300_db": "0.394"
+        }
+      }
+    }
+  }
+}
