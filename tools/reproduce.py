@@ -17,6 +17,7 @@ from submission_tables import table_files
 from submission_fig6 import check_submission_fit
 sys.path.insert(0, str(ROOT / 'analysis'))
 from archived_fig04_table03 import FIG4, figure4, require, sha, table3
+BUNDLED_FIG6_CONFIG = ROOT / 'paper/figures/fig06/refit_config.json'
 FIG6_EXPORTS = ('validation.json','fig06_external.png','fig06_external.pdf','fig06_external.svg',
                 'partial_curves.csv','partial_summaries.csv','structure_mass_curves.csv','structure_mass_summaries.csv')
 FIG5_REFIT_EXPORTS=('strict_joint3_lowess_bootstrap_95.csv','elasticity_lowess_95.csv','run.json','validation.json')
@@ -77,7 +78,7 @@ def preflight(args, base):
     if args.target in ('figure4', 'all'):
         names = ['analysis.json'] if args.no_render else [
             'verification.json', 'Figure_4.png', 'Figure_4.pdf', 'Figure_4.svg', 'preview.png']
-        jobs.append((base / 'fig04', names))
+        jobs.append((base / ('fig04_portable' if args.portable_fonts else 'fig04'), names))
     if args.target in ('tables', 'all'):
         jobs.append((base / 'tables', ['Table_1.csv', 'Table_2.csv']))
     if args.target == 'forward-inputs':
@@ -110,22 +111,33 @@ def load_module(name, path):
 
 def do_figure4(args):
     rows, result = figure4(args.input)
-    folder = output(args.out) / 'fig04'
+    folder = output(args.out) / ('fig04_portable' if args.portable_fonts else 'fig04')
     folder.mkdir(exist_ok=True)
     if not args.no_render:
         os.environ.setdefault('MPLCONFIGDIR', str(ROOT / '.cache/matplotlib'))
         renderer = load_module('archived_fig04_render', FIG4 / 'render.py')
-        renderer.render(rows, folder)
+        renderer.render(rows, folder, portable_fonts=args.portable_fonts)
         verifier = load_module('archived_svg_verifier', ROOT / 'tools/verify_fig07.py')
         meta = json.loads((FIG4 / 'provenance.json').read_text(encoding='utf-8'))
         actual = verifier.svg_summary(folder / 'Figure_4.svg')
-        require(actual == meta['reference_svg_summary'], 'Figure 4 SVG geometry/data/labels differ from pinned source')
+        reference = meta['reference_svg_summary']
+        geometry_matches = actual == reference
+        if args.portable_fonts:
+            require(actual['viewbox'] == reference['viewbox'] and actual['panels'].keys() == reference['panels'].keys(),
+                    'Portable Figure 4 panel coverage differs')
+            for panel, info in actual['panels'].items():
+                require(info['markers'] == reference['panels'][panel]['markers'] and
+                        info['line_paths'] == reference['panels'][panel]['line_paths'],
+                        f'Portable Figure 4 plotted series differ in {panel}')
+        else:
+            require(geometry_matches, 'Figure 4 SVG geometry/data/labels differ from pinned source')
         from PIL import Image
         with Image.open(folder / 'Figure_4.png') as image:
             require(image.size == (6300, 7200), 'Figure 4 PNG dimensions differ')
             image.verify()
         require((folder / 'Figure_4.pdf').read_bytes().startswith(b'%PDF-'), 'Invalid Figure 4 PDF')
-        result['render'] = dict(svg_geometry_matches=True, png_dimensions=[6300, 7200],
+        result['render'] = dict(mode='portable_fonts' if args.portable_fonts else 'strict_layout',
+                              svg_geometry_matches=geometry_matches, png_dimensions=[6300, 7200],
                               output_sha256={e: sha(folder / f'Figure_4.{e}') for e in ('png', 'pdf', 'svg')},
                               png_byte_identical=sha(folder / 'Figure_4.png') == meta['references']['png'])
     receipt = 'analysis.json' if args.no_render else 'verification.json'
@@ -156,16 +168,21 @@ def main():
     parser.add_argument('--stand', help='Archived stand ID for forward-inputs (e.g. stand_025)')
     parser.add_argument('--out', default='outputs/rse32', help='relative directory under outputs/')
     parser.add_argument('--no-render', action='store_true', help='Figure 4: check numeric analysis without fonts')
+    parser.add_argument('--portable-fonts', action='store_true', help='Figure 4: use Matplotlib fonts and save under fig04_portable/')
     parser.add_argument('--input', type=Path, help='Figure 4/Table 3: alternative file, checked against pinned contract')
     parser.add_argument('--raster-figure1', action='store_true', help='Use optional original Chromium/PDFium pixel-composition export')
     parser.add_argument('--refit-appendix', action='store_true', help='Recompute B1 LOWESS using optional Figure6 analysis dependencies')
-    parser.add_argument('--fig6-config', type=Path, help='User-authorized external Figure6 CSV config, kept outside repository')
-    parser.add_argument('--fig6-mode', choices=('validate','replay','refit'), help='With a configuration, defaults to replay')
+    parser.add_argument('--fig6-config', type=Path, help='Override the bundled Fig. 6 CSV configuration; with all, include Fig. 6')
+    parser.add_argument('--fig6-mode', choices=('validate','replay','refit'), help='Fig. 6 mode (default: replay); refit recomputes curves and bootstrap intervals')
+    parser.epilog = 'The table3 target is a historical 3.0 archive, not a table in manuscript 3.2.'
     args = parser.parse_args()
     try:
         require(not args.input or args.target in ('figure4', 'table3'), '--input belongs to figure4/table3')
         require(not args.no_render or args.target == 'figure4', '--no-render belongs to figure4')
-        require(args.target != 'figure6' or args.fig6_config, 'Full Fig. 6 refit needs six external CSVs (points, curves and summaries for each matching scenario). See FIGURE6.md and paper/figures/fig06/external_config.example.json. For the archived numerical comparison run python -I -S -B review.py.')
+        require(not args.portable_fonts or (args.target == 'figure4' and not args.no_render),
+                '--portable-fonts requires figure4 with rendering enabled')
+        if args.target == 'figure6' and args.fig6_config is None:
+            args.fig6_config = BUNDLED_FIG6_CONFIG
         require(not args.fig6_config or args.target in ('figure6','all'), '--fig6-config belongs to figure6/all')
         require(not args.raster_figure1 or args.target in ('figure1','all'), '--raster-figure1 belongs to figure1/all')
         require(not args.refit_appendix or args.target in ('appendix','all'), '--refit-appendix belongs to appendix/all')

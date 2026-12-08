@@ -1,6 +1,7 @@
 """Offline RSE 3.2 reviewer entry point. See README.md."""
 import argparse
 import csv
+from collections import Counter, defaultdict
 import hashlib
 import io
 import json
@@ -48,8 +49,34 @@ def save(folder, name, data):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(data)
 
+def check_matched_stands():
+    folder = ROOT / 'paper/figures/fig04'
+    with (folder / 'matched_agb_100_inputs.csv').open(encoding='utf-8', newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    stands = {r['stand_id']: r for r in rows}
+    if len(rows) != 100 or len(stands) != 100:
+        raise ValueError('Fig. 4 must have 100 unique matched stands')
+    if Counter(float(r['target_agb_Mg_ha']) for r in rows) != {100:25, 200:25, 300:25, 400:25}:
+        raise ValueError('Fig. 4 must have 25 stands at each target AGB')
+    polarizations = defaultdict(Counter)
+    with (folder / 'elasticities.csv').open(encoding='utf-8', newline='') as stream:
+        for row in csv.DictReader(stream):
+            stand = stands[row['stand_id']]
+            polarizations[row['stand_id']][row['polarization']] += 1
+            if (float(stand['target_agb_Mg_ha']) != float(row['target_agb']) or
+                abs(float(stand['trunk_diameter_cm']) - float(row['ad_base_diameter_cm'])) > 1e-5 or
+                abs(float(stand['stem_density_m2']) - float(row['ad_base_density_trees_per_m2'])) > 1e-6):
+                raise ValueError(f"Fig. 4 stand inputs do not match the derivatives for {row['stand_id']}")
+    if stands.keys() != polarizations.keys() or any(
+        counts != {'HH':1, 'HV':1, 'VV':1} for counts in polarizations.values()
+    ):
+        raise ValueError('Fig. 4 must have one derivative record per stand and polarization')
+    print('Matched all 100 Fig. 4 stands to their 300 derivative records.')
+
+
 def first_command():
     check_files()
+    check_matched_stands()
     contract = load_contract()
     verify_receipt(RECEIPT)
     receipt = json.loads(RECEIPT.read_text(encoding='utf-8'))

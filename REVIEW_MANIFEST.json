@@ -1,23 +1,25 @@
 {
-  "edition": "Manuscript 3.2 reproduction snapshot",
+  "edition": "P-band MIMICS reproduction v3.2.1",
+  "package_version": "3.2.1",
+  "manuscript_version": "final_3.2",
   "scope": "Inventory of the included reproduction files. Excludes this inventory itself.",
   "files": [
     {
       "path": "FIGURE6.md",
-      "bytes": 1972,
-      "sha256": "0747488ea1b0ebb5e53bdfb434a0151f5a363e41b224482126e8345ff95c52c6",
+      "bytes": 2240,
+      "sha256": "08a0dd2ed1a89a155b3420308a0bd56647e357bd941116a5467056ffd121da9e",
       "category": "Documentation"
     },
     {
       "path": "README.md",
-      "bytes": 2871,
-      "sha256": "3df5fdec520163dd076faa6560e14f591faefeac695858e3734694caf08ca4a1",
+      "bytes": 3925,
+      "sha256": "bde5336ff005f7b16c7bb8a3211be32dccb5053c16abeabcebdda32c95dee429",
       "category": "Documentation"
     },
     {
       "path": "SCOPE.md",
-      "bytes": 1740,
-      "sha256": "a8dd36cce7d926de7b75b3047ea6c32768f6d4d94f641160f16df480275dd6ff",
+      "bytes": 2895,
+      "sha256": "2d60f9c63b0ea59ccd87a16e745d1f7909ce71056d78c8de234069a6f13af6e1",
       "category": "Distribution scope"
     },
     {
@@ -370,8 +372,8 @@
     },
     {
       "path": "paper/figures/fig04/render.py",
-      "bytes": 3915,
-      "sha256": "c6be1e69959b5c6e6892e777fa37699c1d2afdfb965873b3d4be9b2c2e664d8f",
+      "bytes": 4141,
+      "sha256": "7404b98b23e5d412c518eae2c33d00423a44c58de4779bd8bbbbcae932baeecf",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -490,8 +492,8 @@
     },
     {
       "path": "review.py",
-      "bytes": 5988,
-      "sha256": "f7f1032cdeca560bd8ddaa0825647d024be34ecc4394b9f39034427ca40f15c1",
+      "bytes": 7593,
+      "sha256": "56131b02578faefe60d6bb46c6a7afc3eab274ed7d97e29637409209056ffd9c",
       "category": "Reproduction interface"
     },
     {
@@ -502,14 +504,14 @@
     },
     {
       "path": "tools/fig6_access.py",
-      "bytes": 937,
-      "sha256": "569a393a6d3f4b2be2e40b112eb3e84dad78794cf6b03e115e9bae51e4d05613",
+      "bytes": 923,
+      "sha256": "f2b5364ca3d32ede05797696a633f45b797750120cab6b88bdc631ff5a5296c1",
       "category": "Reproduction interface"
     },
     {
       "path": "tools/figure6_external.py",
-      "bytes": 780,
-      "sha256": "8dee2f62ccd62130861ee36fc1c8b2ff8b3dd9fee820f67b105e03d5cb0b54e5",
+      "bytes": 781,
+      "sha256": "d8879bd1bda320fc7c3b37060db759558f5e5f0dad1b9170db6844c516f5704a",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -550,8 +552,8 @@
     },
     {
       "path": "tools/reproduce.py",
-      "bytes": 13358,
-      "sha256": "edc3c9a4767cd9e115d2becd63297f2d96f4b5faf23a6dd1fd68fc3e675ef7f5",
+      "bytes": 14543,
+      "sha256": "fee639b6150276777aa710ec718aa7b4f398ab1824a1cc9896dc67d0a7908dca",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -610,57 +612,135 @@
     },
     {
       "path": "LICENSE",
-      "category": "Code license",
       "bytes": 1250,
-      "sha256": "b6654d5d5ddf0d3ce83c8ff245893b8ce49d3157113c1d96a8ced0ac1e4af591"
+      "sha256": "b6654d5d5ddf0d3ce83c8ff245893b8ce49d3157113c1d96a8ced0ac1e4af591",
+      "category": "Code license"
     },
     {
       "path": "paper/figures/fig06/inputs/partial/points.csv",
-      "category": "Figure 6 study inputs and release configuration",
       "bytes": 245318,
-      "sha256": "5912c15537e2c4dcc194d2e1243eb7822d18cabff28182e02da0597b5084cffa"
+      "sha256": "5912c15537e2c4dcc194d2e1243eb7822d18cabff28182e02da0597b5084cffa",
+      "category": "Figure 6 study inputs and release configuration"
     },
     {
       "path": "paper/figures/fig06/inputs/partial/curves.csv",
-      "category": "Figure 6 study inputs and release configuration",
       "bytes": 526170,
-      "sha256": "509d09b5f65b18ea2af9451dc3e87b7ae3630d7a9e8f09652d44142f4b0b211e"
+      "sha256": "509d09b5f65b18ea2af9451dc3e87b7ae3630d7a9e8f09652d44142f4b0b211e",
+      "category": "Figure 6 study inputs and release configuration"
     },
     {
       "path": "paper/figures/fig06/inputs/partial/summaries.csv",
-      "category": "Figure 6 study inputs and release configuration",
       "bytes": 1737,
-      "sha256": "729dcbcce35906d8d07c9ecf2335ecb6508efaf021ceadbb6a82ab512e958a64"
+      "sha256": "729dcbcce35906d8d07c9ecf2335ecb6508efaf021ceadbb6a82ab512e958a64",
+      "category": "Figure 6 study inputs and release configuration"
     },
     {
       "path": "paper/figures/fig06/inputs/structure_mass/points.csv",
-      "category": "Figure 6 study inputs and release configuration",
       "bytes": 245470,
-      "sha256": "8da587d09af5381fae3a6338a0ab0baa1b8a2c801253fbfffd527e6c02380cc3"
+      "sha256": "8da587d09af5381fae3a6338a0ab0baa1b8a2c801253fbfffd527e6c02380cc3",
+      "category": "Figure 6 study inputs and release configuration"
     },
     {
       "path": "paper/figures/fig06/inputs/structure_mass/curves.csv",
-      "category": "Figure 6 study inputs and release configuration",
       "bytes": 293767,
-      "sha256": "05084bddd77cd0d6edd59704ff1c0e66b38c8bdbdaf0ce0815bd23f67c2dcca4"
+      "sha256": "05084bddd77cd0d6edd59704ff1c0e66b38c8bdbdaf0ce0815bd23f67c2dcca4",
+      "category": "Figure 6 study inputs and release configuration"
     },
     {
       "path": "paper/figures/fig06/inputs/structure_mass/summaries.csv",
-      "category": "Figure 6 study inputs and release configuration",
       "bytes": 1025,
-      "sha256": "48e5ed9358685f314e1f185ec4373db26bfdf6ff37315fead0e8b5081f1fa4f9"
+      "sha256": "48e5ed9358685f314e1f185ec4373db26bfdf6ff37315fead0e8b5081f1fa4f9",
+      "category": "Figure 6 study inputs and release configuration"
     },
     {
       "path": "paper/figures/fig06/refit_config.json",
-      "category": "Figure 6 study inputs and release configuration",
       "bytes": 1090,
-      "sha256": "93eed9d042f341c9ead714168a3b20aaed087b5f0086bdcd10a51e96b1e01fd2"
+      "sha256": "93eed9d042f341c9ead714168a3b20aaed087b5f0086bdcd10a51e96b1e01fd2",
+      "category": "Figure 6 study inputs and release configuration"
     },
     {
       "path": ".gitattributes",
-      "category": "Figure 6 study inputs and release configuration",
       "bytes": 8,
-      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "category": "Figure 6 study inputs and release configuration"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 669,
+      "sha256": "807c5b40bec8185dab3413cbc0e012f5e798886ccb417bea2223949487591789",
+      "category": "Documentation"
+    },
+    {
+      "path": "POLSARPROSIM_CHANGES.md",
+      "bytes": 1638,
+      "sha256": "0de21451a5393da0dc978cbc34eb193c57b2ab3cf7e139b9c72af50b25ff5878",
+      "category": "Documentation"
+    },
+    {
+      "path": "analysis/crown_height.py",
+      "bytes": 5993,
+      "sha256": "f231322a8ca76d5b72a896451b6bfb3bec64285d26664610f493d1d7670b5714",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "analysis/crown_height_check.py",
+      "bytes": 4640,
+      "sha256": "d0d69790b4965e6cad4b660a782e3a9e00cff511734d5d1eca994d6e018be93e",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "data/crown_height/stand_025.json",
+      "bytes": 6067,
+      "sha256": "1d06fdb9efd19b6292fc15199a4e5ddc4f3f09c8c5aedc3da2935fdcf946aa85",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "data/crown_height/stand_147.json",
+      "bytes": 6052,
+      "sha256": "8287df25bf40d97910dad71007f15694f743d7ea6e5c83740a5018c98a824d2b",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "data/crown_height/stand_251.json",
+      "bytes": 6035,
+      "sha256": "1f91067b42b56c3010819645522475fd9ae18ced07cb6d1465e86154acff46eb",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "data/crown_height/stand_464.json",
+      "bytes": 6050,
+      "sha256": "0c71d5226bf3114d2d559fd557b8f5cb68a1d3a087443bc6803efd3d93a14c49",
+      "category": "Approved archived simulation and plot data"
+    },
+    {
+      "path": "docs/CROWN_HEIGHT.md",
+      "bytes": 5102,
+      "sha256": "51fcd8ebc085b54809779b167a96eaf2e2f046d2524f254c52bde9c10e613fcd",
+      "category": "Documentation"
+    },
+    {
+      "path": "environment/crown-cpu.txt",
+      "bytes": 44,
+      "sha256": "b9a22fa9fd5576862ed94c84a16e3bf24fab171ecf90a40b7f30cfad3597124f",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "environment/fig06-supported.txt",
+      "bytes": 81,
+      "sha256": "568decf56a3cf43b84dba70b40c33057cef5942acd2fbededfcf5b8dbaebea8c",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/figures/fig04/matched_agb_100_inputs.csv",
+      "bytes": 26999,
+      "sha256": "2f917edb27ec3a70d082f5d3ba585af84d7f98d5a327523e661870e80e5f4dc4",
+      "category": "Author stand design, controls and descriptions"
+    },
+    {
+      "path": "tools/crown_height.py",
+      "bytes": 2370,
+      "sha256": "bb342f608e8c35bb0e220d9cb1f8c294fc3d82d6bcdb1bdb27a65783b0436d6c",
+      "category": "Reproduction interface"
     }
   ]
 }

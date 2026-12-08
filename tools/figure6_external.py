@@ -1,4 +1,4 @@
-"""Run Figure 6 external-only validation/replot/refit; see docs/FIG6_WORKFLOW.md."""
+"""Check, redraw or refit Figure 6 from a set of archived CSVs; see FIGURE6.md."""
 import argparse
 import json
 import sys
@@ -8,7 +8,7 @@ from analysis.figure6_external import run
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--config',required=True,help='local JSON; inputs remain external')
+    p.add_argument('--config',required=True,help='JSON with paths to the six input CSVs')
     p.add_argument('--mode',choices=['validate','replay','refit'],default='replay')
     p.add_argument('--output',default='outputs/fig06_external')
     args=p.parse_args()

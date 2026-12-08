@@ -1,4 +1,4 @@
-"""Identify every missing Fig. 6 role before starting an external replay."""
+"""Identify missing Fig. 6 inputs before starting a replay or refit."""
 import json
 from pathlib import Path
 GUIDE = ('For the archived summary run python -I -S -B review.py. '
@@ -17,4 +17,4 @@ def check_config(location):
             if not source.is_file():
                 missing.append(f'{scenario}/{role} ({source.name})')
     if missing:
-        raise ValueError('Missing Fig. 6 external inputs: ' + ', '.join(missing) + '. ' + GUIDE)
+        raise ValueError('Missing Fig. 6 inputs: ' + ', '.join(missing) + '. ' + GUIDE)

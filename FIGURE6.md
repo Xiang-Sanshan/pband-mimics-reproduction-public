@@ -15,8 +15,10 @@ For HH, the fitted change was −0.605 dB [−0.865, −0.217] for MIMICS-I, +0.
 **Full refit.** The six study-generated inputs are included for the two matching configurations. The [configuration](paper/figures/fig06/refit_config.json) records their roles and SHA-256 hashes. Run the commands below from the repository root.
 
 ```sh
-python -m pip install -r environment/fig06.lock
-python -B tools/reproduce.py figure6 --fig6-mode refit --fig6-config paper/figures/fig06/refit_config.json --out outputs/crossmodel
+python -m pip install -r environment/fig06-supported.txt
+python -B tools/reproduce.py figure6 --fig6-mode refit --out outputs/crossmodel
 ```
+
+The supported versions were tested with Python 3.13 on Windows. The original numerical and rendering versions remain in `environment/fig06.lock` and `environment/render.lock`. The command uses the bundled configuration by default. Pass `--fig6-config PATH` only to use another copy of the input configuration.
 
 The refit uses all 500 stands in each model and polarization. It fits relative power and recalculates the intervals from 300 within-series stand resamples. There are 112 reference stands between 300 and 430 Mg ha⁻¹ and nine above 430. Results and a six-panel replot are saved in `outputs/crossmodel/fig06/`. This command reads archived simulation outputs and does not run a forward model.

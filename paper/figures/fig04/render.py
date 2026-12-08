@@ -11,21 +11,25 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator
 
 
-def render(rows, OUT):
+def render(rows, OUT, *, portable_fonts=False):
     fields = ('native_total_db', 'E_D', 'E_N', 'M_DN')
-    font_manager.findfont('Times New Roman', fallback_to_default=False)
-    font = os.environ.get('CAMBRIA_MATH_FONT') or font_manager.findfont('Cambria Math', fallback_to_default=False)
-    if FT2Font(font).family_name != 'Cambria Math':
-        raise ValueError('CAMBRIA_MATH_FONT must identify a licensed Cambria Math face')
-    font_manager.fontManager.addfont(str(font))
-    font_manager.fontManager.ttflist[-1] = replace(font_manager.fontManager.ttflist[-1], name='Cambria Math Review')
-    font_manager.fontManager._findfont_cached.cache_clear()
-    plt.rcParams.update({'font.family':'Times New Roman','font.size':13.0,'axes.labelsize':13.0,
-        'axes.titlesize':14.7,'xtick.labelsize':12.4,'ytick.labelsize':12.4,'svg.fonttype':'none',
-        'pdf.fonttype':42,'mathtext.fontset':'custom','mathtext.rm':'Cambria Math Review',
-        'mathtext.it':'Cambria Math Review','mathtext.bf':'Cambria Math Review',
-        'mathtext.default':'regular','mathtext.fallback':'stix',
-        'axes.spines.top':False,'axes.spines.right':False,'axes.linewidth':.75})
+    if portable_fonts:
+        fonts = {'font.family':'DejaVu Serif', 'mathtext.fontset':'dejavuserif'}
+    else:
+        font_manager.findfont('Times New Roman', fallback_to_default=False)
+        font = os.environ.get('CAMBRIA_MATH_FONT') or font_manager.findfont('Cambria Math', fallback_to_default=False)
+        if FT2Font(font).family_name != 'Cambria Math':
+            raise ValueError('CAMBRIA_MATH_FONT must identify a licensed Cambria Math face')
+        font_manager.fontManager.addfont(str(font))
+        font_manager.fontManager.ttflist[-1] = replace(font_manager.fontManager.ttflist[-1], name='Cambria Math Review')
+        font_manager.fontManager._findfont_cached.cache_clear()
+        fonts = {'font.family':'Times New Roman', 'mathtext.fontset':'custom',
+                 'mathtext.rm':'Cambria Math Review', 'mathtext.it':'Cambria Math Review',
+                 'mathtext.bf':'Cambria Math Review'}
+    plt.rcParams.update({**fonts, 'font.size':13.0, 'axes.labelsize':13.0,
+        'axes.titlesize':14.7, 'xtick.labelsize':12.4, 'ytick.labelsize':12.4, 'svg.fonttype':'none',
+        'pdf.fonttype':42, 'mathtext.default':'regular', 'mathtext.fallback':'stix',
+        'axes.spines.top':False, 'axes.spines.right':False, 'axes.linewidth':.75})
     styles = {100:('#175A83','-','o'),200:('#377FA0','--','s'),300:('#75A5B9','-.','^'),400:('#C96832',':','D')}
     labels = (
         r'Total $\sigma^{0}$ (dB)',

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this reproduction package, cite this version and the associated article."
+type: software
+title: "P-band forest backscatter: MIMICS-I reproduction"
+authors:
+  - family-names: Xiang
+    given-names: Sanshan
+    orcid: "https://orcid.org/0009-0003-0547-255X"
+  - family-names: Yan
+    given-names: Guangjian
+  - family-names: Xie
+    given-names: Donghui
+  - family-names: Mu
+    given-names: Xihan
+  - family-names: Hu
+    given-names: Ronghai
+  - family-names: Zhou
+    given-names: Guoqing
+version: 3.2.1
+date-released: 2026-12-08
+repository-code: "https://github.com/Xiang-Sanshan/pband-mimics-reproduction-public"
+license: MIT
