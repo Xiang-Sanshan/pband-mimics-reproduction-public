@@ -51,13 +51,18 @@ def register_math_font():
         manager._findfont_cached.cache_clear()
     font_manager.findfont("Times New Roman", fallback_to_default=False)
 
-def render(out,struct,water,mixed,step,cpath,wpath):
+def render(out,struct,water,mixed,step,cpath,wpath, *, portable_fonts=False):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     from matplotlib.lines import Line2D
-    register_math_font()
-    plt.rcParams.update({'font.family':'Times New Roman','font.size':15, 'mathtext.fontset':'custom', 'mathtext.rm':'Cambria Math', 'mathtext.it':'Cambria Math:italic', 'mathtext.bf':'Cambria Math:bold', 'axes.labelsize':16, 'legend.fontsize':16, 'xtick.labelsize':15, 'ytick.labelsize':15,'axes.spines.top':False,'axes.spines.right':False,
+    if portable_fonts:
+        fonts = {'font.family':'STIXGeneral', 'mathtext.fontset':'stix'}
+    else:
+        register_math_font()
+        fonts = {'font.family':'Times New Roman', 'mathtext.fontset':'custom', 'mathtext.rm':'Cambria Math',
+                 'mathtext.it':'Cambria Math:italic', 'mathtext.bf':'Cambria Math:bold'}
+    plt.rcParams.update({**fonts, 'font.size':15, 'axes.labelsize':16, 'legend.fontsize':16, 'xtick.labelsize':15, 'ytick.labelsize':15,'axes.spines.top':False,'axes.spines.right':False,
                           'pdf.fonttype':42,'svg.fonttype':'none','axes.linewidth':.77})
     col={'HH':'#0072B2','HV':'#D55E00','VV':'#009E73'}
     mk={'HH':'o','HV':'s','VV':'^'}

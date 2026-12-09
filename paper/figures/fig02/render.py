@@ -12,14 +12,15 @@ COLORS = ("#0072B2","#999999","#E69F00","#CC79A7","#56B4E9","#D55E00","#009E73",
 TOP = (COLORS[0],COLORS[5],COLORS[6])
 INPUT_HASHES = {'figure02_total_native_points_lowess.csv': '1adb15ffc20c8fede2f4110af71b375612faec69c57db3b976ad7013dce1f350', 'data/lhs_15bin_medians.csv': 'de4279a6274d23822a8fc413a3f94d088f60c90e4b3e43ff78b72abcbc07b381', 'fitted_pathway_changes_300_to_430.csv': '828e3270816613c79efe31e73b37f571c79a5b64aa7559a1c78e1ce6004ea8dd'}
 
-def graph(out,x,db,fitted,bins,changes):
+def graph(out,x,db,fitted,bins,changes, *, portable_fonts=False):
     import matplotlib
     matplotlib.use('Agg')
     from matplotlib import pyplot as plt, font_manager
     from matplotlib.text import Text
     from matplotlib.ticker import MaxNLocator
-    font_manager.findfont('Times New Roman',fallback_to_default=False)
-    plt.rcParams.update({'font.family':'Times New Roman','font.size':10.0,
+    family = 'STIXGeneral' if portable_fonts else 'Times New Roman'
+    font_manager.findfont(family, fallback_to_default=False)
+    plt.rcParams.update({'font.family':family,'font.size':10.0,
                          'axes.labelsize':11.,'axes.titlesize':12.,'legend.fontsize':10.6,
                          'xtick.labelsize':10.0,'ytick.labelsize':10.0,'mathtext.fontset':'stix',
                          'svg.fonttype':'none','pdf.fonttype':42,'axes.linewidth':.65})
@@ -87,7 +88,7 @@ def rows(name):
         return list(csv.DictReader(stream))
 
 
-def main(out):
+def main(out, *, portable_fonts=False):
     points = rows("figure02_total_native_points_lowess.csv")
     assert len(points) == 500
     x = np.array([float(r["AGB_Mg_ha"]) for r in points])
@@ -101,10 +102,12 @@ def main(out):
     assert len(deltas) == 24
     change = np.array([[deltas[p,k] for k in CHANNELS] for p in POLS])
     out.mkdir(exist_ok=True, parents=True)
-    graph(out, x, db, fit, bins, change)
+    graph(out, x, db, fit, bins, change, portable_fonts=portable_fonts)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    main(parser.parse_args().out)
+    parser.add_argument("--portable-fonts", action="store_true")
+    args = parser.parse_args()
+    main(args.out, portable_fonts=args.portable_fonts)

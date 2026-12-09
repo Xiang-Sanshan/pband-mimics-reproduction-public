@@ -1,6 +1,6 @@
 # P-band forest backscatter: MIMICS-I reproduction
 
-Version 3.2.1 reproduces the manuscript figures and tables from 500 simulated stands. It also computes P-band backscatter and its crown-thickness derivative for four stands with fixed optical properties. To build the tables and the quick-look figures, run this command from the repository root with Python 3.12 or later.
+Version 3.2.2 reproduces the manuscript figures and tables from 500 simulated stands. It also computes P-band backscatter and its crown-thickness derivative for four stands with fixed optical properties. To build the tables and the quick-look figures, run this command from the repository root with Python 3.12 or later.
 
 ```sh
 python -I -S -B review.py
@@ -22,16 +22,16 @@ python -B tools/crown_height.py --check
 
 The check uses the published Fig. 7 crown-pathway comparisons and finite differences at two new thicknesses. [Model, input files and Python API](docs/CROWN_HEIGHT.md)
 
-## Draw the other figures
+## Draw the figures
 
-In a Python 3.13 environment with Times New Roman and Cambria Math installed, run
+For Figures 1–7, A1 and B1, install the plotting packages and use Matplotlib's bundled fonts.
 
 ```sh
-python -m pip install -r environment/render.lock
-python -I -B review.py figures
+python -m pip install -r environment/render-supported.txt
+python -I -B review.py figures --portable-fonts
 ```
 
-The figures are saved in `outputs/figures/`.
+The figures are saved in `outputs/figures_portable/`. Fig. 1 is an SVG. The other figures are saved as PNG, PDF and SVG. Fig. 6 draws the archived fits here. Its [full refit](FIGURE6.md) recalculates the curves and bootstrap intervals from the six bundled CSVs.
 
 | Figure | Source |
 |---|---|
@@ -40,17 +40,16 @@ The figures are saved in `outputs/figures/`.
 | 3 | Binned stand elasticities |
 | 4 | [100 matched-AGB stand inputs](paper/figures/fig04/matched_agb_100_inputs.csv) and 300 archived derivative records |
 | 5 | Paired wet and dry simulations and archived bootstrap bands |
+| 6 | Relative backscatter and bootstrap contrasts for the two matching configurations |
 | 7 | Archived comparisons for the six panels. The crown-height command recomputes the DC, TG and GT results in panel e. |
 | B1 | Paired ablation responses and archived curves for 500 stands |
 
-To redraw Fig. 4 using the fonts supplied with Matplotlib, run the following commands. The PNG, PDF and SVG are saved in `outputs/fig4/fig04_portable/`. For the numerical results alone, use `--no-render` in place of `--portable-fonts`.
+For the original layout in `outputs/figures/`, use the original drawing environment with Times New Roman and a licensed standalone Cambria Math font. Set `CAMBRIA_MATH_FONT` to that font file if Matplotlib cannot find it. The strict command draws Figs. 1–5, 7, A1 and B1.
 
 ```sh
-python -m pip install -r environment/fig06-supported.txt
-python -B tools/reproduce.py figure4 --portable-fonts --out outputs/fig4
+python -m pip install -r environment/render.lock
+python -I -B review.py figures
 ```
-
-The full figure command uses the archived layout and original rendering environment. Figs. 2–5, 7, A1 and B1 are exported as PNG, PDF and SVG. The quick check needs no fonts. Some figure renderers require an existing, separately licensed Cambria Math font file; if you have one, point `CAMBRIA_MATH_FONT` to it. The release does not provide fonts or convert font files during the quick check.
 
 ## Stand inputs and optional fits
 
@@ -59,11 +58,20 @@ python -B tools/reproduce.py stands --out outputs/design
 python -B tools/reproduce.py forward-inputs --stand stand_025 --out outputs/example
 ```
 
-These commands rebuild the sampled design and write the mapped parameters for one stand. To refit Fig. 5, install `environment/fig06.lock` in the same way as the render dependencies, then run `python -B tools/reproduce.py figure5-refit --out outputs/fit5`. These commands do not run the study solvers. [Model versions and package contents](SCOPE.md)
+These commands rebuild the sampled design and write the mapped parameters for one stand. For the Fig. 5 LOWESS curves and their 1,000 stand bootstrap samples, run
+
+```sh
+python -m pip install -r environment/fig06-supported.txt
+python -B tools/reproduce.py figure5-refit --out outputs/fit5
+```
+
+The refitted curves and their comparison with the archive are in `outputs/fit5/fig05_refit/`. Figs. 5 and 6 use the same statistical dependencies. [Model versions and package contents](SCOPE.md)
 
 ## Repository layout
 
 `analysis/` holds the calculations, `tools/` the command-line tools, and `data/` the archived analysis inputs. Generated files go under `outputs/`. Run `python -B tools/reproduce.py --help` to list the individual commands.
+
+AI tools assisted with maintenance of this repository, including documentation edits, code changes and reproduction checks.
 
 ## License
 

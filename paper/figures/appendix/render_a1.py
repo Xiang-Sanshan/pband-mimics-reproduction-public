@@ -6,15 +6,15 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib import font_manager
 from matplotlib.patches import FancyBboxPatch
 
-import argparse,os
-from dataclasses import replace
-from matplotlib.ft2font import FT2Font
+import argparse
+from figure_fonts import setup_fonts
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--out',required=True,type=Path)
-HERE=parser.parse_args().out
+parser.add_argument('--portable-fonts', action='store_true')
+args = parser.parse_args()
+HERE = args.out
 HERE.mkdir(parents=True,exist_ok=True)
 PAPER = Path(__file__).resolve().parents[2]
 TABLES = Path(__file__).resolve().parent
@@ -22,25 +22,6 @@ WIDTH = 6.2
 POLS = ("HH", "HV", "VV")
 COLOURS = ("#000000", "#D55E00", "#0072B2", "#009E73")
 DPI = 600
-
-
-def setup_fonts():
-    math_face = os.environ.get('CAMBRIA_MATH_FONT') or font_manager.findfont('Cambria Math',fallback_to_default=False)
-    if FT2Font(math_face).family_name != 'Cambria Math': raise ValueError('Expected licensed Cambria Math face')
-    font_manager.fontManager.addfont(str(math_face))
-    if font_manager.fontManager.ttflist[-1].name != 'Cambria Math':
-        font_manager.fontManager.ttflist[-1]=replace(font_manager.fontManager.ttflist[-1],name='Cambria Math')
-        font_manager.fontManager._findfont_cached.cache_clear()
-    font_manager.findfont('Times New Roman',fallback_to_default=False)
-    plt.rcParams.update({
-        "font.family": "Times New Roman", "font.size": 9,
-        "svg.fonttype": "none", "pdf.fonttype": 42, "svg.hashsalt": "E07-A1-B1-20261123",
-        "font.sans-serif": ["Times New Roman"], "axes.spines.top": False,
-        "axes.spines.right": False, "axes.linewidth": .65,
-        "mathtext.fontset": "custom", "mathtext.rm": "Cambria Math",
-        "mathtext.it": "Cambria Math", "mathtext.bf": "Cambria Math",
-        "xtick.labelsize": 8.5, "ytick.labelsize": 8.5,
-    })
 
 
 def export(fig, name):
@@ -80,5 +61,5 @@ def diagram():
 
 
 if __name__ == '__main__':
-    setup_fonts()
+    setup_fonts(args.portable_fonts)
     diagram()

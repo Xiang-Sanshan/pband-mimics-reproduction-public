@@ -8,8 +8,8 @@
         "source": "paper/figures/fig02_common_reference_20261123_v2/render.py",
         "source_sha256": "e43730141bfb9a235c4ca3eac870630442b0d5328a731a113544a289bb840db5",
         "file": "paper/figures/fig02/render.py",
-        "sha256": "f602293d536512044d9e639fffc3a5247d969d5d2a0a44730753b271385d78f8",
-        "adaptation": "Redirect frozen input directory to adapted script directory. final2.1 AGB-axis label update only."
+        "sha256": "fec9ae4b647d9fd17be7c998f21c7d9459bee34fba900a874c570bcb3b56bf92",
+        "adaptation": "Redirect frozen input directory to adapted script directory. final2.1 AGB-axis label update only. The portable mode uses Matplotlib fonts."
       },
       "tables": [
         {
@@ -75,8 +75,8 @@
         "source": "paper/figures/structure_sensitivity_AD_full_20261128_v7/render.py",
         "source_sha256": "18fd49fede2859b4bbff581c574609eb096d079f6fef9f3dbe28384840095d68",
         "file": "paper/figures/fig03/render_final30.py",
-        "sha256": "18fd49fede2859b4bbff581c574609eb096d079f6fef9f3dbe28384840095d68",
-        "adaptation": "Author final3.0 renderer, unchanged; CLI uses packaged frozen tables."
+        "sha256": "416790a21017713e150c2ca4dab7fbbc662aa3c070305885c9d3b45650878477",
+        "adaptation": "Read the packaged final 3.0 plotting tables and accept the optional Matplotlib typeface."
       },
       "tables": [
         {
@@ -126,8 +126,8 @@
         "source": "paper/figures/fig05_moisture_relative_20261123_v1/render_fig05.py",
         "source_sha256": "147b3b8979a534b38f90a200d676426de2efd9f25e04a975dba4e37508d961e1",
         "file": "paper/figures/fig05/render.py",
-        "sha256": "d71ee0f69a7e780d9f634595dfc63fa4bc28c8b94e143740ca90ee683e37bbf0",
-        "adaptation": "Preserve plotting layout, load only frozen tables in place of model/fit workflow, use licensed installed Cambria Math, compare selected artist values directly. final2.1 AGB-axis label update only."
+        "sha256": "68a0cdd36b7f7380a58daaa85a08cde89332ff4df0ec3241967e859621166904",
+        "adaptation": "Preserve plotting layout, load only frozen tables in place of model/fit workflow, use licensed installed Cambria Math, compare selected artist values directly. final2.1 AGB-axis label update only. The portable mode uses Matplotlib fonts."
       },
       "tables": [
         {

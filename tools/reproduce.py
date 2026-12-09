@@ -123,12 +123,7 @@ def do_figure4(args):
         reference = meta['reference_svg_summary']
         geometry_matches = actual == reference
         if args.portable_fonts:
-            require(actual['viewbox'] == reference['viewbox'] and actual['panels'].keys() == reference['panels'].keys(),
-                    'Portable Figure 4 panel coverage differs')
-            for panel, info in actual['panels'].items():
-                require(info['markers'] == reference['panels'][panel]['markers'] and
-                        info['line_paths'] == reference['panels'][panel]['line_paths'],
-                        f'Portable Figure 4 plotted series differ in {panel}')
+            verifier.verify_portable_panels(actual, reference, fixed_axes=False)
         else:
             require(geometry_matches, 'Figure 4 SVG geometry/data/labels differ from pinned source')
         from PIL import Image
@@ -164,24 +159,29 @@ def do_table3(args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('target', choices=('stands','figure1', 'figure2', 'figure3', 'figure4', 'figure5', 'figure5-refit', 'figure6', 'figure7', 'appendix', 'tables', 'forward-inputs', 'table3', 'all'))
+    targets = ('stands', 'figure1', 'figure2', 'figure3', 'figure4', 'figure5', 'figure5-refit',
+               'figure6', 'figure7', 'appendix', 'tables', 'forward-inputs', 'all')
+    parser.add_argument('target', choices=(*targets, 'table3'), metavar='{' + ','.join(targets) + '}')
     parser.add_argument('--stand', help='Archived stand ID for forward-inputs (e.g. stand_025)')
-    parser.add_argument('--out', default='outputs/rse32', help='relative directory under outputs/')
+    parser.add_argument('--out', help='relative directory under outputs/')
     parser.add_argument('--no-render', action='store_true', help='Figure 4: check numeric analysis without fonts')
-    parser.add_argument('--portable-fonts', action='store_true', help='Figure 4: use Matplotlib fonts and save under fig04_portable/')
-    parser.add_argument('--input', type=Path, help='Figure 4/Table 3: alternative file, checked against pinned contract')
+    parser.add_argument('--portable-fonts', action='store_true', help='Draw using fonts supplied by Matplotlib')
+    parser.add_argument('--input', type=Path, help='Validate an alternative Figure 4 input against its archived hash')
     parser.add_argument('--raster-figure1', action='store_true', help='Use optional original Chromium/PDFium pixel-composition export')
     parser.add_argument('--refit-appendix', action='store_true', help='Recompute B1 LOWESS using optional Figure6 analysis dependencies')
     parser.add_argument('--fig6-config', type=Path, help='Override the bundled Fig. 6 CSV configuration; with all, include Fig. 6')
     parser.add_argument('--fig6-mode', choices=('validate','replay','refit'), help='Fig. 6 mode (default: replay); refit recomputes curves and bootstrap intervals')
-    parser.epilog = 'The table3 target is a historical 3.0 archive, not a table in manuscript 3.2.'
     args = parser.parse_args()
     try:
         require(not args.input or args.target in ('figure4', 'table3'), '--input belongs to figure4/table3')
         require(not args.no_render or args.target == 'figure4', '--no-render belongs to figure4')
-        require(not args.portable_fonts or (args.target == 'figure4' and not args.no_render),
-                '--portable-fonts requires figure4 with rendering enabled')
-        if args.target == 'figure6' and args.fig6_config is None:
+        font_targets = ('figure2', 'figure3', 'figure4', 'figure5', 'figure7', 'appendix', 'all')
+        require(not args.portable_fonts or (args.target in font_targets and not args.no_render),
+                '--portable-fonts requires a figure or appendix that uses system fonts in strict mode')
+        if args.out is None:
+            args.out = 'outputs/rse32_portable' if args.portable_fonts and args.target != 'figure4' else 'outputs/rse32'
+        font_flags = ['--portable-fonts'] if args.portable_fonts else []
+        if args.fig6_config is None and (args.target == 'figure6' or (args.target == 'all' and args.portable_fonts)):
             args.fig6_config = BUNDLED_FIG6_CONFIG
         require(not args.fig6_config or args.target in ('figure6','all'), '--fig6-config belongs to figure6/all')
         require(not args.raster_figure1 or args.target in ('figure1','all'), '--raster-figure1 belongs to figure1/all')
@@ -216,7 +216,7 @@ def main():
                                   cwd=ROOT,check=True,capture_output=True,text=True)
             (directory/'analysis_summary.json').write_text(result.stdout,encoding='utf-8')
         if args.target in ('figure1','appendix','all'):
-            extra=[]
+            extra=font_flags.copy()
             if args.raster_figure1:extra.append('--raster-figure1')
             if args.refit_appendix:extra.append('--refit')
             run('tools/reproduce_supplement.py', args.target, '--out', base/'supplement', *extra)
@@ -233,11 +233,11 @@ def main():
             do_table3(args)
         if args.target in ('figure2', 'figure3', 'figure5', 'all'):
             selection = 'all' if args.target == 'all' else args.target[-1]
-            run('tools/render_figures.py', selection, '--out', base / 'figures')
+            run('tools/render_figures.py', selection, '--out', base / 'figures', *font_flags)
             if selection == 'all': run('tools/verify_figures.py', '--out', base / 'figures')
         if args.target in ('figure7', 'all'):
-            run('tools/render_fig07.py', '--out', base / 'fig07')
-            run('tools/verify_fig07.py', '--out', base / 'fig07')
+            run('tools/render_fig07.py', '--out', base / 'fig07', *font_flags)
+            run('tools/verify_fig07.py', '--out', base / 'fig07', *font_flags)
     except (ValueError, OSError, KeyError, TypeError, ImportError, subprocess.CalledProcessError) as exc:
         parser.exit(1, f'Reproduction failed: {exc}\n')
 

@@ -9,7 +9,7 @@ COLORS = {"soil": "#17749d", "trunk": "#bb572d", "branch": "#23816e"}
 POLS = ("HH", "HV", "VV")
 ROWS = tuple(product(FACTORS, ("DC", "TG", "GT")))
 
-def render(out, x, e, grid, full, lo, hi, heat, joint, jfit, jlo, jhi):
+def render(out, x, e, grid, full, lo, hi, heat, joint, jfit, jlo, jhi, *, portable_fonts=False):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
@@ -23,16 +23,20 @@ def render(out, x, e, grid, full, lo, hi, heat, joint, jfit, jlo, jhi):
     # At 165 mm Word width, a canvas point scales by 165/(25.4*13.8).
     # Normal labels are 9.23 pt and panel identifiers are 10.35 pt in print.
     from matplotlib.ft2font import FT2Font
-    font_path = os.environ.get("CAMBRIA_MATH_FONT") or font_manager.findfont("Cambria Math", fallback_to_default=False)
-    if FT2Font(font_path).family_name != "Cambria Math":
-        raise ValueError("Set CAMBRIA_MATH_FONT to a licensed standalone Cambria Math font readable by Matplotlib.")
-    font_manager.fontManager.addfont(font_path)
-    font_manager.fontManager.ttflist[-1] = replace(
-        font_manager.fontManager.ttflist[-1], name="Cambria Math Review")
-    font_manager.fontManager._findfont_cached.cache_clear()
-    plt.rcParams.update({'font.family':'Times New Roman','font.size':19.6,'svg.fonttype':'none','pdf.fonttype':42,
-                         'mathtext.fontset':'custom', 'mathtext.rm':'Cambria Math Review',
-                         'mathtext.it':'Cambria Math Review', 'mathtext.bf':'Cambria Math Review',
+    if portable_fonts:
+        fonts = {'font.family':'STIXGeneral', 'mathtext.fontset':'stix'}
+    else:
+        font_path = os.environ.get("CAMBRIA_MATH_FONT") or font_manager.findfont("Cambria Math", fallback_to_default=False)
+        if FT2Font(font_path).family_name != "Cambria Math":
+            raise ValueError("Set CAMBRIA_MATH_FONT to a licensed standalone Cambria Math font readable by Matplotlib.")
+        font_manager.fontManager.addfont(font_path)
+        font_manager.fontManager.ttflist[-1] = replace(
+            font_manager.fontManager.ttflist[-1], name="Cambria Math Review")
+        font_manager.fontManager._findfont_cached.cache_clear()
+        fonts = {'font.family':'Times New Roman', 'mathtext.fontset':'custom',
+                 'mathtext.rm':'Cambria Math Review', 'mathtext.it':'Cambria Math Review',
+                 'mathtext.bf':'Cambria Math Review'}
+    plt.rcParams.update({**fonts, 'font.size':19.6,'svg.fonttype':'none','pdf.fonttype':42,
                          'mathtext.default':'regular', 'mathtext.fallback':'stix',
                          'axes.spines.top':False,'axes.spines.right':False})
     fig=plt.figure(figsize=(13.8,11.0))
@@ -93,7 +97,7 @@ def render(out, x, e, grid, full, lo, hi, heat, joint, jfit, jlo, jhi):
         factor_names={'soil':'Soil','trunk':'Trunk','branch':'Branch'}
         c.set_yticks(range(len(ROWS)),[f'{factor_names[f]}  {path}' if path=='DC' else path
                                        for f,path in ROWS] if k==0 else [])
-        c.set_xlabel('AGB (Mg ha⁻¹)')
+        c.set_xlabel(r'AGB (Mg ha$^{-1}$)' if portable_fonts else 'AGB (Mg ha⁻¹)')
         c.set_xlim(e[0],e[-1])
         c.set_xticks([60,150,250,350,450])
     ax[0,0].set_ylabel(r'Total  $\sigma^{0}_{\mathrm{wet}}-\sigma^{0}_{\mathrm{dry}}$', labelpad=6)

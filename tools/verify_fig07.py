@@ -47,6 +47,19 @@ def svg_summary(path):
     return dict(viewbox=root.get('viewBox'), panels=panels)
 
 
+def verify_portable_panels(actual, expected, *, fixed_axes=True):
+    """Layout may reflow, but the exported panel set and plotted series must agree."""
+    if actual["viewbox"] != expected["viewbox"] or actual["panels"].keys() != expected["panels"].keys():
+        raise ValueError("Portable SVG page or panel set differs")
+    fields = ("markers", "line_paths")
+    if fixed_axes:
+        fields += ("frame", "marker_sha256", "line_sha256")
+    for name, panel in actual["panels"].items():
+        for key in fields:
+            if panel[key] != expected["panels"][name][key]:
+                raise ValueError(f"Portable SVG differs in {name}: {key}")
+
+
 def verify_png(path):
     from PIL import Image
 
@@ -71,6 +84,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', '--out', type=Path, default=ROOT / 'outputs' / 'phase2' / 'fig07')
     parser.add_argument('--evidence', type=Path)
+    parser.add_argument('--portable-fonts', action='store_true', help='Check panel and series counts in a portable replot')
     args = parser.parse_args()
     try:
         output = output_path(args.output_dir)
@@ -87,7 +101,9 @@ def main():
                 raise ValueError('Figure 7 PDF is incomplete')
         geometry = svg_summary(output / OUTPUT_NAMES[2])
         expected = meta['reference_svg_summary']
-        if geometry != expected:
+        if args.portable_fonts:
+            verify_portable_panels(geometry, expected)
+        elif geometry != expected:
             fields = [f"{axis}.{field}" for axis, info in expected['panels'].items()
                       for field, value in info.items()
                       if geometry['panels'].get(axis, {}).get(field) != value]
@@ -104,7 +120,8 @@ def main():
         'reference_png_sha256': meta['reference_png_sha256'],
         'png_byte_identical': hashes[OUTPUT_NAMES[0]] == meta['reference_png_sha256'],
         'reference_svg_sha256': meta['reference_svg_sha256'],
-        'svg_geometry_matches_reference': True, 'svg_summary': geometry,
+        'render_mode': 'portable_fonts' if args.portable_fonts else 'strict_layout',
+        'svg_geometry_matches_reference': geometry == expected, 'svg_summary': geometry,
         'panels': [
             dict(panel=chr(97 + index), file=spec[0], tier=spec[1], rows=len(rows),
                  value_column=spec[-1], value_min=min(float(row[spec[-1]]) for row in rows),

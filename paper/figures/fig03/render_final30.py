@@ -154,7 +154,7 @@ def render(path, edges, panels, out):
         if any(abs(v-600) > .1 for v in graphic.info["dpi"]):
             raise ValueError("Exported PNG DPI differs from 600")
         pixels = list(graphic.size)
-    if "Times New Roman" not in (out/f"{stem}.svg").read_text(encoding="utf-8"):
+    if plt.rcParams["font.family"][0] not in (out/f"{stem}.svg").read_text(encoding="utf-8"):
         raise ValueError("SVG lacks the specified text font")
     return dict(legend_rows=[labels[:5], labels[5:]], legend_pt=legend_size, xtick_pt=plt.rcParams["xtick.labelsize"], shape=shape, size_mm=mms, pixels=pixels, dpi=600, panels=checks, source=str(path),
                 source_sha256=sha(path), color_limits=[-LIMIT,LIMIT], all_text_inside_page=True,
@@ -165,9 +165,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
+    parser.add_argument("--portable-fonts", action="store_true")
     args = parser.parse_args()
     path, edges, panels = load_data(args.source)
-    plt.rcParams.update({"font.family":"Times New Roman","font.size":9,"axes.titlesize":10,
+    family = "STIXGeneral" if args.portable_fonts else "Times New Roman"
+    plt.rcParams.update({"font.family":family,"font.size":9,"axes.titlesize":10,
                          "xtick.labelsize":9.5,"ytick.labelsize":10.0,"svg.fonttype":"none",
                          "pdf.fonttype":42,"axes.linewidth":.5})
     args.out.mkdir(parents=True,exist_ok=True)

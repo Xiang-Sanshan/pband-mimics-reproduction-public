@@ -17,8 +17,8 @@ from release_contract import paths, current_version
 from reproduce import output,guard,supplement_receipt,supplement_paths
 
 
-def run(script,folder):
-    subprocess.run([sys.executable,'-B',str(script),'--out',str(folder)],cwd=ROOT,check=True)
+def run(script,folder,*options):
+    subprocess.run([sys.executable,'-B',str(script),'--out',str(folder),*options],cwd=ROOT,check=True)
 
 
 def verify_rays(path,meta):
@@ -88,8 +88,10 @@ def main():
     parser.add_argument('--pairs',type=Path,help='Alternative E07 paired table; must match pinned source')
     parser.add_argument('--refit',action='store_true',help='Refit B1 LOWESS with optional statsmodels environment')
     parser.add_argument('--raster-figure1',action='store_true',help='Original Edge/PDFium pixel-composition export')
+    parser.add_argument('--portable-fonts', action='store_true', help='Draw the appendix figures with bundled fonts')
     args=parser.parse_args()
     try:
+        require(not args.portable_fonts or args.target in ('appendix','all'), '--portable-fonts belongs to appendix/all')
         require(not args.refit or args.target in ('appendix','all'),'--refit belongs to appendix/all')
         require(not args.raster_figure1 or args.target in ('figure1','all'),'--raster-figure1 belongs to figure1/all')
         base=output(args.out)
@@ -116,7 +118,9 @@ def main():
         if args.target in ('appendix','all'):
             folder=base/'appendix';folder.mkdir(exist_ok=True)
             os.environ.setdefault('MPLCONFIGDIR',str(ROOT/'.cache/matplotlib'))
-            for name in ('a1','b1'):run(ROOT/f'paper/figures/appendix/render_{name}.py',folder)
+            font_flags = ['--portable-fonts'] if args.portable_fonts else []
+            for name in ('a1','b1'):
+                run(ROOT/f'paper/figures/appendix/render_{name}.py',folder,*font_flags)
             # Geometry/data checks ignore unstable SVG IDs and PDF timestamps.
             spec=importlib.util.spec_from_file_location('svg_verifier',ROOT/'tools/verify_fig07.py')
             verifier=importlib.util.module_from_spec(spec);spec.loader.exec_module(verifier)
@@ -126,8 +130,13 @@ def main():
             result['appendix_render']={}
             for n in ('A1','B1'):
                 actual=verifier.svg_summary(folder/f'Figure_{n}.svg')
-                require(actual==meta['appendix']['reference_svg_summary'][n],f'Appendix {n} geometry/labels differ')
-                result['appendix_render'][n]={'svg_geometry_matches':True,'png_sha256':sha(folder/f'Figure_{n}.png'),
+                reference = meta['appendix']['reference_svg_summary'][n]
+                if args.portable_fonts:
+                    verifier.verify_portable_panels(actual, reference)
+                else:
+                    require(actual == reference, f'Appendix {n} geometry/labels differ')
+                result['appendix_render'][n]={'render_mode':'portable_fonts' if args.portable_fonts else 'strict_layout',
+                                              'svg_geometry_matches':actual == reference,'png_sha256':sha(folder/f'Figure_{n}.png'),
                                               'png_byte_identical':sha(folder/f'Figure_{n}.png')==meta['appendix']['reference_png_sha256'][n]}
         receipt.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
         print(json.dumps(result,indent=2))

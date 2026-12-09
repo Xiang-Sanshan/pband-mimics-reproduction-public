@@ -1,4 +1,5 @@
 {
+  "description": "Path template for external copies of the six study CSVs. The default refit_config.json uses the included files.",
   "schema": "fig06-external-v1",
   "configurations": {
     "partial": {

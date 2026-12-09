@@ -125,6 +125,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("figure", choices=("2", "3", "5", "all"))
     parser.add_argument("--out", type=Path, default=Path("paper/rendered"))
+    parser.add_argument("--portable-fonts", action="store_true")
     args = parser.parse_args()
     if args.out.is_absolute() or not args.out.resolve().is_relative_to(ROOT):
         parser.error("--out must be a relative path inside the reproduction directory")
@@ -132,7 +133,8 @@ def main():
     names = tuple(manifest["figures"]) if args.figure == "all" else (f"fig0{args.figure}",)
     from matplotlib import font_manager, rc_context
 
-    font_manager.findfont("Times New Roman", fallback_to_default=False)
+    if not args.portable_fonts:
+        font_manager.findfont("Times New Roman", fallback_to_default=False)
     for name in names:
         entry = manifest["figures"][name]
         checked_artifacts(entry)
@@ -144,14 +146,16 @@ def main():
         output.mkdir(parents=True, exist_ok=True)
         with rc_context():
             if name == "fig02":
-                module.main(output)
+                module.main(output, portable_fonts=args.portable_fonts)
             elif name == "fig03":
                 import sys
                 sys.argv = [str(module_path), "--source", str(module_path.parent.relative_to(ROOT)), "--out", str(output)]
+                if args.portable_fonts:
+                    sys.argv.append("--portable-fonts")
                 module.main()
             else:
                 arrays = load_fig05(module_path.parent, module, entry["qa_source"])
-                evidence = module.render(output, *arrays)
+                evidence = module.render(output, *arrays, portable_fonts=args.portable_fonts)
                 (output / "layout_verification.json").write_text(json.dumps(evidence, indent=2) + "\n", encoding="utf-8")
         print(f"{name}: {output}")
 

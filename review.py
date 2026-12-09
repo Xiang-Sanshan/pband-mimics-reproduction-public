@@ -125,29 +125,45 @@ def first_command():
     save(folder, 'index.html', '\n'.join(html).encode('utf-8'))
     print('Created Fig. 1, Tables 1, 2 and B1, and the Fig. 6 receipt summary. Open outputs/reviewer/index.html.')
 
-def ordinary_figures():
+def ordinary_figures(portable_fonts=False):
     check_files()
     env = os.environ.copy()
     env.pop('PYTHONHOME', None)
     env.pop('PYTHONPATH', None)
-    env['MPLCONFIGDIR'] = str(ROOT / '.cache/matplotlib')
-    for target in ('figure1','figure2','figure3','figure4','figure5','figure7','appendix'):
+    env.setdefault('MPLCONFIGDIR', str(ROOT / '.cache/matplotlib'))
+    out = 'outputs/figures_portable' if portable_fonts else 'outputs/figures'
+    targets = ['figure1', 'figure2', 'figure3', 'figure4', 'figure5']
+    if portable_fonts:
+        targets.append('figure6')
+    targets.extend(('figure7', 'appendix'))
+    for target in targets:
         print(f'Rendering {target}', flush=True)
-        subprocess.run([sys.executable, '-B', 'tools/reproduce.py', target, '--out', 'outputs/figures'], cwd=ROOT, env=env, check=True)
-    subprocess.run([sys.executable, '-B', 'tools/verify_figures.py', '--out', 'outputs/figures/figures'], cwd=ROOT, env=env, check=True)
-    print('Open outputs/figures for Figures 1–5, 7, A1 and B1. See FIGURE6.md for the cross-model comparison.')
+        command = [sys.executable, '-B', 'tools/reproduce.py', target, '--out', out]
+        if portable_fonts and target not in ('figure1', 'figure6'):
+            command.append('--portable-fonts')
+        subprocess.run(command, cwd=ROOT, env=env, check=True)
+    subprocess.run([sys.executable, '-B', 'tools/verify_figures.py', '--out', f'{out}/figures'],
+                   cwd=ROOT, env=env, check=True)
+    if portable_fonts:
+        print(f'Open {out} for Figures 1–7, A1 and B1. Figure 6 uses the archived fits.')
+    else:
+        print(f'Open {out} for Figures 1–5, 7, A1 and B1. See FIGURE6.md for the cross-model comparison.')
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=('quick','check','figures'), nargs='?', default='quick')
+    parser.add_argument('--portable-fonts', action='store_true', help='Draw all figures with Matplotlib fonts')
     args = parser.parse_args()
+    if args.portable_fonts and args.action != 'figures':
+        parser.error('--portable-fonts belongs to the figures command')
     try:
         if args.action == 'quick':
             first_command()
         elif args.action == 'check':
             check_files()
         else:
-            ordinary_figures()
+            ordinary_figures(args.portable_fonts)
     except (ImportError, KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
         parser.exit(2, f'Reproduction command: {error}\n')
 

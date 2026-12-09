@@ -15,6 +15,7 @@ def main():
     parser.add_argument('--input-dir', type=Path, default=DEFAULT_INPUT)
     parser.add_argument('--output-dir', '--out', type=Path, default=ROOT / 'outputs' / 'phase2' / 'fig07')
     parser.add_argument('--check-only', action='store_true', help='validate inputs without plotting')
+    parser.add_argument('--portable-fonts', action='store_true')
     args = parser.parse_args()
     try:
         tables = load_tables(args.input_dir)
@@ -30,7 +31,7 @@ def main():
             output.mkdir(parents=True, exist_ok=True)
             with TemporaryDirectory(dir=output, prefix='.fig07-') as staging:
                 staging = Path(staging)
-                render(staging, *tables)
+                render(staging, *tables, portable_fonts=args.portable_fonts)
                 for name in OUTPUT_NAMES:
                     (staging / name).replace(output / name)
     except (OSError, ValueError, ImportError) as exc:

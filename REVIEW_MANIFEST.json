@@ -1,6 +1,6 @@
 {
-  "edition": "P-band MIMICS reproduction v3.2.1",
-  "package_version": "3.2.1",
+  "edition": "P-band MIMICS reproduction v3.2.2",
+  "package_version": "3.2.2",
   "manuscript_version": "final_3.2",
   "scope": "Inventory of the included reproduction files. Excludes this inventory itself.",
   "files": [
@@ -12,14 +12,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 3925,
-      "sha256": "bde5336ff005f7b16c7bb8a3211be32dccb5053c16abeabcebdda32c95dee429",
+      "bytes": 4121,
+      "sha256": "7f7adcb8e99f6c6b97dbb505a007431cf350da58c536d930587dfde038bb587c",
       "category": "Documentation"
     },
     {
       "path": "SCOPE.md",
-      "bytes": 2895,
-      "sha256": "2d60f9c63b0ea59ccd87a16e745d1f7909ce71056d78c8de234069a6f13af6e1",
+      "bytes": 4005,
+      "sha256": "5a97a064cef7b8b9682225efc6bef07c84049c39e254e15c1ea7bed4a7480d6f",
       "category": "Distribution scope"
     },
     {
@@ -204,8 +204,8 @@
     },
     {
       "path": "docs/figures/manifest_final30.json",
-      "bytes": 10427,
-      "sha256": "1ce751dc7f8c8d4bf3ed0d1ec32d9fefd684f931da0bcbd5d327bdde7a9fd6ee",
+      "bytes": 10528,
+      "sha256": "3162f228f27b66d74707ed7f1dd8d23872cc86ae8ac39b18b98164ca4e1aef7a",
       "category": "Author contracts, receipts and dependency specifications"
     },
     {
@@ -288,14 +288,14 @@
     },
     {
       "path": "paper/figures/appendix/render_a1.py",
-      "bytes": 3835,
-      "sha256": "0824b788bafa892c1813e0718056d3b3a69f9f48e6bd32f67441fbd3eab146f0",
+      "bytes": 2708,
+      "sha256": "38d2c228cc0b96ab776a3f2263955cc72cc8bc74e39c8f7f8e94244707faab96",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
       "path": "paper/figures/appendix/render_b1.py",
-      "bytes": 7499,
-      "sha256": "9c9aee3dfda2b0106f457cfda45b0dba919ed676467d512daea7564d7ea0dd42",
+      "bytes": 6391,
+      "sha256": "23959be9914a93786c7a32dd741b81e3beec8dc71743f2924d0cc34ce47159e8",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -330,8 +330,8 @@
     },
     {
       "path": "paper/figures/fig02/render.py",
-      "bytes": 6100,
-      "sha256": "f602293d536512044d9e639fffc3a5247d969d5d2a0a44730753b271385d78f8",
+      "bytes": 6345,
+      "sha256": "fec9ae4b647d9fd17be7c998f21c7d9459bee34fba900a874c570bcb3b56bf92",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -342,8 +342,8 @@
     },
     {
       "path": "paper/figures/fig03/render_final30.py",
-      "bytes": 8897,
-      "sha256": "18fd49fede2859b4bbff581c574609eb096d079f6fef9f3dbe28384840095d68",
+      "bytes": 9039,
+      "sha256": "416790a21017713e150c2ca4dab7fbbc662aa3c070305885c9d3b45650878477",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -396,8 +396,8 @@
     },
     {
       "path": "paper/figures/fig05/render.py",
-      "bytes": 8329,
-      "sha256": "d71ee0f69a7e780d9f634595dfc63fa4bc28c8b94e143740ca90ee683e37bbf0",
+      "bytes": 8544,
+      "sha256": "68a0cdd36b7f7380a58daaa85a08cde89332ff4df0ec3241967e859621166904",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -408,8 +408,8 @@
     },
     {
       "path": "paper/figures/fig06/external_config.example.json",
-      "bytes": 1030,
-      "sha256": "9e4f4947e38f6c5be43979a9efff207666085073054a6a91109233a6ad879820",
+      "bytes": 1162,
+      "sha256": "f8936aa9e07cde478cf6fed1ea4d06d5449bf7a13bbbdfe694b94acd96cbde2c",
       "category": "Author contracts, receipts and dependency specifications"
     },
     {
@@ -450,8 +450,8 @@
     },
     {
       "path": "paper/figures/fig07/render.py",
-      "bytes": 7871,
-      "sha256": "34cd8e1bcb443d95bf9b3e82fddd4cfda0dd1da06cff316caaf65bae8cefd499",
+      "bytes": 8050,
+      "sha256": "a407e7feba90fe467120043cf7773830632007fb69ca5cd420103ea547b8ab08",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -492,8 +492,8 @@
     },
     {
       "path": "review.py",
-      "bytes": 7593,
-      "sha256": "56131b02578faefe60d6bb46c6a7afc3eab274ed7d97e29637409209056ffd9c",
+      "bytes": 8325,
+      "sha256": "a4f82760af32459d10bf5bb1618c0b369f6e6913109d0e2ea9d4ab33eb1e8401",
       "category": "Reproduction interface"
     },
     {
@@ -504,8 +504,8 @@
     },
     {
       "path": "tools/fig6_access.py",
-      "bytes": 923,
-      "sha256": "f2b5364ca3d32ede05797696a633f45b797750120cab6b88bdc631ff5a5296c1",
+      "bytes": 937,
+      "sha256": "f8b4724bc3ba5dad15ab191d14f3b787b98f5b5feb670cf73b514e92eda507d7",
       "category": "Reproduction interface"
     },
     {
@@ -540,26 +540,26 @@
     },
     {
       "path": "tools/render_fig07.py",
-      "bytes": 1817,
-      "sha256": "bfc12919ddf08987a7a8b11c2287b69aa2b43baa8366e544c4227a09cdc07867",
+      "bytes": 1918,
+      "sha256": "4771efa1fc39756d5730db56e2b0aaa25214365b394b24f80d26bc7bbe17cb61",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
       "path": "tools/render_figures.py",
-      "bytes": 7215,
-      "sha256": "121a3d56384d5424c3d5ade583b2b92133cce81737c880e6e9a98dc5c702334c",
+      "bytes": 7484,
+      "sha256": "b12c41ae94954875dc332e6e454033d15ef903ead6eea2e56a882c2911533870",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
       "path": "tools/reproduce.py",
-      "bytes": 14543,
-      "sha256": "fee639b6150276777aa710ec718aa7b4f398ab1824a1cc9896dc67d0a7908dca",
+      "bytes": 14518,
+      "sha256": "19468a4f81c4beec7da02a3da1f4ee1b7353c24b7d08ee0e9a752b2d1d4b1517",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
       "path": "tools/reproduce_supplement.py",
-      "bytes": 8375,
-      "sha256": "441d48b095100639d54c383b73ff77c0bbd77f5eaecfd27ee951356265e2cd6f",
+      "bytes": 9054,
+      "sha256": "4e62896ab1ec3f6b88669cebe743c98767e1cea5b29a1505b39ebdcbfe0ce68b",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -588,8 +588,8 @@
     },
     {
       "path": "tools/verify_fig07.py",
-      "bytes": 6059,
-      "sha256": "d36a90205bfe136b8cf0d2d0625f35c1e68ac24b8024276370ebf3fd8899ff48",
+      "bytes": 7029,
+      "sha256": "3da1f8f5e9b14e4ec499b5146f8a0b9e07da9b25acd1fabd7c9cfe384fa65769",
       "category": "Author analysis, input mapping and rendering code"
     },
     {
@@ -666,8 +666,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 669,
-      "sha256": "807c5b40bec8185dab3413cbc0e012f5e798886ccb417bea2223949487591789",
+      "bytes": 643,
+      "sha256": "374ee7b6d81b7ea882d3bf35c5a7ee1fc9182ab1e58225e84ee705b54e44bf5b",
       "category": "Documentation"
     },
     {
@@ -726,8 +726,8 @@
     },
     {
       "path": "environment/fig06-supported.txt",
-      "bytes": 81,
-      "sha256": "568decf56a3cf43b84dba70b40c33057cef5942acd2fbededfcf5b8dbaebea8c",
+      "bytes": 72,
+      "sha256": "fb2807b39aa22ebf0a16768e38ed30a1980a431a8e07caf1db273d20e51a9e53",
       "category": "Author contracts, receipts and dependency specifications"
     },
     {
@@ -741,6 +741,24 @@
       "bytes": 2370,
       "sha256": "bb342f608e8c35bb0e220d9cb1f8c294fc3d82d6bcdb1bdb27a65783b0436d6c",
       "category": "Reproduction interface"
+    },
+    {
+      "path": "archive/README.md",
+      "bytes": 574,
+      "sha256": "d216091a67202f70852398242201e89a895d0b314d33e4a5641a5cf8c26240ae",
+      "category": "Documentation"
+    },
+    {
+      "path": "environment/render-supported.txt",
+      "bytes": 47,
+      "sha256": "06cad150f26b9e7fb6482a20d9aadd24d161c4898cc8d0a597d721ba45127ef3",
+      "category": "Author contracts, receipts and dependency specifications"
+    },
+    {
+      "path": "paper/figures/appendix/figure_fonts.py",
+      "bytes": 1499,
+      "sha256": "6ae9263305d828abc14bc704aaf30f9f83b01504f8da57af7b0543532ea4891f",
+      "category": "Author analysis, input mapping and rendering code"
     }
   ]
 }

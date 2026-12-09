@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 GUIDE = ('For the archived summary run python -I -S -B review.py. '
-         'FIGURE6.md describes access and the six pinned CSVs.')
+         'FIGURE6.md lists the six bundled CSV inputs and the refit command.')
 
 def check_config(location):
     path = Path(location).resolve()
