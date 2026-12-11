@@ -21,3 +21,7 @@ Panels a and e compare AD with archived finite differences from the native solve
 In panel a, `NOT_RATED` and `NOT_RATED_NO_NEW_NATIVE_AD_CRITERION` mean that the archived pair was plotted without assigning a new native AD rating. The main-step and frozen-window labels identify the saved steps used. Six density comparisons carry an additional review of the continuous reference only. In panel e, `WINDOW_ELIGIBLE_NATIVE_FINITE_STEP_NOT_MODERN_GATE` identifies the saved finite-step estimate. The independent high-precision comparison has its own status. In panel f, the twelve soil/direct-crown entries are exact zeros from the model's dependencies.
 
 The earlier manuscript's Table 3 has a [historical reproduction command](archive/README.md).
+
+## Revised structural analyses (v3.2.3)
+
+The package adds reproducible calculations from archived stand inputs and outputs: two local structural directions at the 500 Fig. 3 stands, the diameter–density direction at the 100 matched Fig. 4 designs, and the height–diameter screen of the Fig. 2 and Fig. 4 datasets. Figure C1 is computed and rendered from the Fig. 4 archive. Four independent native finite-difference checks are reproducible as log-power secants from included numerical endpoints, not as new runs of the original Fortran solver. No new native binaries or full decks are distributed. The observational tests proposed in the discussion are not additional datasets or field validations.

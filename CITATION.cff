@@ -16,6 +16,6 @@ authors:
     given-names: Ronghai
   - family-names: Zhou
     given-names: Guoqing
-version: 3.2.2
+version: 3.2.3
 repository-code: "https://github.com/Xiang-Sanshan/pband-mimics-reproduction-public"
 license: MIT

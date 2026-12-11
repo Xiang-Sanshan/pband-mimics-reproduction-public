@@ -1,6 +1,6 @@
 {
-  "edition": "P-band MIMICS reproduction v3.2.2",
-  "package_version": "3.2.2",
+  "edition": "P-band MIMICS reproduction v3.2.3",
+  "package_version": "3.2.3",
   "manuscript_version": "final_3.2",
   "scope": "Inventory of the included reproduction files. Excludes this inventory itself.",
   "files": [
@@ -12,14 +12,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 4121,
-      "sha256": "7f7adcb8e99f6c6b97dbb505a007431cf350da58c536d930587dfde038bb587c",
+      "bytes": 5148,
+      "sha256": "59121bcde13470057d31ae28b1767be0826bb48740a457446eb15ed181b8d777",
       "category": "Documentation"
     },
     {
       "path": "SCOPE.md",
-      "bytes": 4005,
-      "sha256": "5a97a064cef7b8b9682225efc6bef07c84049c39e254e15c1ea7bed4a7480d6f",
+      "bytes": 4709,
+      "sha256": "27ab6cc2e6462859650e36758dd638d2c75a99688f11f2e50b51fcc2c6a82511",
       "category": "Distribution scope"
     },
     {
@@ -492,8 +492,8 @@
     },
     {
       "path": "review.py",
-      "bytes": 8325,
-      "sha256": "a4f82760af32459d10bf5bb1618c0b369f6e6913109d0e2ea9d4ab33eb1e8401",
+      "bytes": 9750,
+      "sha256": "c0da08db9a8f7e6625fc3073df3a7d532b35601bd1ad7a1c277c000918fb282f",
       "category": "Reproduction interface"
     },
     {
@@ -667,7 +667,7 @@
     {
       "path": "CITATION.cff",
       "bytes": 643,
-      "sha256": "374ee7b6d81b7ea882d3bf35c5a7ee1fc9182ab1e58225e84ee705b54e44bf5b",
+      "sha256": "e3fc52657c4af10a58068c78aa7cc96711155330cc719b406361616b0c881685",
       "category": "Documentation"
     },
     {
@@ -759,6 +759,36 @@
       "bytes": 1499,
       "sha256": "6ae9263305d828abc14bc704aaf30f9f83b01504f8da57af7b0543532ea4891f",
       "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1206,
+      "sha256": "abf185e06ac801e840fe8db2d2caaa5ffed324a8c227e978b9425e904537e095",
+      "category": "Documentation"
+    },
+    {
+      "path": "analysis/revision_v323.py",
+      "bytes": 16194,
+      "sha256": "e05852a40b96dc228a6faa36b9b57021ae3b00f2fe3d753620a7626d95cb72c1",
+      "category": "Author analysis, input mapping and rendering code"
+    },
+    {
+      "path": "data/analysis/figc1_native_endpoints.json",
+      "bytes": 8806,
+      "sha256": "3d4913edb8d85ba2c609eaec3439e36e5efb510c9b2314807f372943cf8e0134",
+      "category": "Archived numerical outputs"
+    },
+    {
+      "path": "data/analysis/figc1_reference_status.csv",
+      "bytes": 6889,
+      "sha256": "d1143b51980c11743ece7e4f5b69bfde3d6c2143b2101a7fd83ebc61546ab0dd",
+      "category": "Author data and provenance"
+    },
+    {
+      "path": "docs/REVISED_STRUCTURAL_ANALYSES.md",
+      "bytes": 4860,
+      "sha256": "c0a22b6a9f1bc2ec6ed5bc65783d91fffbf62d97e05ddcf47ac4361391e5fc62",
+      "category": "Documentation"
     }
   ]
 }

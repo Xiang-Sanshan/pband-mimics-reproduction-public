@@ -18,6 +18,7 @@ from release_contract import load_contract, paths
 from reproduce import guard, output
 from submission_fig6 import check_submission_fit
 from submission_tables import check_appendix_table, table_files
+from revision_v323 import reproduce as reproduce_revision
 from supplement import analyze
 from verify_fig06_receipt import verify as verify_receipt
 
@@ -96,6 +97,7 @@ def first_command():
     check_appendix_table(folder / 'tables/Table_B1.csv', contract['tables']['TableB1']['display_by_arm'])
     for name, data in files.items():
         save(folder, f'fig6/{name}', data)
+    replay_revision(str(Path(BASE) / 'revision'))
     drawing = folder / 'fig1'
     guard(drawing)
     for name in ('Figure_1.svg','ray_geometry_verification.json'):
@@ -117,6 +119,12 @@ def first_command():
         ('fig6/Fig6_receipt_summary.svg', 'Figure 6 — redrawn receipt summary'),
         ('fig6/Fig6_endpoints.csv', 'Figure 6 — nine changes with within-model percentile intervals'),
         ('fig6/Fig6_rmse.csv', 'Figure 6 — six relative-curve RMSEs')]
+    links.extend([
+        ('revision/revision_summary.json', 'Revised structural analyses: verification summary'),
+        ('revision/directional_counts.csv', 'Directional elasticity counts'),
+        ('revision/fixed_agb_elasticities.csv', 'Figure C1: fixed-AGB elasticities'),
+        ('revision/fixed_agb_native_fd.csv', 'Fixed-AGB native finite-difference replay'),
+        ('revision/screen_path_contrasts.csv', 'Height–diameter screen: pathway contrasts')])
     html = ['<!doctype html><html lang="en"><meta charset="utf-8"><title>P-band backscatter reproduction</title>',
             '<h1>P-band backscatter reproduction</h1><ul>']
     html.extend(f'<li><a href="{url}">{label}</a></li>' for url, label in links)
@@ -124,6 +132,19 @@ def first_command():
                  'The release includes the archived numerical summary. See FIGURE6.md to refit from the included CSVs.</p></html>'])
     save(folder, 'index.html', '\n'.join(html).encode('utf-8'))
     print('Created Fig. 1, Tables 1, 2 and B1, and the Fig. 6 receipt summary. Open outputs/reviewer/index.html.')
+
+def replay_revision(relative, draw=False, portable_fonts=False):
+    folder = output(relative)
+    names = ['directional_elasticities.csv', 'directional_counts.csv', 'fixed_agb_elasticities.csv',
+             'fixed_agb_counts.csv', 'fixed_agb_native_fd.csv', 'screen_membership.csv',
+             'screen_path_contrasts.csv', 'screen_endpoint_support.csv', 'screen_matched_ranges.csv',
+             'revision_summary.json']
+    if draw:
+        names.extend(f'Figure_C1.{ext}' for ext in ('png', 'pdf', 'svg'))
+    for name in names:
+        guard(folder / name, file=True)
+    return reproduce_revision(folder, draw, portable_fonts)
+
 
 def ordinary_figures(portable_fonts=False):
     check_files()
@@ -144,15 +165,16 @@ def ordinary_figures(portable_fonts=False):
         subprocess.run(command, cwd=ROOT, env=env, check=True)
     subprocess.run([sys.executable, '-B', 'tools/verify_figures.py', '--out', f'{out}/figures'],
                    cwd=ROOT, env=env, check=True)
+    replay_revision(f'{out}/figures', draw=True, portable_fonts=portable_fonts)
     if portable_fonts:
-        print(f'Open {out} for Figures 1–7, A1 and B1. Figure 6 uses the archived fits.')
+        print(f'Open {out} for Figures 1–7, A1, B1 and C1. Figure 6 uses the archived fits.')
     else:
-        print(f'Open {out} for Figures 1–5, 7, A1 and B1. See FIGURE6.md for the cross-model comparison.')
+        print(f'Open {out} for Figures 1–5, 7, A1, B1 and C1. See FIGURE6.md for the cross-model comparison.')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=('quick','check','figures'), nargs='?', default='quick')
+    parser.add_argument('action', choices=('quick','check','figures','revision'), nargs='?', default='quick')
     parser.add_argument('--portable-fonts', action='store_true', help='Draw all figures with Matplotlib fonts')
     args = parser.parse_args()
     if args.portable_fonts and args.action != 'figures':
@@ -162,6 +184,9 @@ def main():
             first_command()
         elif args.action == 'check':
             check_files()
+        elif args.action == 'revision':
+            check_files()
+            replay_revision('outputs/revision')
         else:
             ordinary_figures(args.portable_fonts)
     except (ImportError, KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:

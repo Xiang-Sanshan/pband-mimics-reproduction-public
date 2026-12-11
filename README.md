@@ -1,14 +1,26 @@
 # P-band forest backscatter: MIMICS-I reproduction
 
-Version 3.2.2 reproduces the manuscript figures and tables from 500 simulated stands. It also computes P-band backscatter and its crown-thickness derivative for four stands with fixed optical properties. To build the tables and the quick-look figures, run this command from the repository root with Python 3.12 or later.
+Version 3.2.3 adds the revised manuscript’s structural sensitivity analyses to the reproduction package for 500 simulated stands. It also computes P-band backscatter and its crown-thickness derivative for four stands with fixed optical properties. To build the tables and the quick-look figures, run this command from the repository root with Python 3.12 or later.
 
 ```sh
 python -I -S -B review.py
 ```
 
-Open `outputs/reviewer/index.html`. The tables are in `outputs/reviewer/tables/`. The command builds Fig. 1 and Tables 1, 2 and B1. It also draws the Fig. 6 endpoint estimates and reports the curve RMSEs. It runs offline with the Python standard library.
+Open `outputs/reviewer/index.html`. The tables are in `outputs/reviewer/tables/`. The command builds Fig. 1 and Tables 1, 2 and B1. It also draws the Fig. 6 endpoint estimates and reports the curve RMSEs. It also recomputes the three revised structural analyses and links their output tables. It runs offline with the Python standard library.
 
 For the cross-model comparison, see the [archived endpoint plot](archive/Fig6_receipt_summary.svg) or [refit and redraw Fig. 6](FIGURE6.md) using the six included CSVs.
+
+## Revised structural analyses
+
+To run just the new calculations, without third-party packages or a solver:
+
+```sh
+python -I -S -B review.py revision
+```
+
+The results go to **outputs/revision/**. They include directional elasticities for 500 stands, the fixed-AGB diameter elasticities for all 100 matched designs and an archived finite-difference check, and the height–diameter screen with its re-fitted pathway contrasts. [Inputs, equations, expected counts and limits](docs/REVISED_STRUCTURAL_ANALYSES.md).
+
+The package replays the four native finite-difference checks from archived inputs and linear powers; it does not run the native MIMICS-I executable. The [release history](CHANGELOG.md) distinguishes this package from the version associated with the EarthArXiv preprint.
 
 ## Change the crown thickness
 
@@ -24,7 +36,7 @@ The check uses the published Fig. 7 crown-pathway comparisons and finite differe
 
 ## Draw the figures
 
-For Figures 1–7, A1 and B1, install the plotting packages and use Matplotlib's bundled fonts.
+For Figures 1–7, A1, B1 and C1, install the plotting packages and use Matplotlib's bundled fonts.
 
 ```sh
 python -m pip install -r environment/render-supported.txt
@@ -43,8 +55,9 @@ The figures are saved in `outputs/figures_portable/`. Fig. 1 is an SVG. The othe
 | 6 | Relative backscatter and bootstrap contrasts for the two matching configurations |
 | 7 | Archived comparisons for the six panels. The crown-height command recomputes the DC, TG and GT results in panel e. |
 | B1 | Paired ablation responses and archived curves for 500 stands |
+| C1 | Fixed-AGB directional diameter elasticities from the archived Fig. 4 inputs and derivatives |
 
-For the original layout in `outputs/figures/`, use the original drawing environment with Times New Roman and a licensed standalone Cambria Math font. Set `CAMBRIA_MATH_FONT` to that font file if Matplotlib cannot find it. The strict command draws Figs. 1–5, 7, A1 and B1.
+For the original layout in `outputs/figures/`, use the original drawing environment with Times New Roman and a licensed standalone Cambria Math font. Set `CAMBRIA_MATH_FONT` to that font file if Matplotlib cannot find it. The strict command draws Figs. 1–5, 7, A1, B1 and C1.
 
 ```sh
 python -m pip install -r environment/render.lock

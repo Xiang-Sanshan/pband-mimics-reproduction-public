@@ -1,0 +1,301 @@
+{
+  "original_sha256": "31f6ed9eb3312f4036ace4aea76efc8137b2814b70e5e17a53a6cfda8cdd7e07",
+  "precision_output_build_sha256": "949155640cd9cdad072d8fa9a63c683ad28b98529a1c5bc13a84ba051ab6ecb1",
+  "frozen_preflight_sha256": "3a2650fcfe3b57305675c3d51a53b36a33cd1578bf45a5df75635019e5abdd44",
+  "config": {
+    "active": [
+      "trunk",
+      "branch1",
+      "branch2",
+      "branch3",
+      "branch4",
+      "leaf",
+      "needle"
+    ],
+    "disabled": [
+      "branch5",
+      "branch6"
+    ],
+    "vegetation_FORM": 1,
+    "ground_FORM": 0,
+    "config_size_PDF": {
+      "trunk": 2,
+      "branch1": 0,
+      "branch2": 0,
+      "branch3": 0,
+      "branch4": 0,
+      "leaf": 0,
+      "needle": 0
+    },
+    "PDF_S": 0,
+    "orientation_PDF": {
+      "trunk_and_gross_canopy.input": 2,
+      "branch_primary.input": 14,
+      "branch_secondary.input": 14,
+      "branch_3rd.input": 1,
+      "branch_4th.input": 1,
+      "leaf.input": 1,
+      "needle.input": 1
+    },
+    "frequency_GHz": 0.43,
+    "incidence_deg": 35,
+    "boundary": "mimics1_5a"
+  },
+  "study_solver": "MIMICS-I v1.5a; output-instrumented run with wider diameter/stem density input fields and pre-dB linear total output",
+  "scope": "Archived read-back geometry and HH/HV/VV linear powers only. Complete decks, executables and local paths are excluded.",
+  "perturbations": {
+    "log_diameter_half_step": 0.0025,
+    "log_density_half_step": 0.005,
+    "signs": "opposite"
+  },
+  "cases": [
+    {
+      "stand_id": "G0_L0_A100_10",
+      "endpoints": {
+        "minus": {
+          "stem_density_m2": 0.0513561405,
+          "clear_bole_height_m": 7.72900009,
+          "diameter_cm": 19.6508121,
+          "crown_thickness_m": 9.76000023,
+          "linear_power": {
+            "HH": 0.0994130149,
+            "HV": 0.0180765633,
+            "VV": 0.0737942085
+          },
+          "standard_output_db": {
+            "HH": -10.03,
+            "HV": -17.43,
+            "VV": -11.32
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        },
+        "base": {
+          "stem_density_m2": 0.0511000007,
+          "clear_bole_height_m": 7.72900009,
+          "diameter_cm": 19.7000008,
+          "crown_thickness_m": 9.76000023,
+          "linear_power": {
+            "HH": 0.099330157,
+            "HV": 0.0180725884,
+            "VV": 0.0736872554
+          },
+          "standard_output_db": {
+            "HH": -10.03,
+            "HV": -17.43,
+            "VV": -11.33
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        },
+        "plus": {
+          "stem_density_m2": 0.0508451387,
+          "clear_bole_height_m": 7.72900009,
+          "diameter_cm": 19.7493114,
+          "crown_thickness_m": 9.76000023,
+          "linear_power": {
+            "HH": 0.0992449522,
+            "HV": 0.0180685837,
+            "VV": 0.0735811815
+          },
+          "standard_output_db": {
+            "HH": -10.03,
+            "HV": -17.43,
+            "VV": -11.33
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        }
+      }
+    },
+    {
+      "stand_id": "G0_L0_A200_10",
+      "endpoints": {
+        "minus": {
+          "stem_density_m2": 0.0420095213,
+          "clear_bole_height_m": 10.1499996,
+          "diameter_cm": 27.3415604,
+          "crown_thickness_m": 12.6499996,
+          "linear_power": {
+            "HH": 0.129000023,
+            "HV": 0.0300718565,
+            "VV": 0.118815683
+          },
+          "standard_output_db": {
+            "HH": -8.89,
+            "HV": -15.22,
+            "VV": -9.25
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        },
+        "base": {
+          "stem_density_m2": 0.0417999998,
+          "clear_bole_height_m": 10.1499996,
+          "diameter_cm": 27.4099998,
+          "crown_thickness_m": 12.6499996,
+          "linear_power": {
+            "HH": 0.129021525,
+            "HV": 0.0300657339,
+            "VV": 0.118826672
+          },
+          "standard_output_db": {
+            "HH": -8.89,
+            "HV": -15.22,
+            "VV": -9.25
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        },
+        "plus": {
+          "stem_density_m2": 0.0415915214,
+          "clear_bole_height_m": 10.1499996,
+          "diameter_cm": 27.478611,
+          "crown_thickness_m": 12.6499996,
+          "linear_power": {
+            "HH": 0.129039899,
+            "HV": 0.0300596971,
+            "VV": 0.118836604
+          },
+          "standard_output_db": {
+            "HH": -8.89,
+            "HV": -15.22,
+            "VV": -9.25
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        }
+      }
+    },
+    {
+      "stand_id": "G0_L0_A300_10",
+      "endpoints": {
+        "minus": {
+          "stem_density_m2": 0.0469340868,
+          "clear_bole_height_m": 9.21199989,
+          "diameter_cm": 30.6931725,
+          "crown_thickness_m": 13.6899996,
+          "linear_power": {
+            "HH": 0.122733168,
+            "HV": 0.0353677645,
+            "VV": 0.138115183
+          },
+          "standard_output_db": {
+            "HH": -9.11,
+            "HV": -14.51,
+            "VV": -8.6
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        },
+        "base": {
+          "stem_density_m2": 0.0467000008,
+          "clear_bole_height_m": 9.21199989,
+          "diameter_cm": 30.7700005,
+          "crown_thickness_m": 13.6899996,
+          "linear_power": {
+            "HH": 0.12262284,
+            "HV": 0.0353658162,
+            "VV": 0.138100132
+          },
+          "standard_output_db": {
+            "HH": -9.11,
+            "HV": -14.51,
+            "VV": -8.6
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        },
+        "plus": {
+          "stem_density_m2": 0.0464670844,
+          "clear_bole_height_m": 9.21199989,
+          "diameter_cm": 30.8470211,
+          "crown_thickness_m": 13.6899996,
+          "linear_power": {
+            "HH": 0.122510061,
+            "HV": 0.0353638865,
+            "VV": 0.138085008
+          },
+          "standard_output_db": {
+            "HH": -9.12,
+            "HV": -14.51,
+            "VV": -8.6
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        }
+      }
+    },
+    {
+      "stand_id": "G0_L0_A400_10",
+      "endpoints": {
+        "minus": {
+          "stem_density_m2": 0.0371854641,
+          "clear_bole_height_m": 9.94200039,
+          "diameter_cm": 37.4263191,
+          "crown_thickness_m": 15.5100002,
+          "linear_power": {
+            "HH": 0.107695296,
+            "HV": 0.0406744964,
+            "VV": 0.153641403
+          },
+          "standard_output_db": {
+            "HH": -9.68,
+            "HV": -13.91,
+            "VV": -8.13
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        },
+        "base": {
+          "stem_density_m2": 0.0370000005,
+          "clear_bole_height_m": 9.94200039,
+          "diameter_cm": 37.5200005,
+          "crown_thickness_m": 15.5100002,
+          "linear_power": {
+            "HH": 0.107595392,
+            "HV": 0.0406738892,
+            "VV": 0.15363957
+          },
+          "standard_output_db": {
+            "HH": -9.68,
+            "HV": -13.91,
+            "VV": -8.13
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        },
+        "plus": {
+          "stem_density_m2": 0.0368154608,
+          "clear_bole_height_m": 9.94200039,
+          "diameter_cm": 37.6139183,
+          "crown_thickness_m": 15.5100002,
+          "linear_power": {
+            "HH": 0.107495368,
+            "HV": 0.0406733193,
+            "VV": 0.15363726
+          },
+          "standard_output_db": {
+            "HH": -9.69,
+            "HV": -13.91,
+            "VV": -8.14
+          },
+          "warnings": [
+            "Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG"
+          ]
+        }
+      }
+    }
+  ]
+}
